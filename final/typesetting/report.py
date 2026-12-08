@@ -1,6 +1,5 @@
 """Typeset the Phase 2 manuscript with ReportLab. No model or database calls."""
 from pathlib import Path
-from types import SimpleNamespace
 from xml.sax.saxutils import escape
 import json
 import re
@@ -10,7 +9,7 @@ from reportlab.lib.enums import TA_CENTER, TA_JUSTIFY
 from reportlab.lib.styles import ParagraphStyle
 from reportlab.pdfgen.canvas import Canvas
 from reportlab.platypus import Image, Paragraph, Table, TableStyle
-from trace_figure import draw
+from trace_figure import HEIGHT as TRACE_HEIGHT, draw
 
 HERE = Path(__file__).resolve().parent
 OUT = HERE.parent / 'rebuilt_report' if HERE.name == 'typesetting' else HERE
@@ -84,12 +83,10 @@ def build():
                 target = re.fullmatch(r'!\[.*?\]\((.*?)\)',group)[1]
                 if target == 'trace':
                     pdf.saveState()
-                    scale = WIDTH/504
-                    pdf.translate(LEFT-54*scale,y)
-                    pdf.scale(scale,scale)
-                    draw(SimpleNamespace(c=pdf,y=0),json.loads((HERE/'trace.json').read_text()))
+                    pdf.translate(LEFT, y)
+                    draw(pdf, json.loads((HERE/'trace.json').read_text()))
                     pdf.restoreState()
-                    y -= scale*167+5
+                    y -= TRACE_HEIGHT + 5
                 else:
                     im = Image(str(HERE/target))
                     w = WIDTH if target.endswith('overview.png') else WIDTH-12

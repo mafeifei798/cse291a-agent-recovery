@@ -1,6 +1,6 @@
 # Phase 2 code and results
 
-[Final report (r37)](report.pdf) · [Manuscript text](typesetting/paper.md)
+[Final report (r38)](report.pdf) · [Manuscript text](typesetting/paper.md)
 
 ## Quick start
 
