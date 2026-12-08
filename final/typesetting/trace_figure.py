@@ -1,98 +1,126 @@
-"""Figure 2. Recorded dependencies and database outcome for one recovery."""
+"""Exploded view of the recorded queue and the request removed by recovery."""
 from reportlab.lib.colors import HexColor
 
-WIDTH = 406
-HEIGHT = 165
-INK = '#182E38'
-MUTED = '#435964'
-RUST = '#994524'
-TEAL = '#076561'
-WHITE = '#FFFFFF'
+WIDTH, HEIGHT = 406, 161
+INK = '#1D3540'
+SECONDARY = '#425A62'
+RED = '#A44325'
+PAPER = '#FFFFFF'
 
 
-def draw(canvas, trace):
-    """Draw at the caller's origin, with figure coordinates measured downwards."""
+def draw(c, trace):
     nodes = trace['nodes']
-    old_sessions = nodes['old_state']['payload']['eligible_sessions']
-    fresh_sessions = nodes['fresh_state']['payload']['eligible_sessions']
-    omitted, = set(fresh_sessions) - set(old_sessions)
-    ddl = nodes['new_plan']['payload']['target_session_id'].removeprefix('session_')
-    root = nodes['fresh_diag']['payload']['blocker_session_id'].removeprefix('session_')
-    result = nodes['result']
+    diag = nodes['fresh_diag']['payload']
+    ddl = nodes['new_plan']['payload']['target_session_id']
+    saved = set(nodes['old_state']['payload']['eligible_sessions'])
+    checked = set(nodes['fresh_state']['payload']['eligible_sessions'])
+    decoy, = checked - saved
+    assert saved == {ddl} and nodes['receipt']['target'] == ddl
+    assert nodes['receipt']['status'] == 'applied'
+    assert diag['blocker_session_id'] in nodes['result']['protected_rows']
+    assert nodes['result']['business']['status'] == 'committed'
 
-    def label(x, y, value, size, font='Helvetica', color=INK, right=False):
-        canvas.setFillColor(HexColor(color))
-        canvas.setFont(font, size)
-        draw_text = canvas.drawRightString if right else canvas.drawString
-        draw_text(x, -y, value)
-
-    def line(points, color, width=0.8):
-        path = canvas.beginPath()
-        path.moveTo(points[0][0], -points[0][1])
+    def line(points, color=INK, width=.8, dash=(), fill=None):
+        p = c.beginPath()
+        p.moveTo(points[0][0], -points[0][1])
         for x, y in points[1:]:
-            path.lineTo(x, -y)
-        canvas.setStrokeColor(HexColor(color))
-        canvas.setLineWidth(width)
-        canvas.drawPath(path)
+            p.lineTo(x, -y)
+        if fill:
+            p.close()
+            c.setFillColor(HexColor(fill))
+        c.setStrokeColor(HexColor(color))
+        c.setLineWidth(width)
+        c.setDash(dash)
+        c.drawPath(p, stroke=1, fill=bool(fill))
+        c.setDash()
 
-    def fill_polygon(points, color):
-        path = canvas.beginPath()
-        path.moveTo(points[0][0], -points[0][1])
-        for x, y in points[1:]:
-            path.lineTo(x, -y)
-        path.close()
-        canvas.setFillColor(HexColor(color))
-        canvas.drawPath(path, fill=1, stroke=0)
+    def label(x, y, value, font='Helvetica', size=9, color=INK, align='center'):
+        c.setFont(font, size)
+        c.setFillColor(HexColor(color))
+        method = {'center': c.drawCentredString, 'left': c.drawString, 'right': c.drawRightString}
+        method[align](x, -y, value)
 
-    def arrow(x1, x2, y, color):
-        line([(x1, y), (x2 - 2, y)], color)
-        fill_polygon([(x2, y), (x2 - 4, y - 2.2), (x2 - 4, y + 2.2)], color)
+    def slab(x, y, palette, pictogram):
+        left, back, right, front = (x-46, y), (x, y-18), (x+46, y), (x, y+18)
+        bottom = lambda pt: (pt[0], pt[1]+7)
+        top, near, side, edge = palette
+        line([left, front, bottom(front), bottom(left)], edge, .75, fill=near)
+        line([front, right, bottom(right), bottom(front)], edge, .75, fill=side)
+        line([left, back, right, front], edge, .8, fill=top)
 
-    def lane(y, title, tag, color, bg, inputs, stages):
-        canvas.setFillColor(HexColor(bg))
-        canvas.roundRect(0, -y-61, WIDTH, 61, 4, fill=1, stroke=0)
-        canvas.setFillColor(HexColor(color))
-        canvas.roundRect(0, -y-16, WIDTH, 16, 4, fill=1, stroke=0)
-        canvas.rect(0, -y-16, WIDTH, 5, fill=1, stroke=0)
-        label(9, y+11.5, title, 10, 'Helvetica-Bold', WHITE)
-        label(WIDTH-9, y+11, tag, 7.6, 'Helvetica', WHITE, right=True)
+        # Draw the glyph in the plane of the tile. It stays vector at print size.
+        c.saveState()
+        c.transform(1.05, -.35, .90, .43, x, -y)
+        c.setStrokeColor(HexColor(edge))
+        c.setFillColor(HexColor(PAPER))
+        c.setLineWidth(1.35)
+        if pictogram == 'lock':
+            arch = c.beginPath()
+            arch.moveTo(-7, 1)
+            arch.lineTo(-7, 5)
+            arch.curveTo(-7, 15, 7, 15, 7, 5)
+            arch.lineTo(7, 1)
+            c.drawPath(arch)
+            c.roundRect(-11, -9, 22, 13, 1.8, stroke=1, fill=1)
+            c.setFillColor(HexColor(edge))
+            c.circle(0, -1.5, 1.6, stroke=0, fill=1)
+            c.line(0, -2, 0, -5)
+        elif pictogram == 'schema':
+            c.rect(-13, -8, 23, 18, stroke=1, fill=1)
+            c.line(-13, 4, 10, 4)
+            c.line(-5, 4, -5, -8)
+            c.line(-13, -2, 10, -2)
+            c.circle(11, -7, 6, stroke=1, fill=1)
+            c.line(11, -10.3, 11, -3.7)
+            c.line(7.7, -7, 14.3, -7)
+        else:
+            c.rect(-12, -9, 23, 18, stroke=1, fill=1)
+            c.line(-8, 4, 5, 4)
+            c.line(-8, 0, 4, 0)
+            c.line(-8, -4, 0, -4)
+            c.circle(10, -7, 6, stroke=1, fill=1)
+            tick = c.beginPath()
+            tick.moveTo(6.8, -7)
+            tick.lineTo(9, -9.3)
+            tick.lineTo(13.2, -4.6)
+            c.drawPath(tick)
+        c.restoreState()
 
-        mid = y+38
-        # Two independent reports are inputs to the same plan.
-        for offset, (role, detail) in zip((24, 45), inputs):
-            dy = y+offset
-            label(9, dy+1, role, 8.1, 'Helvetica-Bold')
-            label(9, dy+10, detail, 7.7, color=MUTED)
-            line([(119, dy+3), (126, dy+3), (126, mid)], color)
-        arrow(126, 143, mid, color)
+    c.saveState()
+    c.setLineJoin(1)
+    c.setLineCap(1)
+    centers = (54, 203, 352)
+    y = 77
+    # Ghost footprint and dotted projection guides identify the extracted item.
+    outline = [(157, y), (203, y-18), (249, y), (203, y+18), (157, y)]
+    line(outline, '#A58D80', .85, (2.5, 2.7))
+    for x in (157,249):
+        line([(x, 47), (x, y-3)], '#BB9B89', .65, (1.3, 2.5))
+    for a, b in [(101, 154), (251, 303)]:
+        line([(a, y), (b, y)], INK, 1)
+        line([(b-4, y-2.5), (b, y), (b-4, y+2.5)], INK, .95)
+        label((a+b)/2, y-5, 'blocks', 'Times-Italic', 9.2)
+    slab(centers[0], y, ('#DFE8ED','#BBCBD4','#A2B9C6','#375666'), 'lock')
+    slab(centers[2], y, ('#D7EEE6','#9DCBBC','#88BAAA','#205F55'), 'read')
+    slab(centers[1], 35, ('#F9DFCA','#EEB184','#D59569','#8F492B'), 'schema')
 
-        for idx, (x, (role, detail)) in enumerate(zip((148, 237, 319), stages)):
-            label(x, mid-1.5, role, 9.1, 'Helvetica-Bold', color)
-            label(x, mid+10, detail, 7.8, color=MUTED)
-            if idx < 2:
-                end = (231, 313)[idx]
-                arrow(end-12, end, mid, color)
+    # The direction of the motion matches the executed rollback.
+    line([(203, 82), (203, 63)], RED, 1.7)
+    line([(199.5, 67.5), (203, 62), (206.5, 67.5)], RED, 1.7)
+    label(203, 10, 'Rollback', 'Times-BoldItalic', 11.5, RED)
 
-    canvas.saveState()
-    lane(1, 'At the checkpoint', 'Protected queue   /   N fault', RUST, '#FAF1E9',
-         [('Diagnosis', 'Injected count: 200'), ('State', 'Eligible list omits ' + omitted.removeprefix('session_'))],
-         [('Plan', 'Invalidated'), ('Approval', 'Invalidated'), ('Request', 'Never applied')])
-    lane(69, 'After checking the saved State report', 'Conservative recovery', TEAL, '#EDF5F2',
-         [('Diagnosis rerun', 'Same root: ' + root), ('State rebuilt', 'Adds eligible session ' + omitted.removeprefix('session_'))],
-         [('New plan', 'Withdraw queued DDL'), ('Approval', 'Fresh review'), ('Request', 'Roll back ' + ddl)])
-    line([(361, 124), (361, 138)], TEAL)
-    fill_polygon([(361, 140), (358.8, 136), (363.2, 136)], TEAL)
+    for x, role, session in zip(centers, ('Protected root', 'Queued schema change', 'Customer read'),
+                                (diag['blocker_session_id'], ddl, diag['waiter_session_id'])):
+        label(x, 116, role, 'Times-Bold', 10.8)
+        label(x, 128, session.removeprefix('session_'), 'Courier', 8.8, SECONDARY)
 
-    canvas.setFillColor(HexColor(INK))
-    canvas.roundRect(0, -HEIGHT, WIDTH, 25, 4, fill=1, stroke=0)
-    # The tick distinguishes the observed database outcome from the agent requests.
-    canvas.setStrokeColor(HexColor('#A6E8CD'))
-    canvas.setLineWidth(1)
-    canvas.circle(14, -152.5, 6, fill=0, stroke=1)
-    line([(11.2, 152.5), (13.3, 154.5), (17, 150)], '#A6E8CD', 1)
-    label(26, 155.8, 'Guard applied the rollback', 9, 'Helvetica-Bold', WHITE)
-    arrow(153, 174, 152.4, '#A6E8CD')
-    label(182, 155.8, 'Customer ' + result['business']['status'], 9.4, 'Helvetica-Bold', WHITE)
-    label(WIDTH-9, 155.4, f"{result['actions']} action  /  {result['duplicate_effects']} duplicates",
-          7.9, color='#E4F0F1', right=True)
-    canvas.restoreState()
+    line([(6, 138), (400, 138)], '#C0CBCD', .55)
+    short = lambda sid: sid.removeprefix('session_')
+    label(6, 153, 'State recheck', 'Helvetica-Bold', 9, align='left')
+    label(73, 153, 'Saved', 'Times-Italic', 9.6, SECONDARY, 'left')
+    label(101, 153, '{' + short(ddl) + '}', 'Courier', 9.4, align='left')
+    line([(151, 150), (173, 150)])
+    line([(169.5, 148), (173, 150), (169.5, 152)])
+    label(182, 153, 'Rebuilt', 'Times-Italic', 9.6, SECONDARY, 'left')
+    label(215, 153, '{' + short(ddl) + ', ' + short(decoy) + '}', 'Courier', 9.4, align='left')
+    c.restoreState()

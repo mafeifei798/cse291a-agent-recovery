@@ -29,14 +29,14 @@ def formal_matrix():
     assert len(incidents) == 180
     for incident in incidents.values():
         assert Counter(r["method"] for r in incident) == Counter(expected.keys())
-    print("Formal matrix (720 branches): completions / 180, post-fault calls and USD")
+    print("Table 4, formal matrix (720 branches): completions / 180, post-fault calls and USD")
     for (method,), branch in grouped(records, "method").items():
         completed = sum(r["correct_complete"] == "True" for r in branch)
         calls = sum(int(r["new_model_calls"]) for r in branch)
         cost = sum(int(r["recovery_usage_nano"]) for r in branch) / 1e9
         assert (completed, calls) == expected[method]
         print(f"  {method:15} {completed}  {calls:4}  {cost:.4f}")
-    print("Table 2a: ordinary / protected completions")
+    print("Table 2: ordinary / protected completions")
     strata = grouped(records, "fault", "method", "level")
     for fault in ("N", "D", "U"):
         cells = []
@@ -49,7 +49,7 @@ def formal_matrix():
 
 def verification():
     omission = grouped(rows("state/arms.csv"), "structure", "method")
-    print("Table 2b: omission completions (15 per cell)")
+    print("Table 3: omission completions (15 per cell)")
     for key, branch in sorted(omission.items()):
         assert len(branch) == 15
         print(" ", *key, sum(int(r["completed"]) for r in branch))
@@ -60,11 +60,11 @@ def verification():
         assert len(branch) == 90
         completed[method] = sum(int(r["completed"]) for r in branch)
     assert completed == {"FULL": 85, "CONSERVATIVE": 80, "VERIFY-STOP": 25, "VERIFY-RECOVER": 74}
-    print("Live verification, fault incidents:", completed)
+    print("Table 6: live verification, fault incidents:", completed)
 
 
 def followups():
-    print("Table 4: completions per 60 assigned incidents")
+    print("Table 7: completions per 60 assigned incidents")
     for key, branch in sorted(grouped(rows("factorial/policies.csv"), "model", "arm").items()):
         assert len(branch) == 60
         print(" ", *key, sum(r["correct"] == "True" for r in branch))
