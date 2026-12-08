@@ -1,0 +1,32 @@
+{
+  "analysis_sha256": "cf303b4ca516a4ef90a961390660c3bdef25dea835e8b3ff96623b62c821f0aa",
+  "cost_bounds_sha256": "87c551b99033e8da75b1c798a93d093b41d04389d39ff44fbcffc4b4f8b53354",
+  "history_sha256": "755a7171a0433f053e7a57dd282c89dafbfbb6492542743f11e0df6ff2ac686b",
+  "r3_source_hashes": {
+    "build_package.py": "5d6eb5971c8682569c45f0b211cc1d6bafab6fcdc416a47d0d87f43d992b1800",
+    "check_acceptance.py": "c0a62c57e1b833eba0a918a3cdd97e2b0888cff6dc368c131a7743dd30b1c216",
+    "check_du_native.py": "cb6b250b1e09d6ad2bee95bf78160ef6a5ed71ce9101fc1f7d98a39d3b4a8763",
+    "check_native.py": "a098d36d44c8210dd7eba51f73a177bae2b7755fe7aff3377cb9fa23395d8123",
+    "checker.py": "f40480b458556ea60150af23ded6f9f4338a367b6fac4181c6eacb1a3f54ca6e",
+    "controller.py": "b4236b78d99e6ecc9c338d9b7763696410469c073ef4dcf0c03f0c120f4512c6",
+    "logical_owner.py": "10e6955033a3a2534e9f986fbf0d18bf2d0529c9e5aa22cb6d4907d06e4ea586",
+    "native_owner.py": "4aeeaf0712ba6fbc3ebd9e767942636226e745f560f4d04c6eb1e55194eb9b7c",
+    "owner_process.py": "aa04bab97dd997e781a4c63649ffe04e92a072ffd51f661f355215449bcb16de",
+    "policy.py": "7f8c2134fda4dde0d45e1859843e864da867f39f64f538690d0a0fb320c190e0",
+    "policy_view.py": "cb70694f8701989122cc81a35620290c45f9e9ec85d10748cd3045b6f83b0562",
+    "run_acceptance.py": "938b1c57becee43644f451c145c54dfff1cabf9ea6ee804a480b351970e9b731",
+    "run_du_native.py": "5198b13fb0aeffc94645bc48612fa71976acdd9ecc15c086cbf06afa8b4e2b43",
+    "run_native.py": "950cee26df1c7d2bfcf4185806c7575520629cc9f25f7a9966291df6b6978958",
+    "run_native_limits.py": "406f88a0c84b527b94666e335b9b005c8dbf7440ee1c7ca11e83b3223532fcd3",
+    "run_target.py": "dd58655eeb4ec7087cdb72fd2720f37a9b80bbda99581c97e0818f582bb323fc",
+    "scenarios.py": "af2a03a52869b92b0fbe053417f23982db4a99abfe95605a9a3bf2af8f4fefbc",
+    "test_boundaries.py": "92e268d3263a12f5c0780edf78f8a3825ba5611c5846333c6e60d6656f231040",
+    "test_controller_limits.py": "80a3879fc3943984afea4bf4a7eea24a9e7b784ad2864394cb73ddfc36e6e1ff",
+    "test_du_extension.py": "8376789d7c72858ade36c57721de36384db92c965c84ae5ff6ac5405124854a4",
+    "test_policy.py": "a5540cb559675162efdbf11740826cfe4da71ee3f60a593e2c5a269201b6e8aa",
+    "test_policy_views.py": "8d04552f0c141c28ae27a60d1f65038f001ede39409b295718aedf226cd7a323",
+    "unified_r2.py": "d7d350da0bf3300e31fb79b7c02234a8be3a026c4c74bcaaafe3092ec34e3e02",
+    "visible_solver.py": "202bd1559044a717ef1985d547460a66b459e79d58754d2ca4c24a2f88bce69a"
+  },
+  "registration_sha256": "f1ca59a9bbee93b3d0f20844e767d3d8e47267b2eb842c7fb039569cbd9fa5bf"
+}

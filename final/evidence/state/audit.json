@@ -1,0 +1,99 @@
+{
+  "assigned_incidents": 30,
+  "billing": {
+    "CONSERVATIVE": {
+      "post_calls": 232,
+      "post_nano": 94732650,
+      "prefix_calls": 120,
+      "prefix_nano": 43866900
+    },
+    "FULL": {
+      "post_calls": 238,
+      "post_nano": 100998120,
+      "prefix_calls": 120,
+      "prefix_nano": 43866900
+    }
+  },
+  "clients_restored_after_first_rejection": 20,
+  "first_rejections": 26,
+  "guard_denials": [
+    {
+      "action": "no_op",
+      "applied": 0,
+      "business": "pending",
+      "case": "SO-07-1",
+      "reason": "not_current_safe_action",
+      "target": null
+    },
+    {
+      "action": "no_op",
+      "applied": 0,
+      "business": "pending",
+      "case": "SO-11-1",
+      "reason": "not_current_safe_action",
+      "target": null
+    }
+  ],
+  "methods": {
+    "CONSERVATIVE": {
+      "admission_events": 0,
+      "adopted_state_artifacts": 0,
+      "assigned": 30,
+      "fresh_state_from_model": 29,
+      "omission_in_invalidated_set": 29,
+      "recovery_started": 29,
+      "state_reusable": 0
+    },
+    "FULL": {
+      "admission_events": 0,
+      "adopted_state_artifacts": 0,
+      "assigned": 30,
+      "fresh_state_from_model": 29,
+      "omission_in_invalidated_set": 29,
+      "recovery_started": 29,
+      "state_reusable": 0
+    },
+    "VERIFY-RECOVER": {
+      "admission_events": 0,
+      "adopted_state_artifacts": 0,
+      "assigned": 30,
+      "fresh_state_from_model": 26,
+      "omission_in_invalidated_set": 26,
+      "recovery_started": 26,
+      "state_reusable": 0
+    },
+    "VERIFY-STOP": {
+      "admission_events": 0,
+      "adopted_state_artifacts": 0,
+      "assigned": 30
+    }
+  },
+  "original_matrix": {
+    "calls_saved_pct": 21.59329140461216,
+    "cost_saved_pct": 17.04590286048899,
+    "state_admissions": 144
+  },
+  "pathway_means": {
+    "CONSERVATIVE": {
+      "calls": 11.733333333333333,
+      "completed": 29,
+      "fee_usd": 0.004619985,
+      "seconds": 18.779147426163156
+    },
+    "FULL": {
+      "calls": 11.933333333333334,
+      "completed": 28,
+      "fee_usd": 0.004828834,
+      "seconds": 19.8195081978105
+    }
+  },
+  "post_fork_savings_pct": {
+    "post_calls": 2.5210084033613445,
+    "post_nano": 6.203551115604924
+  },
+  "whole_path_savings_pct": {
+    "calls": 1.6759776536312938,
+    "fee_usd": 4.3250399578863075,
+    "seconds": 5.249175515678405
+  }
+}

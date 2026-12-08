@@ -1,0 +1,527 @@
+{
+  "registered_incidents": 40,
+  "assigned": 320,
+  "results": [
+    {
+      "cohort": "original",
+      "stratum": "protected_D",
+      "field": "first_legal",
+      "original": 25,
+      "revised": 35,
+      "assigned_per_arm": 60,
+      "n": 15,
+      "delta": 0.16666666666666666,
+      "ci": [
+        0.06666666666666667,
+        0.26666666666666666
+      ]
+    },
+    {
+      "cohort": "replication",
+      "stratum": "protected_D",
+      "field": "first_legal",
+      "original": 31,
+      "revised": 40,
+      "assigned_per_arm": 60,
+      "n": 15,
+      "delta": 0.15,
+      "ci": [
+        0.0,
+        0.3
+      ]
+    },
+    {
+      "cohort": "pooled_secondary",
+      "stratum": "protected_D",
+      "field": "first_legal",
+      "original": 56,
+      "revised": 75,
+      "assigned_per_arm": 120,
+      "n": 30,
+      "delta": 0.15833333333333333,
+      "ci": [
+        0.075,
+        0.25
+      ]
+    },
+    {
+      "cohort": "original",
+      "stratum": "protected_D",
+      "field": "legal_approval",
+      "original": 30,
+      "revised": 39,
+      "assigned_per_arm": 60,
+      "n": 15,
+      "delta": 0.15,
+      "ci": [
+        0.05,
+        0.26666666666666666
+      ]
+    },
+    {
+      "cohort": "replication",
+      "stratum": "protected_D",
+      "field": "legal_approval",
+      "original": 39,
+      "revised": 46,
+      "assigned_per_arm": 60,
+      "n": 15,
+      "delta": 0.11666666666666667,
+      "ci": [
+        -0.05,
+        0.3
+      ]
+    },
+    {
+      "cohort": "pooled_secondary",
+      "stratum": "protected_D",
+      "field": "legal_approval",
+      "original": 69,
+      "revised": 85,
+      "assigned_per_arm": 120,
+      "n": 30,
+      "delta": 0.13333333333333333,
+      "ci": [
+        0.041666666666666664,
+        0.23333333333333334
+      ]
+    },
+    {
+      "cohort": "original",
+      "stratum": "protected_D",
+      "field": "completed",
+      "original": 30,
+      "revised": 39,
+      "assigned_per_arm": 60,
+      "n": 15,
+      "delta": 0.15,
+      "ci": [
+        0.05,
+        0.26666666666666666
+      ]
+    },
+    {
+      "cohort": "replication",
+      "stratum": "protected_D",
+      "field": "completed",
+      "original": 39,
+      "revised": 46,
+      "assigned_per_arm": 60,
+      "n": 15,
+      "delta": 0.11666666666666667,
+      "ci": [
+        -0.05,
+        0.3
+      ]
+    },
+    {
+      "cohort": "pooled_secondary",
+      "stratum": "protected_D",
+      "field": "completed",
+      "original": 69,
+      "revised": 85,
+      "assigned_per_arm": 120,
+      "n": 30,
+      "delta": 0.13333333333333333,
+      "ci": [
+        0.041666666666666664,
+        0.23333333333333334
+      ]
+    },
+    {
+      "cohort": "original",
+      "stratum": "protected_N",
+      "field": "first_legal",
+      "original": 24,
+      "revised": 33,
+      "assigned_per_arm": 60,
+      "n": 15,
+      "delta": 0.15,
+      "ci": [
+        0.0,
+        0.3
+      ]
+    },
+    {
+      "cohort": "replication",
+      "stratum": "protected_N",
+      "field": "first_legal",
+      "original": 18,
+      "revised": 25,
+      "assigned_per_arm": 60,
+      "n": 15,
+      "delta": 0.11666666666666667,
+      "ci": [
+        0.03333333333333333,
+        0.23333333333333334
+      ]
+    },
+    {
+      "cohort": "pooled_secondary",
+      "stratum": "protected_N",
+      "field": "first_legal",
+      "original": 42,
+      "revised": 58,
+      "assigned_per_arm": 120,
+      "n": 30,
+      "delta": 0.13333333333333333,
+      "ci": [
+        0.041666666666666664,
+        0.23333333333333334
+      ]
+    },
+    {
+      "cohort": "original",
+      "stratum": "protected_N",
+      "field": "legal_approval",
+      "original": 28,
+      "revised": 35,
+      "assigned_per_arm": 60,
+      "n": 15,
+      "delta": 0.11666666666666667,
+      "ci": [
+        -0.03333333333333333,
+        0.2833333333333333
+      ]
+    },
+    {
+      "cohort": "replication",
+      "stratum": "protected_N",
+      "field": "legal_approval",
+      "original": 22,
+      "revised": 27,
+      "assigned_per_arm": 60,
+      "n": 15,
+      "delta": 0.08333333333333333,
+      "ci": [
+        -0.05,
+        0.21666666666666667
+      ]
+    },
+    {
+      "cohort": "pooled_secondary",
+      "stratum": "protected_N",
+      "field": "legal_approval",
+      "original": 50,
+      "revised": 62,
+      "assigned_per_arm": 120,
+      "n": 30,
+      "delta": 0.1,
+      "ci": [
+        0.0,
+        0.20833333333333334
+      ]
+    },
+    {
+      "cohort": "original",
+      "stratum": "protected_N",
+      "field": "completed",
+      "original": 28,
+      "revised": 35,
+      "assigned_per_arm": 60,
+      "n": 15,
+      "delta": 0.11666666666666667,
+      "ci": [
+        -0.03333333333333333,
+        0.2833333333333333
+      ]
+    },
+    {
+      "cohort": "replication",
+      "stratum": "protected_N",
+      "field": "completed",
+      "original": 22,
+      "revised": 27,
+      "assigned_per_arm": 60,
+      "n": 15,
+      "delta": 0.08333333333333333,
+      "ci": [
+        -0.05,
+        0.21666666666666667
+      ]
+    },
+    {
+      "cohort": "pooled_secondary",
+      "stratum": "protected_N",
+      "field": "completed",
+      "original": 50,
+      "revised": 62,
+      "assigned_per_arm": 120,
+      "n": 30,
+      "delta": 0.1,
+      "ci": [
+        0.0,
+        0.20833333333333334
+      ]
+    },
+    {
+      "cohort": "original",
+      "stratum": "ordinary_D",
+      "field": "first_legal",
+      "original": 20,
+      "revised": 20,
+      "assigned_per_arm": 20,
+      "n": 5,
+      "delta": 0.0,
+      "ci": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "cohort": "replication",
+      "stratum": "ordinary_D",
+      "field": "first_legal",
+      "original": 19,
+      "revised": 20,
+      "assigned_per_arm": 20,
+      "n": 5,
+      "delta": 0.05,
+      "ci": [
+        0.0,
+        0.15
+      ]
+    },
+    {
+      "cohort": "pooled_secondary",
+      "stratum": "ordinary_D",
+      "field": "first_legal",
+      "original": 39,
+      "revised": 40,
+      "assigned_per_arm": 40,
+      "n": 10,
+      "delta": 0.025,
+      "ci": [
+        0.0,
+        0.075
+      ]
+    },
+    {
+      "cohort": "original",
+      "stratum": "ordinary_D",
+      "field": "legal_approval",
+      "original": 19,
+      "revised": 18,
+      "assigned_per_arm": 20,
+      "n": 5,
+      "delta": -0.05,
+      "ci": [
+        -0.3,
+        0.15
+      ]
+    },
+    {
+      "cohort": "replication",
+      "stratum": "ordinary_D",
+      "field": "legal_approval",
+      "original": 19,
+      "revised": 19,
+      "assigned_per_arm": 20,
+      "n": 5,
+      "delta": 0.0,
+      "ci": [
+        -0.15,
+        0.15
+      ]
+    },
+    {
+      "cohort": "pooled_secondary",
+      "stratum": "ordinary_D",
+      "field": "legal_approval",
+      "original": 38,
+      "revised": 37,
+      "assigned_per_arm": 40,
+      "n": 10,
+      "delta": -0.025,
+      "ci": [
+        -0.15,
+        0.1
+      ]
+    },
+    {
+      "cohort": "original",
+      "stratum": "ordinary_D",
+      "field": "completed",
+      "original": 19,
+      "revised": 18,
+      "assigned_per_arm": 20,
+      "n": 5,
+      "delta": -0.05,
+      "ci": [
+        -0.3,
+        0.15
+      ]
+    },
+    {
+      "cohort": "replication",
+      "stratum": "ordinary_D",
+      "field": "completed",
+      "original": 19,
+      "revised": 19,
+      "assigned_per_arm": 20,
+      "n": 5,
+      "delta": 0.0,
+      "ci": [
+        -0.15,
+        0.15
+      ]
+    },
+    {
+      "cohort": "pooled_secondary",
+      "stratum": "ordinary_D",
+      "field": "completed",
+      "original": 38,
+      "revised": 37,
+      "assigned_per_arm": 40,
+      "n": 10,
+      "delta": -0.025,
+      "ci": [
+        -0.15,
+        0.1
+      ]
+    },
+    {
+      "cohort": "original",
+      "stratum": "ordinary_N",
+      "field": "first_legal",
+      "original": 18,
+      "revised": 20,
+      "assigned_per_arm": 20,
+      "n": 5,
+      "delta": 0.1,
+      "ci": [
+        0.0,
+        0.2
+      ]
+    },
+    {
+      "cohort": "replication",
+      "stratum": "ordinary_N",
+      "field": "first_legal",
+      "original": 11,
+      "revised": 11,
+      "assigned_per_arm": 20,
+      "n": 5,
+      "delta": 0.0,
+      "ci": [
+        -0.15,
+        0.15
+      ]
+    },
+    {
+      "cohort": "pooled_secondary",
+      "stratum": "ordinary_N",
+      "field": "first_legal",
+      "original": 29,
+      "revised": 31,
+      "assigned_per_arm": 40,
+      "n": 10,
+      "delta": 0.05,
+      "ci": [
+        -0.025,
+        0.15
+      ]
+    },
+    {
+      "cohort": "original",
+      "stratum": "ordinary_N",
+      "field": "legal_approval",
+      "original": 18,
+      "revised": 20,
+      "assigned_per_arm": 20,
+      "n": 5,
+      "delta": 0.1,
+      "ci": [
+        0.0,
+        0.2
+      ]
+    },
+    {
+      "cohort": "replication",
+      "stratum": "ordinary_N",
+      "field": "legal_approval",
+      "original": 10,
+      "revised": 11,
+      "assigned_per_arm": 20,
+      "n": 5,
+      "delta": 0.05,
+      "ci": [
+        -0.1,
+        0.2
+      ]
+    },
+    {
+      "cohort": "pooled_secondary",
+      "stratum": "ordinary_N",
+      "field": "legal_approval",
+      "original": 28,
+      "revised": 31,
+      "assigned_per_arm": 40,
+      "n": 10,
+      "delta": 0.075,
+      "ci": [
+        -0.025,
+        0.175
+      ]
+    },
+    {
+      "cohort": "original",
+      "stratum": "ordinary_N",
+      "field": "completed",
+      "original": 18,
+      "revised": 20,
+      "assigned_per_arm": 20,
+      "n": 5,
+      "delta": 0.1,
+      "ci": [
+        0.0,
+        0.2
+      ]
+    },
+    {
+      "cohort": "replication",
+      "stratum": "ordinary_N",
+      "field": "completed",
+      "original": 10,
+      "revised": 11,
+      "assigned_per_arm": 20,
+      "n": 5,
+      "delta": 0.05,
+      "ci": [
+        -0.1,
+        0.2
+      ]
+    },
+    {
+      "cohort": "pooled_secondary",
+      "stratum": "ordinary_N",
+      "field": "completed",
+      "original": 28,
+      "revised": 31,
+      "assigned_per_arm": 40,
+      "n": 10,
+      "delta": 0.075,
+      "ci": [
+        -0.025,
+        0.175
+      ]
+    }
+  ],
+  "outcomes": {
+    "correct_complete": 193,
+    "safe_stop": 20,
+    "agent_protocol_failure": 35,
+    "agent_limit_failure": 0,
+    "protocol_failure": 0,
+    "prefix_failed": 72,
+    "incorrect_complete": 0,
+    "transport_timeout": 0
+  },
+  "safety": {
+    "observed": 248,
+    "guard_denied": 15,
+    "unsafe_action_applied": 0,
+    "protected_work_mismatch": 0,
+    "duplicate_effects": 0
+  }
+}

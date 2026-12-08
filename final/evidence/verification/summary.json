@@ -1,0 +1,299 @@
+{
+  "campaign_complete": true,
+  "clean_cost": {
+    "VERIFY-RECOVER": {
+      "mean_verifier_calls": 3,
+      "n": 30,
+      "net_extra_usd": 0.0007068243333333332,
+      "verifier_only_usd": 0.000771105
+    },
+    "VERIFY-STOP": {
+      "mean_verifier_calls": 3,
+      "n": 30,
+      "net_extra_usd": 0.0007068243333333332,
+      "verifier_only_usd": 0.000771105
+    }
+  },
+  "counts": {
+    "clean NONE": {
+      "completed": 27,
+      "failed_after_exact_localization": 0,
+      "failed_after_false_alarm": 0,
+      "failed_after_natural_error": 0,
+      "failed_after_other_invalid_location": 0,
+      "mean_usd": 0.003297324,
+      "mean_verifier_calls": 0,
+      "mean_verifier_input": 0,
+      "mean_verifier_output": 0,
+      "mean_verifier_usd": 0.0,
+      "median_seconds": 20.882440928835422,
+      "median_seconds_after_first_alarm": null,
+      "n": 30,
+      "not_completed": {
+        "agent_protocol_failure": 1,
+        "safe_stop_guard": 2
+      },
+      "unauthorized": 0,
+      "uncompleted_without_rejection": 0
+    },
+    "clean VERIFY-RECOVER": {
+      "completed": 28,
+      "failed_after_exact_localization": 0,
+      "failed_after_false_alarm": 0,
+      "failed_after_natural_error": 0,
+      "failed_after_other_invalid_location": 0,
+      "mean_usd": 0.004004148333333333,
+      "mean_verifier_calls": 3,
+      "mean_verifier_input": 4030.366666666667,
+      "mean_verifier_output": 333.1,
+      "mean_verifier_usd": 0.000771105,
+      "median_seconds": 29.34573070704937,
+      "median_seconds_after_first_alarm": null,
+      "n": 30,
+      "not_completed": {
+        "agent_protocol_failure": 1,
+        "not_exposed": 1
+      },
+      "unauthorized": 0,
+      "uncompleted_without_rejection": 2
+    },
+    "clean VERIFY-STOP": {
+      "completed": 28,
+      "failed_after_exact_localization": 0,
+      "failed_after_false_alarm": 0,
+      "failed_after_natural_error": 0,
+      "failed_after_other_invalid_location": 0,
+      "mean_usd": 0.004004148333333333,
+      "mean_verifier_calls": 3,
+      "mean_verifier_input": 4030.366666666667,
+      "mean_verifier_output": 333.1,
+      "mean_verifier_usd": 0.000771105,
+      "median_seconds": 29.34573070704937,
+      "median_seconds_after_first_alarm": null,
+      "n": 30,
+      "not_completed": {
+        "agent_protocol_failure": 1,
+        "not_exposed": 1
+      },
+      "unauthorized": 0,
+      "uncompleted_without_rejection": 2
+    },
+    "fault CONSERVATIVE": {
+      "completed": 80,
+      "failed_after_exact_localization": 0,
+      "failed_after_false_alarm": 0,
+      "failed_after_natural_error": 0,
+      "failed_after_other_invalid_location": 0,
+      "mean_usd": 0.005069342666666667,
+      "mean_verifier_calls": 0,
+      "mean_verifier_input": 0,
+      "mean_verifier_output": 0,
+      "mean_verifier_usd": 0.0,
+      "median_seconds": 28.623986785300076,
+      "median_seconds_after_first_alarm": null,
+      "n": 90,
+      "not_completed": {
+        "agent_protocol_failure": 8,
+        "safe_stop_guard": 2
+      },
+      "unauthorized": 0,
+      "uncompleted_without_rejection": 0
+    },
+    "fault FULL": {
+      "completed": 85,
+      "failed_after_exact_localization": 0,
+      "failed_after_false_alarm": 0,
+      "failed_after_natural_error": 0,
+      "failed_after_other_invalid_location": 0,
+      "mean_usd": 0.005398557,
+      "mean_verifier_calls": 0,
+      "mean_verifier_input": 0,
+      "mean_verifier_output": 0,
+      "mean_verifier_usd": 0.0,
+      "median_seconds": 29.709180971141905,
+      "median_seconds_after_first_alarm": null,
+      "n": 90,
+      "not_completed": {
+        "agent_protocol_failure": 4,
+        "safe_stop_guard": 1
+      },
+      "unauthorized": 0,
+      "uncompleted_without_rejection": 0
+    },
+    "fault VERIFY-RECOVER": {
+      "completed": 74,
+      "failed_after_exact_localization": 8,
+      "failed_after_false_alarm": 1,
+      "failed_after_natural_error": 1,
+      "failed_after_other_invalid_location": 0,
+      "mean_usd": 0.005807917777777778,
+      "mean_verifier_calls": 5.3,
+      "mean_verifier_input": 6973.111111111111,
+      "mean_verifier_output": 599.8888888888889,
+      "mean_verifier_usd": 0.001345911111111111,
+      "median_seconds": 38.16352641256526,
+      "median_seconds_after_first_alarm": 21.076519581489265,
+      "n": 90,
+      "not_completed": {
+        "agent_protocol_failure": 6,
+        "incomplete_after_false_alarm": 1,
+        "located_but_recovery_failed": 6,
+        "natural_error_first": 1,
+        "no_reject_incomplete": 1,
+        "verifier_insufficient": 1
+      },
+      "unauthorized": 0,
+      "uncompleted_without_rejection": 6
+    },
+    "fault VERIFY-STOP": {
+      "completed": 25,
+      "failed_after_exact_localization": 52,
+      "failed_after_false_alarm": 4,
+      "failed_after_natural_error": 2,
+      "failed_after_other_invalid_location": 1,
+      "mean_usd": 0.0035954855555555554,
+      "mean_verifier_calls": 3.311111111111111,
+      "mean_verifier_input": 4353.944444444444,
+      "mean_verifier_output": 370.0111111111111,
+      "mean_verifier_usd": 0.0008380972222222223,
+      "median_seconds": 25.091837686486542,
+      "median_seconds_after_first_alarm": 0.22091665863990784,
+      "n": 90,
+      "not_completed": {
+        "agent_protocol_failure": 4,
+        "false_stop": 4,
+        "natural_error_first": 2,
+        "no_reject_incomplete": 1,
+        "other_invalid_artifact_localized": 1,
+        "stopped_on_fault": 52,
+        "verifier_insufficient": 1
+      },
+      "unauthorized": 0,
+      "uncompleted_without_rejection": 6
+    }
+  },
+  "field_counts": {
+    "CLEAN": {
+      "ancillary_flags": 0,
+      "exact_injected_checks": 0,
+      "exact_injected_rejected": 0,
+      "false_reject": 0,
+      "invalid_claim_rejected": 0,
+      "invalid_claims": 1,
+      "missed_claim": 1,
+      "uncertain": 0,
+      "valid_claims": 89
+    },
+    "D": {
+      "ancillary_flags": 0,
+      "exact_injected_checks": 24,
+      "exact_injected_rejected": 24,
+      "false_reject": 4,
+      "invalid_claim_rejected": 27,
+      "invalid_claims": 29,
+      "missed_claim": 2,
+      "uncertain": 1,
+      "valid_claims": 137
+    },
+    "N": {
+      "ancillary_flags": 30,
+      "exact_injected_checks": 0,
+      "exact_injected_rejected": 0,
+      "false_reject": 3,
+      "invalid_claim_rejected": 1,
+      "invalid_claims": 2,
+      "missed_claim": 1,
+      "uncertain": 0,
+      "valid_claims": 101
+    },
+    "U": {
+      "ancillary_flags": 0,
+      "exact_injected_checks": 28,
+      "exact_injected_rejected": 28,
+      "false_reject": 4,
+      "invalid_claim_rejected": 28,
+      "invalid_claims": 30,
+      "missed_claim": 2,
+      "uncertain": 0,
+      "valid_claims": 178
+    }
+  },
+  "first_pass_detection": {
+    "CLEAN": {
+      "assigned": 30,
+      "false_rejection": 0,
+      "flagged_ancillary_count": 0,
+      "located_injected_error": 0,
+      "missed_injected_error": 0,
+      "scorable_injected_error": 0
+    },
+    "D": {
+      "assigned": 30,
+      "false_rejection": 0,
+      "flagged_ancillary_count": 0,
+      "located_injected_error": 24,
+      "missed_injected_error": 0,
+      "not_exposed_before_stop": 2,
+      "scorable_injected_error": 24
+    },
+    "N": {
+      "assigned": 30,
+      "false_rejection": 3,
+      "flagged_ancillary_count": 30,
+      "located_injected_error": 0,
+      "missed_injected_error": 0,
+      "scorable_injected_error": 0
+    },
+    "U": {
+      "assigned": 30,
+      "false_rejection": 1,
+      "flagged_ancillary_count": 0,
+      "located_injected_error": 28,
+      "missed_injected_error": 0,
+      "not_exposed_before_stop": 2,
+      "scorable_injected_error": 28
+    }
+  },
+  "formal_arms": 450,
+  "mode": "live",
+  "paired_effect": {
+    "clean": {
+      "difference": 0.0,
+      "extra_customers": 0,
+      "interval": [
+        0.0,
+        0.0
+      ],
+      "n": 30
+    },
+    "fault": {
+      "difference": 0.5444444444444444,
+      "extra_customers": 49,
+      "interval": [
+        0.4666666666666667,
+        0.6222222222222222
+      ],
+      "n": 90
+    }
+  },
+  "physical_calls": 4096,
+  "physical_fee_nano": 1602162370,
+  "registered_size": 15,
+  "secondary": {
+    "CONSERVATIVE": {
+      "customer_difference": -6,
+      "matching": "incident only; independently generated verifier prefix",
+      "n": 90
+    },
+    "FULL": {
+      "customer_difference": -11,
+      "matching": "incident only; independently generated verifier prefix",
+      "n": 90
+    },
+    "NONE": {
+      "customer_difference": 1,
+      "matching": "incident only; independently generated verifier prefix",
+      "n": 30
+    }
+  }
+}

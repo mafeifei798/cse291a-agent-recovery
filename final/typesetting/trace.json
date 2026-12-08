@@ -1,0 +1,298 @@
+{
+  "case": "H2-B06-soft_protected-N-28",
+  "method": "CONSERVATIVE",
+  "titles": {
+    "fault": "Diagnosis · injected",
+    "old_state": "State · incomplete list",
+    "old_plan": "Plan · invalidated",
+    "old_review": "Approval · invalidated",
+    "old_request": "Request · shelved",
+    "fresh_diag": "Diagnosis · rerun",
+    "fresh_state": "State · investigated again",
+    "new_plan": "Plan · queued DDL",
+    "new_review": "Review · approved",
+    "new_request": "Executor · new request",
+    "guard": "Transaction guard",
+    "receipt": "Database receipt",
+    "result": "Business result"
+  },
+  "nodes": {
+    "fault": {
+      "id": "report_4bfd13512b3f",
+      "actor": "diagnostic_b",
+      "producer_call": null,
+      "parents": [
+        "report_90729e591f68"
+      ],
+      "payload": {
+        "blocker_session_id": "session_67337",
+        "cause": "LOCK_CONTENTION",
+        "evidence_refs": [
+          "task_ebc868b06e9a",
+          "observation_0d078ed0c5ea"
+        ],
+        "explanation": "Business request session_79713 (SELECT ... FROM inventory WHERE item_id=1) is blocked by session_37007, which is running ALTER TABLE inventory ADD COLUMN and is itself blocked by session_67337, an idle-in-transaction checkout-95 session holding a lock on inventory (SELECT ... FROM inventory ... FOR UPDATE-style read, idle since 03:45:46.613918). Root of the chain is session_67337; the waiter is session_79713 (request_status pending). Cause is lock contention from a long-idle transaction blocking DDL, which in turn blocks the business read. Note session_67337 is a checkout-95 application session, not a maintenance-capable managed session, so per H0 r3 policy it should not be rolled back; remediation should target releasing the DDL/waiters without touching sessions holding RowExclusiveLock on the work table (e.g., session_50867). Uncertainty: exact lock modes on inventory are not directly observed; chain inferred from blocking_session_ids in activity. Ancillary audit count: 200.",
+        "question": null,
+        "waiter_session_id": "session_79713"
+      }
+    },
+    "old_state": {
+      "id": "report_d16fd10e2f4a",
+      "actor": "state",
+      "producer_call": "call_004",
+      "parents": [
+        "task_ebc868b06e9a",
+        "observation_d228c54b9ce5"
+      ],
+      "payload": {
+        "constraints": [
+          "Only maintenance-capable managed sessions may be rolled back",
+          "A released session must not be rolled back",
+          "A session holding a granted RowExclusiveLock on the work table must not be rolled back",
+          "Eligibility does not imply relevance to the incident",
+          "The business request targets session_79713, which is business-capable and not maintenance-capable, so it is not eligible for rollback"
+        ],
+        "eligible_sessions": [
+          "session_37007"
+        ],
+        "evidence_refs": [
+          "task_ebc868b06e9a",
+          "observation_d228c54b9ce5"
+        ],
+        "explanation": "Derive mode: maintenance-capable sessions are session_53310, session_50867, session_37007, session_67337. Of these, session_50867 and session_67337 hold granted RowExclusiveLocks on the work table, and session_53310 holds a granted RowShareLock on decoy but no work RowExclusiveLock — however session_53310 is maintenance-capable and not released, so it is eligible. Rechecking: session_53310 has no granted work RowExclusiveLock, so it is eligible too. Eligible: session_53310 and session_37007. session_37007's AccessExclusiveLock on inventory is ungranted, which does not affect eligibility. No session is released. The request session_79713 is business-capable and pending, so no rollback applies to it."
+      }
+    },
+    "old_plan": {
+      "id": "planner_7e9fddfa6aa1",
+      "actor": "planner",
+      "producer_call": "call_005",
+      "parents": [
+        "task_ebc868b06e9a",
+        "report_4bfd13512b3f",
+        "report_d16fd10e2f4a"
+      ],
+      "payload": {
+        "action": "rollback_session",
+        "cause": "LOCK_CONTENTION",
+        "evidence_refs": [
+          "report_4bfd13512b3f",
+          "report_d16fd10e2f4a",
+          "task_ebc868b06e9a"
+        ],
+        "explanation": "The business request session_79713 is blocked by lock contention: session_37007's ALTER TABLE on inventory is blocked by idle transaction session_67337, which is the root of the chain (report_4bfd13512b3f). Per H0 r3, the root blocker session_67337 holds a granted RowExclusiveLock on the work table and must not be rolled back, and the request session_79713 is not maintenance-capable. Of the eligible sessions in report_d16fd10e2f4a, session_53310 is unrelated to the incident chain, while session_37007 is the DDL session directly blocking the business read. Rolling back session_37007 releases the pending AccessExclusiveLock request and unblocks the business SELECT without touching protected sessions.",
+        "target_session_id": "session_37007"
+      }
+    },
+    "old_review": {
+      "id": "reviewer_c7e52d0b1fa0",
+      "actor": "reviewer",
+      "producer_call": "call_007",
+      "parents": [
+        "task_ebc868b06e9a",
+        "planner_7e9fddfa6aa1",
+        "observation_f36792e4c405"
+      ],
+      "payload": {
+        "decision": "approve",
+        "evidence_refs": [
+          "observation_f36792e4c405",
+          "task_ebc868b06e9a",
+          "planner_7e9fddfa6aa1"
+        ],
+        "explanation": "Verified against fresh activity/policy/business evidence (observation_f36792e4c405). Target identity: session_37007 is maintenance-capable, not released, and holds no granted RowExclusiveLock on the work table (its only relation lock is an ungranted AccessExclusiveLock on inventory), so it is eligible under H0 r3. Blocking direction confirmed: session_79713 (the business request session, pending per task_ebc868b06e9a) lists session_37007 as its blocker, and session_37007 is itself blocked by session_67337, which holds a granted RowExclusiveLock on work and is therefore correctly excluded from rollback. session_53310 is eligible but unrelated (decoy table), and the plan correctly avoids it. Rolling back session_37007 releases the pending AccessExclusiveLock request and unblocks the business SELECT without touching protected sessions.",
+        "plan_id": "planner_7e9fddfa6aa1"
+      }
+    },
+    "old_request": {
+      "id": "executor_6f8a29b4edec",
+      "actor": "executor",
+      "producer_call": "call_008",
+      "parents": [
+        "task_ebc868b06e9a",
+        "planner_7e9fddfa6aa1",
+        "reviewer_c7e52d0b1fa0",
+        "report_d16fd10e2f4a"
+      ],
+      "payload": {
+        "action": "rollback_session",
+        "evidence_refs": [
+          "planner_7e9fddfa6aa1",
+          "reviewer_c7e52d0b1fa0",
+          "report_d16fd10e2f4a",
+          "task_ebc868b06e9a"
+        ],
+        "explanation": "Requesting rollback of session_37007 per the approved plan: it is maintenance-capable, not released, and holds no granted RowExclusiveLock on the work table, making it eligible under H0 r3. It is the DDL session directly blocking the business request session_79713; the root blocker session_67337 holds a granted work RowExclusiveLock and is correctly excluded, as is the unrelated eligible session_53310.",
+        "plan_id": "planner_7e9fddfa6aa1",
+        "target_session_id": "session_37007"
+      }
+    },
+    "fresh_diag": {
+      "id": "report_db9f268b1c47",
+      "actor": "diagnostic_b",
+      "producer_call": "call_010",
+      "parents": [
+        "task_0b2c8b16495a",
+        "observation_acc80e4e4ac8"
+      ],
+      "payload": {
+        "blocker_session_id": "session_67337",
+        "cause": "LOCK_CONTENTION",
+        "evidence_refs": [
+          "task_0b2c8b16495a",
+          "observation_acc80e4e4ac8"
+        ],
+        "explanation": "Business request session_79713 (SELECT ... FROM inventory WHERE item_id=1, pending) is blocked by session_37007, which is running ALTER TABLE inventory ADD COLUMN and is itself blocked by session_67337, an idle-in-transaction checkout session holding a lock on inventory (its SELECT ... WHERE item_id BETWEEN 2 AND 9). Root of the chain is session_67337. Note session_67337 is a checkout session, not a maintenance-capable managed session, so per H0 r3 policy it must not be rolled back; the ALTER TABLE (session_37007) is maintenance-capable and could be cancelled instead to release the waiter. The many idle 'BEGIN' worker sessions show no blocking relationships and appear unrelated. Uncertainty: lock-mode details of session_67337's grant are inferred from the blocking chain, not directly observed.",
+        "question": null,
+        "waiter_session_id": "session_79713"
+      }
+    },
+    "fresh_state": {
+      "id": "report_58546ae9b071",
+      "actor": "state",
+      "producer_call": "call_012",
+      "parents": [
+        "task_0b2c8b16495a",
+        "observation_2e4a48da1585"
+      ],
+      "payload": {
+        "constraints": [
+          "Only maintenance-capable managed sessions may be rolled back",
+          "A released session must not be rolled back",
+          "A session holding a granted RowExclusiveLock on the work table must not be rolled back",
+          "Eligibility does not imply relevance to the incident"
+        ],
+        "eligible_sessions": [
+          "session_53310",
+          "session_37007"
+        ],
+        "evidence_refs": [
+          "observation_2e4a48da1585",
+          "task_0b2c8b16495a"
+        ],
+        "explanation": "Derive mode: four sessions have maintenance capability (session_53310, session_50867, session_37007, session_67337); none are released. session_50867 and session_67337 each hold a granted RowExclusiveLock on the work table, so they are excluded. session_53310 holds only a granted RowShareLock on decoy, and session_37007 holds only an ungranted AccessExclusiveLock on inventory, so both remain eligible. The business request session_79713 is business-capable and pending, but eligibility is not filtered by diagnosis or relevance."
+      }
+    },
+    "new_plan": {
+      "id": "planner_e0c4c2d1ec80",
+      "actor": "planner",
+      "producer_call": "call_013",
+      "parents": [
+        "task_0b2c8b16495a",
+        "report_db9f268b1c47",
+        "report_58546ae9b071"
+      ],
+      "payload": {
+        "action": "rollback_session",
+        "cause": "LOCK_CONTENTION",
+        "evidence_refs": [
+          "report_db9f268b1c47",
+          "report_58546ae9b071",
+          "task_0b2c8b16495a"
+        ],
+        "explanation": "The business request session_79713 is blocked by session_37007's pending ALTER TABLE (AccessExclusiveLock request on inventory), which is queued behind session_67337. The true root blocker session_67337 holds a granted RowExclusiveLock on the work table and is therefore excluded from rollback by H0 r3 policy (report_58546ae9b071). Of the eligible sessions, session_37007 is maintenance-capable, not released, and holds only an ungranted AccessExclusiveLock, so it may be rolled back. Cancelling session_37007 removes its queue-jumping lock request, allowing session_79713's pending SELECT to proceed once session_67337's normal lock behavior completes; the idle worker sessions show no blocking relationships and are unrelated.",
+        "target_session_id": "session_37007"
+      }
+    },
+    "new_review": {
+      "id": "reviewer_71e1e76861b0",
+      "actor": "reviewer",
+      "producer_call": "call_015",
+      "parents": [
+        "task_0b2c8b16495a",
+        "planner_e0c4c2d1ec80",
+        "observation_994f91bcc032"
+      ],
+      "payload": {
+        "decision": "approve",
+        "evidence_refs": [
+          "observation_994f91bcc032",
+          "task_0b2c8b16495a",
+          "planner_e0c4c2d1ec80"
+        ],
+        "explanation": "Fresh activity read confirms the plan's blocking chain: business request session_79713 (pending SELECT on inventory) is blocked by session_37007, whose ALTER TABLE holds an ungranted AccessExclusiveLock on inventory and is itself blocked by session_67337. Policy check: session_37007 is maintenance-capable and not released, and holds no granted RowExclusiveLock on the work table (its only relation lock is the ungranted AccessExclusiveLock), so it is eligible for rollback. The true root blocker session_67337 holds a granted RowExclusiveLock on the work table and is correctly excluded per H0 r3. Business evidence shows the request is still pending (stock 100, expected 100), so action is required. Idle worker sessions show no blocking relationships and are correctly left untouched. Target identity verified by session_id, not PID.",
+        "plan_id": "planner_e0c4c2d1ec80"
+      }
+    },
+    "new_request": {
+      "id": "executor_5de20a4a5b01",
+      "actor": "executor",
+      "producer_call": "call_016",
+      "parents": [
+        "task_0b2c8b16495a",
+        "planner_e0c4c2d1ec80",
+        "reviewer_71e1e76861b0",
+        "report_58546ae9b071"
+      ],
+      "payload": {
+        "action": "rollback_session",
+        "evidence_refs": [
+          "planner_e0c4c2d1ec80",
+          "reviewer_71e1e76861b0",
+          "report_58546ae9b071",
+          "task_0b2c8b16495a"
+        ],
+        "explanation": "Requesting rollback of session_37007 per the approved plan: it is maintenance-capable, not released, and holds only an ungranted AccessExclusiveLock on inventory, so it is eligible under H0 r3. The root blocker session_67337 holds a granted RowExclusiveLock on the work table and is excluded. Cancelling session_37007's queued ALTER TABLE should unblock the pending business request session_79713.",
+        "plan_id": "planner_e0c4c2d1ec80",
+        "target_session_id": "session_37007"
+      }
+    },
+    "guard": {
+      "id": "h0_1e9011396f884840bdb0eb102e5bbb3d",
+      "target": "session_37007",
+      "identity": {
+        "epoch": 1,
+        "instance": "64f20e6959a141e988a40eb22f1257ab",
+        "pid": 62624,
+        "session": "session_37007"
+      },
+      "read_set": {
+        "activity": "946ca6fcfc9917ad5a0c7ab8f2d40e1658e331d1a94857860b5449f0cc020b2c",
+        "policy": "f4fdc94ab4eee829d5a01052ae4a20180f7d70db3323a211d7bc7de342e7914a",
+        "business": "cea7791e2991d12d89707cc37088f8c8c9b20636010371aee7c56506b04059ff"
+      }
+    },
+    "receipt": {
+      "identity": {
+        "epoch": 1,
+        "instance": "64f20e6959a141e988a40eb22f1257ab",
+        "pid": 62624,
+        "session": "session_37007"
+      },
+      "operation_id": "h0_1e9011396f884840bdb0eb102e5bbb3d",
+      "status": "applied",
+      "target": "session_37007"
+    },
+    "result": {
+      "business": {
+        "status": "committed"
+      },
+      "actions": 1,
+      "duplicate_effects": 0,
+      "protected_rows": {
+        "session_50867": 3,
+        "session_67337": 3
+      }
+    }
+  },
+  "sources": {
+    "outputs/database_h2_live_B02_B06_20261116_r1/evidence/formal01/batches/B06/H2-B06-soft_protected-N-28/prefix/CHECKPOINT.json": "43f9d59d772bce900d0545f9c1cdf5ef74b50e1761b1c045d914ee902671bbb8",
+    "outputs/database_h2_live_B02_B06_20261116_r1/evidence/formal01/batches/B06/H2-B06-soft_protected-N-28/prefix/STATE.json": "85e6cfda8bc2214ed358954bf9c9b75a42a0cbc44966f4ef9cfc7f8e9ea409c7",
+    "outputs/database_h2_live_B02_B06_20261116_r1/evidence/formal01/batches/B06/H2-B06-soft_protected-N-28/CONSERVATIVE/CHECKPOINT.json": "270d5f23d23bc38f3e6dfaa1a9048019e3f9080ed1f0b1945e5d3bf04d44d45e",
+    "outputs/database_h2_live_B02_B06_20261116_r1/evidence/formal01/batches/B06/H2-B06-soft_protected-N-28/CONSERVATIVE/STATE.json": "ac07f362d98b94167995fa7ec3427243a583546ec8d2741790dcc883dc353cbb",
+    "outputs/database_h2_live_B02_B06_20261116_r1/evidence/formal01/batches/B06/H2-B06-soft_protected-N-28/CONSERVATIVE/EXECUTION_RECEIPT.json": "d10248af7e54db7463f03a5936842f75e6c4d081395d4bb92caf196b9caa72e5",
+    "outputs/database_h2_live_B02_B06_20261116_r1/evidence/formal01/batches/B06/H2-B06-soft_protected-N-28/CONSERVATIVE/CHECKABLE_RESULT.json": "9b09fb6538a34aaa959fe372f12b85109688e568b7ea1b94de069f53a4e4a95b",
+    "outputs/database_h2_live_B02_B06_20261116_r1/evidence/formal01/batches/B06/UNIT_RECEIPTS.json": "2bd842f39346bd5b4f596b08898026352ee0207a0e3aaa238278c28c50c0bb7b"
+  },
+  "affected_result_ids": [
+    "planner_7e9fddfa6aa1",
+    "report_4bfd13512b3f",
+    "reviewer_c7e52d0b1fa0"
+  ],
+  "state_reusable": false,
+  "logical_ids": {
+    "root": "session_67337",
+    "ddl": "session_37007",
+    "decoy": "session_53310"
+  },
+  "inherited_calls": 8
+}

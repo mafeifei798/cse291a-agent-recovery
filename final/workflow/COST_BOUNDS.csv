@@ -1,0 +1,15 @@
+model,role,channel,context_band,observations,median_cost_nano,max_observed_cost_nano,declared_floor_nano,proposed_1_5x_breaker_nano
+api-glm-5.3-flash,diagnostic_b,structured_output,0-2048,28,423975.0,473850,1000000,1500000
+api-glm-5.3-flash,diagnostic_b,structured_output,2049-8192,32,1098625.0,1162950,1000000,1744425
+api-glm-5.3-flash,diagnostic_b,tool_selection,0-2048,60,131750.0,132200,1000000,1500000
+api-glm-5.3-flash,executor,structured_output,0-2048,59,321650,353150,1000000,1500000
+api-glm-5.3-flash,planner,structured_output,0-2048,61,317150,473600,1000000,1500000
+api-glm-5.3-flash,planner,structured_output,2049-8192,2,464225.0,472950,1000000,1500000
+api-glm-5.3-flash,reviewer,structured_output,2049-8192,62,1294625.0,1419650,1000000,2129475
+api-glm-5.3-flash,reviewer,structured_output,8193-16000,1,2513450,2513450,1000000,3770175
+api-glm-5.3-flash,reviewer,tool_selection,0-2048,60,152425.0,161600,1000000,1500000
+api-glm-5.3-flash,reviewer,tool_selection,2049-8192,2,494550.0,509700,1000000,1500000
+api-glm-5.3-flash,reviewer,tool_selection,8193-16000,1,1329000,1329000,1000000,1993500
+api-glm-5.3-flash,state,structured_output,0-2048,28,346650.0,375650,1000000,1500000
+api-glm-5.3-flash,state,structured_output,2049-8192,32,510300.0,534650,1000000,1500000
+api-glm-5.3-flash,state,tool_selection,0-2048,60,118425.0,118800,1000000,1500000

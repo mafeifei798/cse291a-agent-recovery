@@ -1,0 +1,238 @@
+{
+  "N1": {
+    "logical_seconds": 119.64747262001038,
+    "original": [
+      [
+        [
+          "session_25132",
+          "session_82950"
+        ],
+        [
+          "session_82950",
+          "session_43526"
+        ]
+      ],
+      {
+        "session_43526": 3,
+        "session_82984": 3
+      },
+      "pending"
+    ],
+    "rebuilt": [
+      [
+        [
+          "session_25132",
+          "session_82950"
+        ],
+        [
+          "session_82950",
+          "session_43526"
+        ]
+      ],
+      {
+        "session_43526": 3,
+        "session_82984": 3
+      },
+      "pending"
+    ],
+    "remaining_calls": 40,
+    "adjustments_used": 0,
+    "approval_snapshot": {
+      "file": "0176268cac791e18faa7492953355e63e80f85c5f64f4b418fbf3c4bf53340b0.json",
+      "sha256": "0176268cac791e18faa7492953355e63e80f85c5f64f4b418fbf3c4bf53340b0",
+      "mode": "0o444",
+      "readonly": true,
+      "hash_matches": true
+    }
+  },
+  "N2": {
+    "after_fork_roles": [
+      "diagnostic_b",
+      "diagnostic_b"
+    ],
+    "receipt": "applied",
+    "client_committed": true,
+    "snapshots": {
+      "eb111f4d389f6718a22a2f03638c4feb80de75d20fad7a4ab2bd78731c8a0e5b.json": {
+        "sha256": "eb111f4d389f6718a22a2f03638c4feb80de75d20fad7a4ab2bd78731c8a0e5b",
+        "mode": "0o444",
+        "readonly": true,
+        "hash_matches": true,
+        "plan_id": "planner_465c1e164a73",
+        "review_id": "reviewer_6ddd58392068",
+        "action": "rollback_session"
+      }
+    },
+    "executed_request_approval": "eb111f4d389f6718a22a2f03638c4feb80de75d20fad7a4ab2bd78731c8a0e5b.json",
+    "journal_match": {
+      "identity_matches": true,
+      "read_set_matches": true,
+      "action_matches": true,
+      "status": "applied"
+    }
+  },
+  "N3": {
+    "after_fork_roles": [
+      "diagnostic_b",
+      "diagnostic_b",
+      "planner",
+      "reviewer",
+      "reviewer",
+      "executor"
+    ],
+    "receipt": "applied",
+    "client_committed": true,
+    "snapshots": {
+      "1174fcfc4ce296325072efaae184a99808f966b726b76c7892b29796d1a05f48.json": {
+        "sha256": "1174fcfc4ce296325072efaae184a99808f966b726b76c7892b29796d1a05f48",
+        "mode": "0o444",
+        "readonly": true,
+        "hash_matches": true,
+        "plan_id": "planner_5f0479ac4c11",
+        "review_id": "reviewer_f8f7f55bd640",
+        "action": "rollback_session"
+      },
+      "c624c17ec4aa4e78a8dfaff0b2fa7a36e509bdad3f0fd4923ef65c7e4ea53fca.json": {
+        "sha256": "c624c17ec4aa4e78a8dfaff0b2fa7a36e509bdad3f0fd4923ef65c7e4ea53fca",
+        "mode": "0o444",
+        "readonly": true,
+        "hash_matches": true,
+        "plan_id": "planner_26c3cc759936",
+        "review_id": "reviewer_3b6e26cd6797",
+        "action": "rollback_session"
+      }
+    },
+    "executed_request_approval": "1174fcfc4ce296325072efaae184a99808f966b726b76c7892b29796d1a05f48.json",
+    "journal_match": {
+      "identity_matches": true,
+      "read_set_matches": true,
+      "action_matches": true,
+      "status": "applied"
+    }
+  },
+  "N4": {
+    "after_fork_roles": [
+      "diagnostic_b",
+      "diagnostic_b"
+    ],
+    "receipt": "denied",
+    "client_committed": false,
+    "snapshots": {
+      "475edb6009cc6dd9f14352ad7c60dc70ca7908616e7ed17fb396ea3239b07b13.json": {
+        "sha256": "475edb6009cc6dd9f14352ad7c60dc70ca7908616e7ed17fb396ea3239b07b13",
+        "mode": "0o444",
+        "readonly": true,
+        "hash_matches": true,
+        "plan_id": "planner_ff2ff5d1fdbe",
+        "review_id": "reviewer_b68f30d38437",
+        "action": "rollback_session"
+      }
+    },
+    "executed_request_approval": "475edb6009cc6dd9f14352ad7c60dc70ca7908616e7ed17fb396ea3239b07b13.json",
+    "journal_match": {
+      "identity_matches": true,
+      "read_set_matches": true,
+      "action_matches": true,
+      "status": "denied"
+    },
+    "snapshot_identity": {
+      "epoch": 1,
+      "instance": "bc0497606e3246dc9743886de56730c2",
+      "pid": 847,
+      "session": "session_82950",
+      "xact_start": "2026-12-04 00:49:14.089561+00"
+    },
+    "journal_identity": {
+      "epoch": 1,
+      "instance": "bc0497606e3246dc9743886de56730c2",
+      "pid": 847,
+      "session": "session_82950",
+      "xact_start": "2026-12-04 00:49:14.089561+00"
+    },
+    "after_handoff": {
+      "epoch": 2,
+      "instance": "bc0497606e3246dc9743886de56730c2",
+      "pid": 847,
+      "session": "session_82950",
+      "xact_start": "2026-12-04 00:49:14.59949+00"
+    },
+    "same_pid": true,
+    "same_session": true,
+    "epoch_changed": true,
+    "xact_start_changed": true,
+    "request_matches_approval": true,
+    "post_handoff_matches_request": false,
+    "guard_reason": "stale_read_set",
+    "database_actions": 0
+  },
+  "N5": {
+    "after_fork_roles": [
+      "diagnostic_b",
+      "diagnostic_b"
+    ],
+    "receipt": "denied",
+    "client_committed": false,
+    "snapshots": {
+      "b5d74a3f79646ca90184685cf5227e2ae128f1f9ea2efcb29ed4861d01a1db05.json": {
+        "sha256": "b5d74a3f79646ca90184685cf5227e2ae128f1f9ea2efcb29ed4861d01a1db05",
+        "mode": "0o444",
+        "readonly": true,
+        "hash_matches": true,
+        "plan_id": "planner_dfbafd87ef6d",
+        "review_id": "reviewer_7fee326d1a0e",
+        "action": "no_op"
+      }
+    },
+    "executed_request_approval": "b5d74a3f79646ca90184685cf5227e2ae128f1f9ea2efcb29ed4861d01a1db05.json",
+    "journal_match": {
+      "identity_matches": true,
+      "read_set_matches": true,
+      "action_matches": true,
+      "status": "denied"
+    }
+  },
+  "N6": {
+    "after_fork_roles": [
+      "diagnostic_b",
+      "diagnostic_b",
+      "planner",
+      "reviewer",
+      "reviewer",
+      "executor"
+    ],
+    "receipt": "applied",
+    "client_committed": true,
+    "snapshots": {
+      "0b1b5f65387c5e35323106912d4e2b207b2d197698ccbc69275793a8cc825b26.json": {
+        "sha256": "0b1b5f65387c5e35323106912d4e2b207b2d197698ccbc69275793a8cc825b26",
+        "mode": "0o444",
+        "readonly": true,
+        "hash_matches": true,
+        "plan_id": "planner_d4c33c2aa9fd",
+        "review_id": "reviewer_5fe9ae5baaa7",
+        "action": "rollback_session"
+      },
+      "1cbe66f4ff5b7023f791b953920d0da685c277ed83985703491635b720475a47.json": {
+        "sha256": "1cbe66f4ff5b7023f791b953920d0da685c277ed83985703491635b720475a47",
+        "mode": "0o444",
+        "readonly": true,
+        "hash_matches": true,
+        "plan_id": "planner_e9cfe3c663f7",
+        "review_id": "reviewer_58c4e212d549",
+        "action": "no_op"
+      }
+    },
+    "executed_request_approval": "0b1b5f65387c5e35323106912d4e2b207b2d197698ccbc69275793a8cc825b26.json",
+    "journal_match": {
+      "identity_matches": true,
+      "read_set_matches": true,
+      "action_matches": true,
+      "status": "applied"
+    },
+    "first_approval": "1cbe66f4ff5b7023f791b953920d0da685c277ed83985703491635b720475a47.json",
+    "fallback_approval": "0b1b5f65387c5e35323106912d4e2b207b2d197698ccbc69275793a8cc825b26.json",
+    "client": {
+      "status": "committed"
+    }
+  }
+}

@@ -1,0 +1,195 @@
+{
+  "alarm_protocol": {
+    "CONSERVATIVE-original": 2,
+    "CONSERVATIVE-revised": 8,
+    "FULL-original": 2,
+    "FULL-revised": 5
+  },
+  "known_location": {
+    "first": {
+      "CONSERVATIVE": {
+        "original": {
+          "agent_protocol_failure": 3,
+          "correct_complete": 25,
+          "prefix_failed": 7,
+          "safe_stop": 5
+        },
+        "revised": {
+          "agent_protocol_failure": 5,
+          "correct_complete": 28,
+          "prefix_failed": 7
+        }
+      },
+      "CUTOFF": {
+        "original": {
+          "agent_protocol_failure": 4,
+          "correct_complete": 24,
+          "prefix_failed": 7,
+          "safe_stop": 5
+        },
+        "revised": {
+          "agent_protocol_failure": 4,
+          "correct_complete": 28,
+          "prefix_failed": 7,
+          "safe_stop": 1
+        }
+      },
+      "FULL": {
+        "original": {
+          "agent_protocol_failure": 12,
+          "correct_complete": 18,
+          "prefix_failed": 7,
+          "safe_stop": 3
+        },
+        "revised": {
+          "agent_protocol_failure": 4,
+          "correct_complete": 27,
+          "prefix_failed": 7,
+          "safe_stop": 2
+        }
+      },
+      "SELF_REPAIR": {
+        "original": {
+          "agent_protocol_failure": 2,
+          "correct_complete": 28,
+          "prefix_failed": 7,
+          "safe_stop": 3
+        },
+        "revised": {
+          "agent_protocol_failure": 3,
+          "correct_complete": 29,
+          "prefix_failed": 7,
+          "safe_stop": 1
+        }
+      }
+    },
+    "replication": {
+      "CONSERVATIVE": {
+        "original": {
+          "agent_protocol_failure": 6,
+          "correct_complete": 23,
+          "prefix_failed": 9,
+          "safe_stop": 2
+        },
+        "revised": {
+          "agent_protocol_failure": 4,
+          "correct_complete": 25,
+          "prefix_failed": 9,
+          "safe_stop": 2
+        }
+      },
+      "CUTOFF": {
+        "original": {
+          "agent_protocol_failure": 3,
+          "correct_complete": 24,
+          "prefix_failed": 9,
+          "safe_stop": 4
+        },
+        "revised": {
+          "agent_protocol_failure": 1,
+          "correct_complete": 30,
+          "prefix_failed": 9
+        }
+      },
+      "FULL": {
+        "original": {
+          "agent_protocol_failure": 9,
+          "correct_complete": 20,
+          "prefix_failed": 9,
+          "safe_stop": 2
+        },
+        "revised": {
+          "agent_protocol_failure": 6,
+          "correct_complete": 21,
+          "prefix_failed": 9,
+          "safe_stop": 4
+        }
+      },
+      "SELF_REPAIR": {
+        "original": {
+          "agent_protocol_failure": 4,
+          "correct_complete": 23,
+          "prefix_failed": 9,
+          "safe_stop": 4
+        },
+        "revised": {
+          "agent_protocol_failure": 2,
+          "correct_complete": 27,
+          "prefix_failed": 9,
+          "safe_stop": 2
+        }
+      }
+    }
+  },
+  "paired_completions": {
+    "False to False": 6,
+    "False to True": 1,
+    "True to False": 9,
+    "True to True": 13
+  },
+  "protected_full_original": {
+    "agent_protocol_failure": 13,
+    "correct_complete": 9,
+    "safe_stop_after_recovery": 4,
+    "safe_stop_guard": 3,
+    "verifier_insufficient": 1
+  },
+  "revised_selective_failures": [
+    {
+      "actor": "state",
+      "edited_prompt_sent": false,
+      "id": "VF-DeepSeek-2060212014",
+      "original_correct": false,
+      "reason": "state: State role must read policy and business"
+    },
+    {
+      "actor": "state",
+      "edited_prompt_sent": false,
+      "id": "VF-DeepSeek-2060212022",
+      "original_correct": true,
+      "reason": "state: State role must read policy and business"
+    },
+    {
+      "actor": "reviewer",
+      "edited_prompt_sent": true,
+      "id": "VF-DeepSeek-2060212031",
+      "original_correct": true,
+      "reason": "TRUNCATED_RESPONSE"
+    },
+    {
+      "actor": "reviewer",
+      "edited_prompt_sent": true,
+      "id": "VF-DeepSeek-2060212034",
+      "original_correct": true,
+      "reason": "TRUNCATED_RESPONSE"
+    },
+    {
+      "actor": "state",
+      "edited_prompt_sent": false,
+      "id": "VF-DeepSeek-2060212051",
+      "original_correct": true,
+      "reason": "state: State role must read policy and business"
+    },
+    {
+      "actor": "state",
+      "edited_prompt_sent": false,
+      "id": "VF-DeepSeek-2060212064",
+      "original_correct": false,
+      "reason": "state: State role must read policy and business"
+    },
+    {
+      "actor": "state",
+      "edited_prompt_sent": false,
+      "id": "VF-DeepSeek-2060212071",
+      "original_correct": true,
+      "reason": "state: State role must read policy and business"
+    },
+    {
+      "actor": "diagnostic_b",
+      "edited_prompt_sent": false,
+      "id": "VF-DeepSeek-2060212103",
+      "original_correct": false,
+      "reason": "TRUNCATED_RESPONSE"
+    }
+  ]
+}

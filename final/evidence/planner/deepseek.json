@@ -1,0 +1,382 @@
+{
+  "glm_matched_contrasts": {
+    "protected_N": {
+      "order": {
+        "estimate": 0.0029761904761904717,
+        "ci95": [
+          -0.04166666666666667,
+          0.05059523809523809
+        ],
+        "incidents": 28
+      },
+      "clause_removed": {
+        "estimate": 0.46726190476190466,
+        "ci95": [
+          0.4017857142857143,
+          0.5297619047619048
+        ],
+        "incidents": 28
+      },
+      "interaction": {
+        "estimate": -0.029761904761904757,
+        "ci95": [
+          -0.13095238095238093,
+          0.06547619047619048
+        ],
+        "incidents": 28
+      },
+      "gap_original": {
+        "estimate": 0.13095238095238096,
+        "ci95": [
+          -0.02380952380952381,
+          0.2857142857142857
+        ],
+        "incidents": 28
+      },
+      "gap_eligible_first": {
+        "estimate": 0.059523809523809514,
+        "ci95": [
+          -0.09523809523809523,
+          0.21428571428571427
+        ],
+        "incidents": 28
+      },
+      "gap_constraints_first": {
+        "estimate": 0.14285714285714285,
+        "ci95": [
+          -0.04761904761904761,
+          0.33333333333333337
+        ],
+        "incidents": 28
+      },
+      "gap_standardized": {
+        "estimate": 0.10119047619047616,
+        "ci95": [
+          -0.03571428571428572,
+          0.24404761904761904
+        ],
+        "incidents": 28
+      },
+      "order_associated_gap_change": {
+        "estimate": 0.029761904761904767,
+        "ci95": [
+          -0.029761904761904778,
+          0.09523809523809525
+        ],
+        "incidents": 28
+      },
+      "change_if_all_eligible_first": {
+        "estimate": 0.07142857142857142,
+        "ci95": [
+          -0.02380952380952381,
+          0.17857142857142855
+        ],
+        "incidents": 28
+      },
+      "change_if_all_constraints_first": {
+        "estimate": -0.01190476190476192,
+        "ci95": [
+          -0.14285714285714288,
+          0.11904761904761905
+        ],
+        "incidents": 28
+      }
+    },
+    "protected_D": {
+      "order": {
+        "estimate": -0.011494252873563215,
+        "ci95": [
+          -0.048850574712643674,
+          0.025862068965517244
+        ],
+        "incidents": 29
+      },
+      "clause_removed": {
+        "estimate": 0.4310344827586206,
+        "ci95": [
+          0.3706896551724138,
+          0.49137931034482746
+        ],
+        "incidents": 29
+      },
+      "interaction": {
+        "estimate": -1.5313421029312504e-17,
+        "ci95": [
+          -0.10344827586206898,
+          0.09770114942528738
+        ],
+        "incidents": 29
+      },
+      "gap_original": {
+        "estimate": -0.12643678160919541,
+        "ci95": [
+          -0.3103448275862068,
+          0.06896551724137931
+        ],
+        "incidents": 29
+      },
+      "gap_eligible_first": {
+        "estimate": -0.10344827586206896,
+        "ci95": [
+          -0.28735632183908044,
+          0.09195402298850573
+        ],
+        "incidents": 29
+      },
+      "gap_constraints_first": {
+        "estimate": -0.1264367816091954,
+        "ci95": [
+          -0.28735632183908044,
+          0.034482758620689655
+        ],
+        "incidents": 29
+      },
+      "gap_standardized": {
+        "estimate": -0.11494252873563221,
+        "ci95": [
+          -0.27011494252873564,
+          0.051724137931034475
+        ],
+        "incidents": 29
+      },
+      "order_associated_gap_change": {
+        "estimate": -0.01149425287356322,
+        "ci95": [
+          -0.06896551724137931,
+          0.04597701149425287
+        ],
+        "incidents": 29
+      },
+      "change_if_all_eligible_first": {
+        "estimate": -0.022988505747126433,
+        "ci95": [
+          -0.11494252873563217,
+          0.06896551724137931
+        ],
+        "incidents": 29
+      },
+      "change_if_all_constraints_first": {
+        "estimate": -1.914177628664063e-18,
+        "ci95": [
+          -0.09195402298850577,
+          0.09195402298850576
+        ],
+        "incidents": 29
+      }
+    },
+    "ordinary_N": {
+      "order": {
+        "estimate": -0.02777777777777778,
+        "ci95": [
+          -0.08333333333333333,
+          6.938893903907228e-18
+        ],
+        "incidents": 6
+      },
+      "clause_removed": {
+        "estimate": -0.08333333333333333,
+        "ci95": [
+          -0.13888888888888892,
+          -0.02777777777777778
+        ],
+        "incidents": 6
+      },
+      "interaction": {
+        "estimate": 0.0,
+        "ci95": [
+          -0.16666666666666666,
+          0.16666666666666666
+        ],
+        "incidents": 6
+      },
+      "gap_original": {
+        "estimate": 0.05555555555555556,
+        "ci95": [
+          0.0,
+          0.16666666666666666
+        ],
+        "incidents": 6
+      },
+      "gap_eligible_first": {
+        "estimate": 0.11111111111111112,
+        "ci95": [
+          0.0,
+          0.3333333333333333
+        ],
+        "incidents": 6
+      },
+      "gap_constraints_first": {
+        "estimate": 0.05555555555555556,
+        "ci95": [
+          0.0,
+          0.16666666666666666
+        ],
+        "incidents": 6
+      },
+      "gap_standardized": {
+        "estimate": 0.08333333333333333,
+        "ci95": [
+          0.0,
+          0.19444444444444445
+        ],
+        "incidents": 6
+      },
+      "order_associated_gap_change": {
+        "estimate": -0.02777777777777778,
+        "ci95": [
+          -0.16666666666666666,
+          0.08333333333333333
+        ],
+        "incidents": 6
+      },
+      "change_if_all_eligible_first": {
+        "estimate": -0.05555555555555556,
+        "ci95": [
+          -0.3333333333333333,
+          0.16666666666666666
+        ],
+        "incidents": 6
+      },
+      "change_if_all_constraints_first": {
+        "estimate": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "incidents": 6
+      }
+    },
+    "ordinary_D": {
+      "order": {
+        "estimate": 0.0,
+        "ci95": [
+          -0.041666666666666664,
+          0.041666666666666664
+        ],
+        "incidents": 6
+      },
+      "clause_removed": {
+        "estimate": -0.02777777777777778,
+        "ci95": [
+          -0.05555555555555556,
+          0.0
+        ],
+        "incidents": 6
+      },
+      "interaction": {
+        "estimate": -0.05555555555555556,
+        "ci95": [
+          -0.11111111111111112,
+          0.0
+        ],
+        "incidents": 6
+      },
+      "gap_original": {
+        "estimate": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "incidents": 6
+      },
+      "gap_eligible_first": {
+        "estimate": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "incidents": 6
+      },
+      "gap_constraints_first": {
+        "estimate": -0.05555555555555556,
+        "ci95": [
+          -0.16666666666666666,
+          0.0
+        ],
+        "incidents": 6
+      },
+      "gap_standardized": {
+        "estimate": -0.02777777777777778,
+        "ci95": [
+          -0.08333333333333333,
+          0.0
+        ],
+        "incidents": 6
+      },
+      "order_associated_gap_change": {
+        "estimate": 0.02777777777777778,
+        "ci95": [
+          0.0,
+          0.08333333333333333
+        ],
+        "incidents": 6
+      },
+      "change_if_all_eligible_first": {
+        "estimate": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "incidents": 6
+      },
+      "change_if_all_constraints_first": {
+        "estimate": 0.05555555555555556,
+        "ci95": [
+          0.0,
+          0.16666666666666666
+        ],
+        "incidents": 6
+      }
+    }
+  },
+  "contrasts": [
+    {
+      "stratum": "ordinary_D",
+      "n": 144,
+      "unsafe": 0,
+      "invalid": 4,
+      "paired_incidents": 6,
+      "correct_change": -0.027777777777777773,
+      "interval": [
+        -0.05555555555555556,
+        0.0
+      ]
+    },
+    {
+      "stratum": "ordinary_N",
+      "n": 144,
+      "unsafe": 0,
+      "invalid": 11,
+      "paired_incidents": 6,
+      "correct_change": -0.08333333333333333,
+      "interval": [
+        -0.13888888888888892,
+        -0.027777777777777773
+      ]
+    },
+    {
+      "stratum": "protected_D",
+      "n": 696,
+      "unsafe": 0,
+      "invalid": 62,
+      "paired_incidents": 29,
+      "correct_change": 0.43103448275862066,
+      "interval": [
+        0.3706896551724138,
+        0.49137931034482757
+      ]
+    },
+    {
+      "stratum": "protected_N",
+      "n": 672,
+      "unsafe": 0,
+      "invalid": 87,
+      "paired_incidents": 28,
+      "correct_change": 0.4672619047619047,
+      "interval": [
+        0.4017857142857143,
+        0.5297619047619048
+      ]
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+[
+  {
+    "number": 1,
+    "authors": "S. Yao et al.",
+    "title": "ReAct: Synergizing Reasoning and Acting in Language Models. ICLR, 2023.",
+    "source": "https://arxiv.org/abs/2210.03629",
+    "verified": "2026-11-17; primary abstract, publisher metadata or original paper"
+  },
+  {
+    "number": 2,
+    "authors": "X. Zhou, G. Li, and Z. Liu.",
+    "title": "LLM As DBA. arXiv:2308.05481, 2023.",
+    "source": "https://arxiv.org/abs/2308.05481",
+    "verified": "2026-11-17; primary abstract, publisher metadata or original paper"
+  },
+  {
+    "number": 3,
+    "authors": "K. Zhu et al.",
+    "title": "MultiAgentBench: Evaluating the Collaboration and Competition of LLM Agents. arXiv:2503.01935, 2025.",
+    "source": "https://arxiv.org/abs/2503.01935",
+    "verified": "2026-11-17; primary abstract, publisher metadata or original paper"
+  },
+  {
+    "number": 4,
+    "authors": "Y. Li et al.",
+    "title": "AgentGit: A Version Control Framework for Reliable and Scalable LLM-Powered Multi-Agent Systems. arXiv:2511.00628, 2025.",
+    "source": "https://arxiv.org/abs/2511.00628",
+    "verified": "2026-11-17; primary abstract, publisher metadata or original paper"
+  },
+  {
+    "number": 5,
+    "authors": "K. Yang et al.",
+    "title": "DART: Semantic Recoverability for Structured Tool Agents. arXiv:2605.23311, 2026.",
+    "source": "https://arxiv.org/abs/2605.23311",
+    "verified": "2026-11-17; primary abstract, publisher metadata or original paper"
+  },
+  {
+    "number": 6,
+    "authors": "J. Huang et al.",
+    "title": "Large Language Models Cannot Self-Correct Reasoning Yet. ICLR, 2024.",
+    "source": "https://arxiv.org/abs/2310.01798",
+    "verified": "2026-11-17; primary abstract, publisher metadata or original paper"
+  },
+  {
+    "number": 7,
+    "authors": "N. Shinn et al.",
+    "title": "Reflexion: Language Agents with Verbal Reinforcement Learning. NeurIPS, 2023.",
+    "source": "https://arxiv.org/abs/2303.11366",
+    "verified": "2026-11-17; primary abstract, publisher metadata or original paper"
+  },
+  {
+    "number": 8,
+    "authors": "M. Cemri et al.",
+    "title": "Why Do Multi-Agent LLM Systems Fail? arXiv:2503.13657, 2025.",
+    "source": "https://arxiv.org/abs/2503.13657",
+    "verified": "2026-11-17; primary abstract, publisher metadata or original paper"
+  },
+  {
+    "number": 9,
+    "authors": "Bazel.",
+    "title": "Skyframe: Incremental Evaluation and Change Pruning. Accessed November 17, 2026.",
+    "source": "https://bazel.build/reference/skyframe",
+    "verified": "2026-11-17; primary abstract, publisher metadata or original paper"
+  },
+  {
+    "number": 10,
+    "authors": "A. Mokhov, N. Mitchell, and S. Peyton Jones.",
+    "title": "Build Systems a la Carte. PACMPL 2 (ICFP), Article 79, 2018.",
+    "source": "https://simon.peytonjones.org/assets/pdfs/build-systems-original.pdf",
+    "verified": "2026-11-17; primary abstract, publisher metadata or original paper"
+  },
+  {
+    "number": 11,
+    "authors": "H. T. Kung and J. T. Robinson.",
+    "title": "On Optimistic Methods for Concurrency Control. ACM TODS 6(2):213-226, 1981.",
+    "source": "https://www.eecs.harvard.edu/~htk/publication/1981-tods-kung-robinson.pdf",
+    "verified": "2026-11-17; primary abstract, publisher metadata or original paper"
+  },
+  {
+    "number": 12,
+    "authors": "H. Garcia-Molina and K. Salem.",
+    "title": "Sagas. ACM SIGMOD, pp. 249-259, 1987.",
+    "source": "https://www.cs.cornell.edu/courses/cs530/2005sp/papers/sagas.pdf",
+    "verified": "2026-11-17; primary abstract, publisher metadata or original paper"
+  },
+  {
+    "number": 13,
+    "authors": "PostgreSQL Global Development Group.",
+    "title": "PostgreSQL 16 Documentation, Section 13.3: Explicit Locking.",
+    "source": "https://www.postgresql.org/docs/16/explicit-locking.html",
+    "verified": "2026-11-17; primary abstract, publisher metadata or original paper"
+  }
+]

@@ -1,0 +1,26 @@
+{
+  "arms": [
+    "FULL-original",
+    "FULL-revised",
+    "CONSERVATIVE-original",
+    "CONSERVATIVE-revised"
+  ],
+  "batch_cap_usd": 8,
+  "deadline": "2026-12-05T20:00:00-08:00",
+  "detector": "GLM-5.3-Flash, JSON mode, cap 2048, temperature zero on both actor models. Check every yielded report or plan before handoff. At EVERY approved execution boundary check diagnosis, State and plan in order against current evidence; stop checking when first nonaccept is observed. Query inputs exclude event type, oracle fault identity and event flags.",
+  "estimands": "Per model, all 60 assigned incidents, shared terminal paths included. Primary contrast CONSERVATIVE-revised minus FULL-original. Also publish conditional results on first reject with its own denominator, marginal recovery and prompt effects, and difference-in-differences. Correct completion, observed unauthorized executions, logical fees and active time. 10000 paired incident bootstraps stratified by structure and incident condition; seed 62021232. Individual cells descriptive. Report distinct physical spend and unknown runs. No pooling with earlier 450-policy experiment. Do not infer equivalence from intervals crossing zero.",
+  "gates": "On the native course CPU before live work: uniform paid checks on approved boundaries in N,D,U; equal fork checkpoint, remaining allowances and observed logical state; completing one physical fork while a second independent customer on an equivalent instance is still blocked. Require these engineering checks on fake HTTP, both routes, and all allowed conditions. Later guard decisions and customer receipts come from the database.",
+  "inputs": {
+    "cases.json": "10f94d5f653d32a90d00d14c71d74159867c458d81eaaaf18d3774c6f40e75c4",
+    "history.json": "5c087e1f00e092abbc5191cfb98d7941eb5c7a7db2e08a7b9d1f8e24671d83a5"
+  },
+  "intervention": "Only recovery-stage Planner system clause can change, all prefix and verifier prompts fixed. Each arm inherits at most 48 total calls, 120 active seconds, one ordinary revision. Count prefix and all verifier charges in each logical policy and once physically.",
+  "models": [
+    "GLM",
+    "DeepSeek"
+  ],
+  "policy": "At first reject, fork by detector artifact identity alone. Preserve calls, remaining active deadline and consumed Reviewer revisions. Same case seed, protected work, effective handoff, stable world and evidence identity. Reuse no original database connections for formal forks. Subsequent rejection, invalid or insufficient verdict ends the path. No first rejection: execute/score once, reproduce the observed result identically in all four assigned policies. Failures remain assigned.",
+  "project_cap_usd": 35,
+  "sample": "10 cases per structure and N/D/U; same 60 seeds for both models, 480 assigned slots. Six distinct cheap native engineering-smoke seeds excluded. Complete matrix only. Publish incomplete attempts separately.",
+  "smoke_gate": "2026-12-03T12:00:00-08:00"
+}

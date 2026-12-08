@@ -1,0 +1,23 @@
+{
+  "first_formal": {
+    "case": "VC-01-1-N",
+    "cycle_s": 35.524,
+    "later_matched_median_s": 80,
+    "matched_n": 7
+  },
+  "first_paid": {
+    "case": "VC-00-1-D",
+    "cycle_s": 68.815,
+    "later_matched_median_s": 94,
+    "matched_n": 7
+  },
+  "formal": 120,
+  "hub_spawn_seconds": null,
+  "initdb_seconds": null,
+  "median_formal_entry_to_first_task_bounds_s": [
+    0.0,
+    1.839
+  ],
+  "paid_smoke": 8,
+  "postgres_start_to_accept_ms": 10
+}

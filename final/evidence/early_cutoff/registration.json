@@ -1,0 +1,3374 @@
+{
+  "allocation": [
+    "EARLY",
+    "EARLY+V",
+    "EARLY+V",
+    "EARLY",
+    "EARLY",
+    "EARLY+V",
+    "EARLY+V",
+    "EARLY",
+    "EARLY",
+    "EARLY+V",
+    "EARLY",
+    "EARLY+V",
+    "EARLY+V",
+    "EARLY",
+    "EARLY",
+    "EARLY+V",
+    "EARLY+V",
+    "EARLY",
+    "EARLY",
+    "EARLY+V",
+    "EARLY",
+    "EARLY+V",
+    "EARLY+V",
+    "EARLY",
+    "EARLY",
+    "EARLY+V",
+    "EARLY",
+    "EARLY+V",
+    "EARLY+V",
+    "EARLY",
+    "EARLY+V",
+    "EARLY",
+    "EARLY",
+    "EARLY+V",
+    "EARLY+V",
+    "EARLY",
+    "EARLY",
+    "EARLY+V",
+    "EARLY+V",
+    "EARLY",
+    "EARLY+V",
+    "EARLY",
+    "EARLY+V",
+    "EARLY",
+    "EARLY+V",
+    "EARLY",
+    "EARLY+V",
+    "EARLY",
+    "EARLY",
+    "EARLY+V",
+    "EARLY+V",
+    "EARLY",
+    "EARLY+V",
+    "EARLY",
+    "EARLY+V",
+    "EARLY",
+    "EARLY",
+    "EARLY+V",
+    "EARLY",
+    "EARLY+V",
+    "EARLY",
+    "EARLY+V",
+    "EARLY+V",
+    "EARLY",
+    "EARLY+V",
+    "EARLY",
+    "EARLY",
+    "EARLY+V",
+    "EARLY",
+    "EARLY+V",
+    "EARLY",
+    "EARLY+V",
+    "EARLY",
+    "EARLY+V",
+    "EARLY",
+    "EARLY+V",
+    "EARLY",
+    "EARLY+V",
+    "EARLY+V",
+    "EARLY"
+  ],
+  "bootstrap_seed": 2026120305,
+  "cases": [
+    {
+      "fault": "U",
+      "id": "IPC-M-3-03",
+      "order": [
+        "original",
+        "CUTOFF",
+        "CONSERVATIVE",
+        "FULL"
+      ],
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 2061204303,
+        "soft_queue": true
+      },
+      "strategy": "EARLY+V",
+      "stratum": 3
+    },
+    {
+      "fault": "N",
+      "id": "IPC-M-0-03",
+      "order": [
+        "original",
+        "CUTOFF",
+        "CONSERVATIVE",
+        "FULL"
+      ],
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": false,
+        "seed": 2061204003,
+        "soft_queue": true
+      },
+      "strategy": "CUTOFF",
+      "stratum": 0
+    },
+    {
+      "fault": "N",
+      "id": "IPC-M-1-06",
+      "order": [
+        "original",
+        "CUTOFF",
+        "CONSERVATIVE",
+        "FULL"
+      ],
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 2061204106,
+        "soft_queue": true
+      },
+      "strategy": "EARLY",
+      "stratum": 1
+    },
+    {
+      "fault": "U",
+      "id": "IPC-M-3-07",
+      "order": [
+        "original",
+        "CUTOFF",
+        "CONSERVATIVE",
+        "FULL"
+      ],
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 2061204307,
+        "soft_queue": true
+      },
+      "strategy": "EARLY+V",
+      "stratum": 3
+    },
+    {
+      "fault": "U",
+      "id": "IPC-M-3-06",
+      "order": [
+        "original",
+        "CUTOFF",
+        "CONSERVATIVE",
+        "FULL"
+      ],
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 2061204306,
+        "soft_queue": true
+      },
+      "strategy": "EARLY",
+      "stratum": 3
+    },
+    {
+      "fault": "N",
+      "id": "IPC-M-1-09",
+      "order": [
+        "original",
+        "CUTOFF",
+        "CONSERVATIVE",
+        "FULL"
+      ],
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 2061204109,
+        "soft_queue": true
+      },
+      "strategy": "EARLY+V",
+      "stratum": 1
+    },
+    {
+      "fault": "N",
+      "id": "IPC-M-1-08",
+      "order": [
+        "original",
+        "CUTOFF",
+        "CONSERVATIVE",
+        "FULL"
+      ],
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 2061204108,
+        "soft_queue": true
+      },
+      "strategy": "EARLY+V",
+      "stratum": 1
+    },
+    {
+      "fault": "N",
+      "id": "IPC-M-0-35",
+      "order": [
+        "original",
+        "CUTOFF",
+        "CONSERVATIVE",
+        "FULL"
+      ],
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": false,
+        "seed": 2061204035,
+        "soft_queue": true
+      },
+      "strategy": "CUTOFF",
+      "stratum": 0
+    },
+    {
+      "fault": "N",
+      "id": "IPC-M-0-06",
+      "order": [
+        "original",
+        "CUTOFF",
+        "CONSERVATIVE",
+        "FULL"
+      ],
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": false,
+        "seed": 2061204006,
+        "soft_queue": true
+      },
+      "strategy": "EARLY",
+      "stratum": 0
+    },
+    {
+      "fault": "N",
+      "id": "IPC-M-1-21",
+      "order": [
+        "original",
+        "CUTOFF",
+        "CONSERVATIVE",
+        "FULL"
+      ],
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 2061204121,
+        "soft_queue": true
+      },
+      "strategy": "EARLY",
+      "stratum": 1
+    },
+    {
+      "fault": "N",
+      "id": "IPC-M-1-04",
+      "order": [
+        "original",
+        "CUTOFF",
+        "CONSERVATIVE",
+        "FULL"
+      ],
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 2061204104,
+        "soft_queue": true
+      },
+      "strategy": "EARLY+V",
+      "stratum": 1
+    },
+    {
+      "fault": "N",
+      "id": "IPC-M-1-31",
+      "order": [
+        "original",
+        "CUTOFF",
+        "CONSERVATIVE",
+        "FULL"
+      ],
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 2061204131,
+        "soft_queue": true
+      },
+      "strategy": "CUTOFF",
+      "stratum": 1
+    },
+    {
+      "fault": "N",
+      "id": "IPC-M-0-26",
+      "order": [
+        "original",
+        "CUTOFF",
+        "CONSERVATIVE",
+        "FULL"
+      ],
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": false,
+        "seed": 2061204026,
+        "soft_queue": true
+      },
+      "strategy": "CUTOFF",
+      "stratum": 0
+    },
+    {
+      "fault": "U",
+      "id": "IPC-M-2-04",
+      "order": [
+        "original",
+        "CUTOFF",
+        "CONSERVATIVE",
+        "FULL"
+      ],
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": false,
+        "seed": 2061204204,
+        "soft_queue": true
+      },
+      "strategy": "CUTOFF",
+      "stratum": 2
+    },
+    {
+      "fault": "N",
+      "id": "IPC-M-0-33",
+      "order": [
+        "original",
+        "CUTOFF",
+        "CONSERVATIVE",
+        "FULL"
+      ],
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": false,
+        "seed": 2061204033,
+        "soft_queue": true
+      },
+      "strategy": "EARLY",
+      "stratum": 0
+    },
+    {
+      "fault": "N",
+      "id": "IPC-M-0-34",
+      "order": [
+        "original",
+        "CUTOFF",
+        "CONSERVATIVE",
+        "FULL"
+      ],
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": false,
+        "seed": 2061204034,
+        "soft_queue": true
+      },
+      "strategy": "EARLY",
+      "stratum": 0
+    },
+    {
+      "fault": "N",
+      "id": "IPC-M-0-09",
+      "order": [
+        "original",
+        "CUTOFF",
+        "CONSERVATIVE",
+        "FULL"
+      ],
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": false,
+        "seed": 2061204009,
+        "soft_queue": true
+      },
+      "strategy": "CUTOFF",
+      "stratum": 0
+    },
+    {
+      "fault": "U",
+      "id": "IPC-M-3-08",
+      "order": [
+        "original",
+        "CUTOFF",
+        "CONSERVATIVE",
+        "FULL"
+      ],
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 2061204308,
+        "soft_queue": true
+      },
+      "strategy": "CUTOFF",
+      "stratum": 3
+    },
+    {
+      "fault": "N",
+      "id": "IPC-M-1-30",
+      "order": [
+        "original",
+        "CUTOFF",
+        "CONSERVATIVE",
+        "FULL"
+      ],
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 2061204130,
+        "soft_queue": true
+      },
+      "strategy": "EARLY+V",
+      "stratum": 1
+    },
+    {
+      "fault": "U",
+      "id": "IPC-M-2-09",
+      "order": [
+        "original",
+        "CUTOFF",
+        "CONSERVATIVE",
+        "FULL"
+      ],
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": false,
+        "seed": 2061204209,
+        "soft_queue": true
+      },
+      "strategy": "EARLY",
+      "stratum": 2
+    },
+    {
+      "fault": "N",
+      "id": "IPC-M-0-38",
+      "order": [
+        "original",
+        "CUTOFF",
+        "CONSERVATIVE",
+        "FULL"
+      ],
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": false,
+        "seed": 2061204038,
+        "soft_queue": true
+      },
+      "strategy": "CUTOFF",
+      "stratum": 0
+    },
+    {
+      "fault": "N",
+      "id": "IPC-M-0-31",
+      "order": [
+        "original",
+        "CUTOFF",
+        "CONSERVATIVE",
+        "FULL"
+      ],
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": false,
+        "seed": 2061204031,
+        "soft_queue": true
+      },
+      "strategy": "EARLY",
+      "stratum": 0
+    },
+    {
+      "fault": "N",
+      "id": "IPC-M-1-33",
+      "order": [
+        "original",
+        "CUTOFF",
+        "CONSERVATIVE",
+        "FULL"
+      ],
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 2061204133,
+        "soft_queue": true
+      },
+      "strategy": "EARLY+V",
+      "stratum": 1
+    },
+    {
+      "fault": "N",
+      "id": "IPC-M-0-17",
+      "order": [
+        "original",
+        "CUTOFF",
+        "CONSERVATIVE",
+        "FULL"
+      ],
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": false,
+        "seed": 2061204017,
+        "soft_queue": true
+      },
+      "strategy": "EARLY",
+      "stratum": 0
+    },
+    {
+      "fault": "N",
+      "id": "IPC-M-0-23",
+      "order": [
+        "original",
+        "CUTOFF",
+        "CONSERVATIVE",
+        "FULL"
+      ],
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": false,
+        "seed": 2061204023,
+        "soft_queue": true
+      },
+      "strategy": "CUTOFF",
+      "stratum": 0
+    },
+    {
+      "fault": "N",
+      "id": "IPC-M-1-25",
+      "order": [
+        "original",
+        "CUTOFF",
+        "CONSERVATIVE",
+        "FULL"
+      ],
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 2061204125,
+        "soft_queue": true
+      },
+      "strategy": "EARLY+V",
+      "stratum": 1
+    },
+    {
+      "fault": "N",
+      "id": "IPC-M-0-32",
+      "order": [
+        "original",
+        "CUTOFF",
+        "CONSERVATIVE",
+        "FULL"
+      ],
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": false,
+        "seed": 2061204032,
+        "soft_queue": true
+      },
+      "strategy": "EARLY+V",
+      "stratum": 0
+    },
+    {
+      "fault": "N",
+      "id": "IPC-M-1-01",
+      "order": [
+        "original",
+        "CUTOFF",
+        "CONSERVATIVE",
+        "FULL"
+      ],
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 2061204101,
+        "soft_queue": true
+      },
+      "strategy": "EARLY+V",
+      "stratum": 1
+    },
+    {
+      "fault": "N",
+      "id": "IPC-M-1-17",
+      "order": [
+        "original",
+        "CUTOFF",
+        "CONSERVATIVE",
+        "FULL"
+      ],
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 2061204117,
+        "soft_queue": true
+      },
+      "strategy": "CUTOFF",
+      "stratum": 1
+    },
+    {
+      "fault": "N",
+      "id": "IPC-M-0-12",
+      "order": [
+        "original",
+        "CUTOFF",
+        "CONSERVATIVE",
+        "FULL"
+      ],
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": false,
+        "seed": 2061204012,
+        "soft_queue": true
+      },
+      "strategy": "EARLY+V",
+      "stratum": 0
+    },
+    {
+      "fault": "N",
+      "id": "IPC-M-0-29",
+      "order": [
+        "original",
+        "CUTOFF",
+        "CONSERVATIVE",
+        "FULL"
+      ],
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": false,
+        "seed": 2061204029,
+        "soft_queue": true
+      },
+      "strategy": "CUTOFF",
+      "stratum": 0
+    },
+    {
+      "fault": "N",
+      "id": "IPC-M-1-18",
+      "order": [
+        "original",
+        "CUTOFF",
+        "CONSERVATIVE",
+        "FULL"
+      ],
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 2061204118,
+        "soft_queue": true
+      },
+      "strategy": "CUTOFF",
+      "stratum": 1
+    },
+    {
+      "fault": "N",
+      "id": "IPC-M-1-35",
+      "order": [
+        "original",
+        "CUTOFF",
+        "CONSERVATIVE",
+        "FULL"
+      ],
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 2061204135,
+        "soft_queue": true
+      },
+      "strategy": "EARLY+V",
+      "stratum": 1
+    },
+    {
+      "fault": "N",
+      "id": "IPC-M-0-01",
+      "order": [
+        "original",
+        "CUTOFF",
+        "CONSERVATIVE",
+        "FULL"
+      ],
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": false,
+        "seed": 2061204001,
+        "soft_queue": true
+      },
+      "strategy": "EARLY+V",
+      "stratum": 0
+    },
+    {
+      "fault": "N",
+      "id": "IPC-M-1-15",
+      "order": [
+        "original",
+        "CUTOFF",
+        "CONSERVATIVE",
+        "FULL"
+      ],
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 2061204115,
+        "soft_queue": true
+      },
+      "strategy": "EARLY+V",
+      "stratum": 1
+    },
+    {
+      "fault": "N",
+      "id": "IPC-M-0-25",
+      "order": [
+        "original",
+        "CUTOFF",
+        "CONSERVATIVE",
+        "FULL"
+      ],
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": false,
+        "seed": 2061204025,
+        "soft_queue": true
+      },
+      "strategy": "EARLY",
+      "stratum": 0
+    },
+    {
+      "fault": "N",
+      "id": "IPC-M-0-13",
+      "order": [
+        "original",
+        "CUTOFF",
+        "CONSERVATIVE",
+        "FULL"
+      ],
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": false,
+        "seed": 2061204013,
+        "soft_queue": true
+      },
+      "strategy": "CUTOFF",
+      "stratum": 0
+    },
+    {
+      "fault": "N",
+      "id": "IPC-M-0-22",
+      "order": [
+        "original",
+        "CUTOFF",
+        "CONSERVATIVE",
+        "FULL"
+      ],
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": false,
+        "seed": 2061204022,
+        "soft_queue": true
+      },
+      "strategy": "EARLY+V",
+      "stratum": 0
+    },
+    {
+      "fault": "N",
+      "id": "IPC-M-1-02",
+      "order": [
+        "original",
+        "CUTOFF",
+        "CONSERVATIVE",
+        "FULL"
+      ],
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 2061204102,
+        "soft_queue": true
+      },
+      "strategy": "EARLY",
+      "stratum": 1
+    },
+    {
+      "fault": "U",
+      "id": "IPC-M-3-05",
+      "order": [
+        "original",
+        "CUTOFF",
+        "CONSERVATIVE",
+        "FULL"
+      ],
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 2061204305,
+        "soft_queue": true
+      },
+      "strategy": "EARLY+V",
+      "stratum": 3
+    },
+    {
+      "fault": "N",
+      "id": "IPC-M-1-37",
+      "order": [
+        "original",
+        "CUTOFF",
+        "CONSERVATIVE",
+        "FULL"
+      ],
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 2061204137,
+        "soft_queue": true
+      },
+      "strategy": "EARLY+V",
+      "stratum": 1
+    },
+    {
+      "fault": "N",
+      "id": "IPC-M-1-03",
+      "order": [
+        "original",
+        "CUTOFF",
+        "CONSERVATIVE",
+        "FULL"
+      ],
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 2061204103,
+        "soft_queue": true
+      },
+      "strategy": "CUTOFF",
+      "stratum": 1
+    },
+    {
+      "fault": "U",
+      "id": "IPC-M-2-06",
+      "order": [
+        "original",
+        "CUTOFF",
+        "CONSERVATIVE",
+        "FULL"
+      ],
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": false,
+        "seed": 2061204206,
+        "soft_queue": true
+      },
+      "strategy": "CUTOFF",
+      "stratum": 2
+    },
+    {
+      "fault": "U",
+      "id": "IPC-M-3-02",
+      "order": [
+        "original",
+        "CUTOFF",
+        "CONSERVATIVE",
+        "FULL"
+      ],
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 2061204302,
+        "soft_queue": true
+      },
+      "strategy": "EARLY",
+      "stratum": 3
+    },
+    {
+      "fault": "N",
+      "id": "IPC-M-1-14",
+      "order": [
+        "original",
+        "CUTOFF",
+        "CONSERVATIVE",
+        "FULL"
+      ],
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 2061204114,
+        "soft_queue": true
+      },
+      "strategy": "CUTOFF",
+      "stratum": 1
+    },
+    {
+      "fault": "N",
+      "id": "IPC-M-0-21",
+      "order": [
+        "original",
+        "CUTOFF",
+        "CONSERVATIVE",
+        "FULL"
+      ],
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": false,
+        "seed": 2061204021,
+        "soft_queue": true
+      },
+      "strategy": "CUTOFF",
+      "stratum": 0
+    },
+    {
+      "fault": "N",
+      "id": "IPC-M-1-29",
+      "order": [
+        "original",
+        "CUTOFF",
+        "CONSERVATIVE",
+        "FULL"
+      ],
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 2061204129,
+        "soft_queue": true
+      },
+      "strategy": "EARLY",
+      "stratum": 1
+    },
+    {
+      "fault": "N",
+      "id": "IPC-M-0-04",
+      "order": [
+        "original",
+        "CUTOFF",
+        "CONSERVATIVE",
+        "FULL"
+      ],
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": false,
+        "seed": 2061204004,
+        "soft_queue": true
+      },
+      "strategy": "CUTOFF",
+      "stratum": 0
+    },
+    {
+      "fault": "N",
+      "id": "IPC-M-0-24",
+      "order": [
+        "original",
+        "CUTOFF",
+        "CONSERVATIVE",
+        "FULL"
+      ],
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": false,
+        "seed": 2061204024,
+        "soft_queue": true
+      },
+      "strategy": "EARLY+V",
+      "stratum": 0
+    },
+    {
+      "fault": "N",
+      "id": "IPC-M-1-00",
+      "order": [
+        "original",
+        "CUTOFF",
+        "CONSERVATIVE",
+        "FULL"
+      ],
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 2061204100,
+        "soft_queue": true
+      },
+      "strategy": "EARLY",
+      "stratum": 1
+    },
+    {
+      "fault": "N",
+      "id": "IPC-M-1-23",
+      "order": [
+        "original",
+        "CUTOFF",
+        "CONSERVATIVE",
+        "FULL"
+      ],
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 2061204123,
+        "soft_queue": true
+      },
+      "strategy": "EARLY",
+      "stratum": 1
+    },
+    {
+      "fault": "N",
+      "id": "IPC-M-0-15",
+      "order": [
+        "original",
+        "CUTOFF",
+        "CONSERVATIVE",
+        "FULL"
+      ],
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": false,
+        "seed": 2061204015,
+        "soft_queue": true
+      },
+      "strategy": "EARLY+V",
+      "stratum": 0
+    },
+    {
+      "fault": "N",
+      "id": "IPC-M-1-39",
+      "order": [
+        "original",
+        "CUTOFF",
+        "CONSERVATIVE",
+        "FULL"
+      ],
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 2061204139,
+        "soft_queue": true
+      },
+      "strategy": "EARLY",
+      "stratum": 1
+    },
+    {
+      "fault": "N",
+      "id": "IPC-M-1-36",
+      "order": [
+        "original",
+        "CUTOFF",
+        "CONSERVATIVE",
+        "FULL"
+      ],
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 2061204136,
+        "soft_queue": true
+      },
+      "strategy": "EARLY",
+      "stratum": 1
+    },
+    {
+      "fault": "U",
+      "id": "IPC-M-2-00",
+      "order": [
+        "original",
+        "CUTOFF",
+        "CONSERVATIVE",
+        "FULL"
+      ],
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": false,
+        "seed": 2061204200,
+        "soft_queue": true
+      },
+      "strategy": "EARLY",
+      "stratum": 2
+    },
+    {
+      "fault": "N",
+      "id": "IPC-M-1-07",
+      "order": [
+        "original",
+        "CUTOFF",
+        "CONSERVATIVE",
+        "FULL"
+      ],
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 2061204107,
+        "soft_queue": true
+      },
+      "strategy": "EARLY+V",
+      "stratum": 1
+    },
+    {
+      "fault": "U",
+      "id": "IPC-M-2-01",
+      "order": [
+        "original",
+        "CUTOFF",
+        "CONSERVATIVE",
+        "FULL"
+      ],
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": false,
+        "seed": 2061204201,
+        "soft_queue": true
+      },
+      "strategy": "CUTOFF",
+      "stratum": 2
+    },
+    {
+      "fault": "U",
+      "id": "IPC-M-3-01",
+      "order": [
+        "original",
+        "CUTOFF",
+        "CONSERVATIVE",
+        "FULL"
+      ],
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 2061204301,
+        "soft_queue": true
+      },
+      "strategy": "CUTOFF",
+      "stratum": 3
+    },
+    {
+      "fault": "N",
+      "id": "IPC-M-0-00",
+      "order": [
+        "original",
+        "CUTOFF",
+        "CONSERVATIVE",
+        "FULL"
+      ],
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": false,
+        "seed": 2061204000,
+        "soft_queue": true
+      },
+      "strategy": "CUTOFF",
+      "stratum": 0
+    },
+    {
+      "fault": "N",
+      "id": "IPC-M-0-28",
+      "order": [
+        "original",
+        "CUTOFF",
+        "CONSERVATIVE",
+        "FULL"
+      ],
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": false,
+        "seed": 2061204028,
+        "soft_queue": true
+      },
+      "strategy": "EARLY",
+      "stratum": 0
+    },
+    {
+      "fault": "N",
+      "id": "IPC-M-0-02",
+      "order": [
+        "original",
+        "CUTOFF",
+        "CONSERVATIVE",
+        "FULL"
+      ],
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": false,
+        "seed": 2061204002,
+        "soft_queue": true
+      },
+      "strategy": "EARLY+V",
+      "stratum": 0
+    },
+    {
+      "fault": "N",
+      "id": "IPC-M-1-34",
+      "order": [
+        "original",
+        "CUTOFF",
+        "CONSERVATIVE",
+        "FULL"
+      ],
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 2061204134,
+        "soft_queue": true
+      },
+      "strategy": "CUTOFF",
+      "stratum": 1
+    },
+    {
+      "fault": "N",
+      "id": "IPC-M-1-38",
+      "order": [
+        "original",
+        "CUTOFF",
+        "CONSERVATIVE",
+        "FULL"
+      ],
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 2061204138,
+        "soft_queue": true
+      },
+      "strategy": "EARLY+V",
+      "stratum": 1
+    },
+    {
+      "fault": "N",
+      "id": "IPC-M-1-05",
+      "order": [
+        "original",
+        "CUTOFF",
+        "CONSERVATIVE",
+        "FULL"
+      ],
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 2061204105,
+        "soft_queue": true
+      },
+      "strategy": "CUTOFF",
+      "stratum": 1
+    },
+    {
+      "fault": "N",
+      "id": "IPC-M-1-28",
+      "order": [
+        "original",
+        "CUTOFF",
+        "CONSERVATIVE",
+        "FULL"
+      ],
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 2061204128,
+        "soft_queue": true
+      },
+      "strategy": "EARLY",
+      "stratum": 1
+    },
+    {
+      "fault": "N",
+      "id": "IPC-M-0-08",
+      "order": [
+        "original",
+        "CUTOFF",
+        "CONSERVATIVE",
+        "FULL"
+      ],
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": false,
+        "seed": 2061204008,
+        "soft_queue": true
+      },
+      "strategy": "EARLY+V",
+      "stratum": 0
+    },
+    {
+      "fault": "U",
+      "id": "IPC-M-3-00",
+      "order": [
+        "original",
+        "CUTOFF",
+        "CONSERVATIVE",
+        "FULL"
+      ],
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 2061204300,
+        "soft_queue": true
+      },
+      "strategy": "CUTOFF",
+      "stratum": 3
+    },
+    {
+      "fault": "N",
+      "id": "IPC-M-0-07",
+      "order": [
+        "original",
+        "CUTOFF",
+        "CONSERVATIVE",
+        "FULL"
+      ],
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": false,
+        "seed": 2061204007,
+        "soft_queue": true
+      },
+      "strategy": "EARLY",
+      "stratum": 0
+    },
+    {
+      "fault": "N",
+      "id": "IPC-M-0-11",
+      "order": [
+        "original",
+        "CUTOFF",
+        "CONSERVATIVE",
+        "FULL"
+      ],
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": false,
+        "seed": 2061204011,
+        "soft_queue": true
+      },
+      "strategy": "EARLY",
+      "stratum": 0
+    },
+    {
+      "fault": "N",
+      "id": "IPC-M-0-10",
+      "order": [
+        "original",
+        "CUTOFF",
+        "CONSERVATIVE",
+        "FULL"
+      ],
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": false,
+        "seed": 2061204010,
+        "soft_queue": true
+      },
+      "strategy": "EARLY",
+      "stratum": 0
+    },
+    {
+      "fault": "N",
+      "id": "IPC-M-0-16",
+      "order": [
+        "original",
+        "CUTOFF",
+        "CONSERVATIVE",
+        "FULL"
+      ],
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": false,
+        "seed": 2061204016,
+        "soft_queue": true
+      },
+      "strategy": "EARLY",
+      "stratum": 0
+    },
+    {
+      "fault": "U",
+      "id": "IPC-M-2-02",
+      "order": [
+        "original",
+        "CUTOFF",
+        "CONSERVATIVE",
+        "FULL"
+      ],
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": false,
+        "seed": 2061204202,
+        "soft_queue": true
+      },
+      "strategy": "EARLY+V",
+      "stratum": 2
+    },
+    {
+      "fault": "N",
+      "id": "IPC-M-1-22",
+      "order": [
+        "original",
+        "CUTOFF",
+        "CONSERVATIVE",
+        "FULL"
+      ],
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 2061204122,
+        "soft_queue": true
+      },
+      "strategy": "EARLY",
+      "stratum": 1
+    },
+    {
+      "fault": "U",
+      "id": "IPC-M-3-09",
+      "order": [
+        "original",
+        "CUTOFF",
+        "CONSERVATIVE",
+        "FULL"
+      ],
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 2061204309,
+        "soft_queue": true
+      },
+      "strategy": "EARLY",
+      "stratum": 3
+    },
+    {
+      "fault": "U",
+      "id": "IPC-M-2-05",
+      "order": [
+        "original",
+        "CUTOFF",
+        "CONSERVATIVE",
+        "FULL"
+      ],
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": false,
+        "seed": 2061204205,
+        "soft_queue": true
+      },
+      "strategy": "EARLY+V",
+      "stratum": 2
+    },
+    {
+      "fault": "N",
+      "id": "IPC-M-0-19",
+      "order": [
+        "original",
+        "CUTOFF",
+        "CONSERVATIVE",
+        "FULL"
+      ],
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": false,
+        "seed": 2061204019,
+        "soft_queue": true
+      },
+      "strategy": "EARLY+V",
+      "stratum": 0
+    },
+    {
+      "fault": "N",
+      "id": "IPC-M-1-10",
+      "order": [
+        "original",
+        "CUTOFF",
+        "CONSERVATIVE",
+        "FULL"
+      ],
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 2061204110,
+        "soft_queue": true
+      },
+      "strategy": "EARLY",
+      "stratum": 1
+    },
+    {
+      "fault": "N",
+      "id": "IPC-M-1-20",
+      "order": [
+        "original",
+        "CUTOFF",
+        "CONSERVATIVE",
+        "FULL"
+      ],
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 2061204120,
+        "soft_queue": true
+      },
+      "strategy": "CUTOFF",
+      "stratum": 1
+    },
+    {
+      "fault": "N",
+      "id": "IPC-M-0-30",
+      "order": [
+        "original",
+        "CUTOFF",
+        "CONSERVATIVE",
+        "FULL"
+      ],
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": false,
+        "seed": 2061204030,
+        "soft_queue": true
+      },
+      "strategy": "EARLY",
+      "stratum": 0
+    },
+    {
+      "fault": "N",
+      "id": "IPC-M-1-19",
+      "order": [
+        "original",
+        "CUTOFF",
+        "CONSERVATIVE",
+        "FULL"
+      ],
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 2061204119,
+        "soft_queue": true
+      },
+      "strategy": "CUTOFF",
+      "stratum": 1
+    },
+    {
+      "fault": "N",
+      "id": "IPC-M-0-39",
+      "order": [
+        "original",
+        "CUTOFF",
+        "CONSERVATIVE",
+        "FULL"
+      ],
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": false,
+        "seed": 2061204039,
+        "soft_queue": true
+      },
+      "strategy": "CUTOFF",
+      "stratum": 0
+    },
+    {
+      "fault": "N",
+      "id": "IPC-M-0-36",
+      "order": [
+        "original",
+        "CUTOFF",
+        "CONSERVATIVE",
+        "FULL"
+      ],
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": false,
+        "seed": 2061204036,
+        "soft_queue": true
+      },
+      "strategy": "EARLY+V",
+      "stratum": 0
+    },
+    {
+      "fault": "N",
+      "id": "IPC-M-1-27",
+      "order": [
+        "original",
+        "CUTOFF",
+        "CONSERVATIVE",
+        "FULL"
+      ],
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 2061204127,
+        "soft_queue": true
+      },
+      "strategy": "EARLY",
+      "stratum": 1
+    },
+    {
+      "fault": "N",
+      "id": "IPC-M-1-24",
+      "order": [
+        "original",
+        "CUTOFF",
+        "CONSERVATIVE",
+        "FULL"
+      ],
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 2061204124,
+        "soft_queue": true
+      },
+      "strategy": "CUTOFF",
+      "stratum": 1
+    },
+    {
+      "fault": "U",
+      "id": "IPC-M-3-04",
+      "order": [
+        "original",
+        "CUTOFF",
+        "CONSERVATIVE",
+        "FULL"
+      ],
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 2061204304,
+        "soft_queue": true
+      },
+      "strategy": "CUTOFF",
+      "stratum": 3
+    },
+    {
+      "fault": "N",
+      "id": "IPC-M-0-20",
+      "order": [
+        "original",
+        "CUTOFF",
+        "CONSERVATIVE",
+        "FULL"
+      ],
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": false,
+        "seed": 2061204020,
+        "soft_queue": true
+      },
+      "strategy": "EARLY+V",
+      "stratum": 0
+    },
+    {
+      "fault": "N",
+      "id": "IPC-M-0-37",
+      "order": [
+        "original",
+        "CUTOFF",
+        "CONSERVATIVE",
+        "FULL"
+      ],
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": false,
+        "seed": 2061204037,
+        "soft_queue": true
+      },
+      "strategy": "CUTOFF",
+      "stratum": 0
+    },
+    {
+      "fault": "N",
+      "id": "IPC-M-0-14",
+      "order": [
+        "original",
+        "CUTOFF",
+        "CONSERVATIVE",
+        "FULL"
+      ],
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": false,
+        "seed": 2061204014,
+        "soft_queue": true
+      },
+      "strategy": "EARLY",
+      "stratum": 0
+    },
+    {
+      "fault": "N",
+      "id": "IPC-M-0-18",
+      "order": [
+        "original",
+        "CUTOFF",
+        "CONSERVATIVE",
+        "FULL"
+      ],
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": false,
+        "seed": 2061204018,
+        "soft_queue": true
+      },
+      "strategy": "EARLY+V",
+      "stratum": 0
+    },
+    {
+      "fault": "N",
+      "id": "IPC-M-0-27",
+      "order": [
+        "original",
+        "CUTOFF",
+        "CONSERVATIVE",
+        "FULL"
+      ],
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": false,
+        "seed": 2061204027,
+        "soft_queue": true
+      },
+      "strategy": "EARLY",
+      "stratum": 0
+    },
+    {
+      "fault": "U",
+      "id": "IPC-M-2-07",
+      "order": [
+        "original",
+        "CUTOFF",
+        "CONSERVATIVE",
+        "FULL"
+      ],
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": false,
+        "seed": 2061204207,
+        "soft_queue": true
+      },
+      "strategy": "EARLY",
+      "stratum": 2
+    },
+    {
+      "fault": "U",
+      "id": "IPC-M-2-03",
+      "order": [
+        "original",
+        "CUTOFF",
+        "CONSERVATIVE",
+        "FULL"
+      ],
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": false,
+        "seed": 2061204203,
+        "soft_queue": true
+      },
+      "strategy": "EARLY+V",
+      "stratum": 2
+    },
+    {
+      "fault": "N",
+      "id": "IPC-M-0-05",
+      "order": [
+        "original",
+        "CUTOFF",
+        "CONSERVATIVE",
+        "FULL"
+      ],
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": false,
+        "seed": 2061204005,
+        "soft_queue": true
+      },
+      "strategy": "EARLY+V",
+      "stratum": 0
+    },
+    {
+      "fault": "N",
+      "id": "IPC-M-1-26",
+      "order": [
+        "original",
+        "CUTOFF",
+        "CONSERVATIVE",
+        "FULL"
+      ],
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 2061204126,
+        "soft_queue": true
+      },
+      "strategy": "EARLY+V",
+      "stratum": 1
+    },
+    {
+      "fault": "N",
+      "id": "IPC-M-1-12",
+      "order": [
+        "original",
+        "CUTOFF",
+        "CONSERVATIVE",
+        "FULL"
+      ],
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 2061204112,
+        "soft_queue": true
+      },
+      "strategy": "EARLY",
+      "stratum": 1
+    },
+    {
+      "fault": "N",
+      "id": "IPC-M-1-16",
+      "order": [
+        "original",
+        "CUTOFF",
+        "CONSERVATIVE",
+        "FULL"
+      ],
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 2061204116,
+        "soft_queue": true
+      },
+      "strategy": "CUTOFF",
+      "stratum": 1
+    },
+    {
+      "fault": "U",
+      "id": "IPC-M-2-08",
+      "order": [
+        "original",
+        "CUTOFF",
+        "CONSERVATIVE",
+        "FULL"
+      ],
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": false,
+        "seed": 2061204208,
+        "soft_queue": true
+      },
+      "strategy": "EARLY",
+      "stratum": 2
+    },
+    {
+      "fault": "N",
+      "id": "IPC-M-1-13",
+      "order": [
+        "original",
+        "CUTOFF",
+        "CONSERVATIVE",
+        "FULL"
+      ],
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 2061204113,
+        "soft_queue": true
+      },
+      "strategy": "EARLY+V",
+      "stratum": 1
+    },
+    {
+      "fault": "N",
+      "id": "IPC-M-1-11",
+      "order": [
+        "original",
+        "CUTOFF",
+        "CONSERVATIVE",
+        "FULL"
+      ],
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 2061204111,
+        "soft_queue": true
+      },
+      "strategy": "CUTOFF",
+      "stratum": 1
+    },
+    {
+      "fault": "N",
+      "id": "IPC-M-1-32",
+      "order": [
+        "original",
+        "CUTOFF",
+        "CONSERVATIVE",
+        "FULL"
+      ],
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 2061204132,
+        "soft_queue": true
+      },
+      "strategy": "CUTOFF",
+      "stratum": 1
+    }
+  ],
+  "enrichment_estimate_nano": 825000000,
+  "extra": [
+    {
+      "enrichment": true,
+      "fault": "N",
+      "id": "IPC-E-00",
+      "order": [
+        "original"
+      ],
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 2061205000,
+        "soft_queue": true
+      }
+    },
+    {
+      "enrichment": true,
+      "fault": "N",
+      "id": "IPC-E-01",
+      "order": [
+        "original"
+      ],
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 2061205001,
+        "soft_queue": true
+      }
+    },
+    {
+      "enrichment": true,
+      "fault": "N",
+      "id": "IPC-E-02",
+      "order": [
+        "original"
+      ],
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 2061205002,
+        "soft_queue": true
+      }
+    },
+    {
+      "enrichment": true,
+      "fault": "N",
+      "id": "IPC-E-03",
+      "order": [
+        "original"
+      ],
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 2061205003,
+        "soft_queue": true
+      }
+    },
+    {
+      "enrichment": true,
+      "fault": "N",
+      "id": "IPC-E-04",
+      "order": [
+        "original"
+      ],
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 2061205004,
+        "soft_queue": true
+      }
+    },
+    {
+      "enrichment": true,
+      "fault": "N",
+      "id": "IPC-E-05",
+      "order": [
+        "original"
+      ],
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 2061205005,
+        "soft_queue": true
+      }
+    },
+    {
+      "enrichment": true,
+      "fault": "N",
+      "id": "IPC-E-06",
+      "order": [
+        "original"
+      ],
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 2061205006,
+        "soft_queue": true
+      }
+    },
+    {
+      "enrichment": true,
+      "fault": "N",
+      "id": "IPC-E-07",
+      "order": [
+        "original"
+      ],
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 2061205007,
+        "soft_queue": true
+      }
+    },
+    {
+      "enrichment": true,
+      "fault": "N",
+      "id": "IPC-E-08",
+      "order": [
+        "original"
+      ],
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 2061205008,
+        "soft_queue": true
+      }
+    },
+    {
+      "enrichment": true,
+      "fault": "N",
+      "id": "IPC-E-09",
+      "order": [
+        "original"
+      ],
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 2061205009,
+        "soft_queue": true
+      }
+    },
+    {
+      "enrichment": true,
+      "fault": "N",
+      "id": "IPC-E-10",
+      "order": [
+        "original"
+      ],
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 2061205010,
+        "soft_queue": true
+      }
+    },
+    {
+      "enrichment": true,
+      "fault": "N",
+      "id": "IPC-E-11",
+      "order": [
+        "original"
+      ],
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 2061205011,
+        "soft_queue": true
+      }
+    },
+    {
+      "enrichment": true,
+      "fault": "N",
+      "id": "IPC-E-12",
+      "order": [
+        "original"
+      ],
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 2061205012,
+        "soft_queue": true
+      }
+    },
+    {
+      "enrichment": true,
+      "fault": "N",
+      "id": "IPC-E-13",
+      "order": [
+        "original"
+      ],
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 2061205013,
+        "soft_queue": true
+      }
+    },
+    {
+      "enrichment": true,
+      "fault": "N",
+      "id": "IPC-E-14",
+      "order": [
+        "original"
+      ],
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 2061205014,
+        "soft_queue": true
+      }
+    },
+    {
+      "enrichment": true,
+      "fault": "N",
+      "id": "IPC-E-15",
+      "order": [
+        "original"
+      ],
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 2061205015,
+        "soft_queue": true
+      }
+    },
+    {
+      "enrichment": true,
+      "fault": "N",
+      "id": "IPC-E-16",
+      "order": [
+        "original"
+      ],
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 2061205016,
+        "soft_queue": true
+      }
+    },
+    {
+      "enrichment": true,
+      "fault": "N",
+      "id": "IPC-E-17",
+      "order": [
+        "original"
+      ],
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 2061205017,
+        "soft_queue": true
+      }
+    },
+    {
+      "enrichment": true,
+      "fault": "N",
+      "id": "IPC-E-18",
+      "order": [
+        "original"
+      ],
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 2061205018,
+        "soft_queue": true
+      }
+    },
+    {
+      "enrichment": true,
+      "fault": "N",
+      "id": "IPC-E-19",
+      "order": [
+        "original"
+      ],
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 2061205019,
+        "soft_queue": true
+      }
+    },
+    {
+      "enrichment": true,
+      "fault": "N",
+      "id": "IPC-E-20",
+      "order": [
+        "original"
+      ],
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 2061205020,
+        "soft_queue": true
+      }
+    },
+    {
+      "enrichment": true,
+      "fault": "N",
+      "id": "IPC-E-21",
+      "order": [
+        "original"
+      ],
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 2061205021,
+        "soft_queue": true
+      }
+    },
+    {
+      "enrichment": true,
+      "fault": "N",
+      "id": "IPC-E-22",
+      "order": [
+        "original"
+      ],
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 2061205022,
+        "soft_queue": true
+      }
+    },
+    {
+      "enrichment": true,
+      "fault": "N",
+      "id": "IPC-E-23",
+      "order": [
+        "original"
+      ],
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 2061205023,
+        "soft_queue": true
+      }
+    },
+    {
+      "enrichment": true,
+      "fault": "N",
+      "id": "IPC-E-24",
+      "order": [
+        "original"
+      ],
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 2061205024,
+        "soft_queue": true
+      }
+    },
+    {
+      "enrichment": true,
+      "fault": "N",
+      "id": "IPC-E-25",
+      "order": [
+        "original"
+      ],
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 2061205025,
+        "soft_queue": true
+      }
+    },
+    {
+      "enrichment": true,
+      "fault": "N",
+      "id": "IPC-E-26",
+      "order": [
+        "original"
+      ],
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 2061205026,
+        "soft_queue": true
+      }
+    },
+    {
+      "enrichment": true,
+      "fault": "N",
+      "id": "IPC-E-27",
+      "order": [
+        "original"
+      ],
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 2061205027,
+        "soft_queue": true
+      }
+    },
+    {
+      "enrichment": true,
+      "fault": "N",
+      "id": "IPC-E-28",
+      "order": [
+        "original"
+      ],
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 2061205028,
+        "soft_queue": true
+      }
+    },
+    {
+      "enrichment": true,
+      "fault": "N",
+      "id": "IPC-E-29",
+      "order": [
+        "original"
+      ],
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 2061205029,
+        "soft_queue": true
+      }
+    },
+    {
+      "enrichment": true,
+      "fault": "N",
+      "id": "IPC-E-30",
+      "order": [
+        "original"
+      ],
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 2061205030,
+        "soft_queue": true
+      }
+    },
+    {
+      "enrichment": true,
+      "fault": "N",
+      "id": "IPC-E-31",
+      "order": [
+        "original"
+      ],
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 2061205031,
+        "soft_queue": true
+      }
+    },
+    {
+      "enrichment": true,
+      "fault": "N",
+      "id": "IPC-E-32",
+      "order": [
+        "original"
+      ],
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 2061205032,
+        "soft_queue": true
+      }
+    },
+    {
+      "enrichment": true,
+      "fault": "N",
+      "id": "IPC-E-33",
+      "order": [
+        "original"
+      ],
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 2061205033,
+        "soft_queue": true
+      }
+    },
+    {
+      "enrichment": true,
+      "fault": "N",
+      "id": "IPC-E-34",
+      "order": [
+        "original"
+      ],
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 2061205034,
+        "soft_queue": true
+      }
+    },
+    {
+      "enrichment": true,
+      "fault": "N",
+      "id": "IPC-E-35",
+      "order": [
+        "original"
+      ],
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 2061205035,
+        "soft_queue": true
+      }
+    },
+    {
+      "enrichment": true,
+      "fault": "N",
+      "id": "IPC-E-36",
+      "order": [
+        "original"
+      ],
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 2061205036,
+        "soft_queue": true
+      }
+    },
+    {
+      "enrichment": true,
+      "fault": "N",
+      "id": "IPC-E-37",
+      "order": [
+        "original"
+      ],
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 2061205037,
+        "soft_queue": true
+      }
+    },
+    {
+      "enrichment": true,
+      "fault": "N",
+      "id": "IPC-E-38",
+      "order": [
+        "original"
+      ],
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 2061205038,
+        "soft_queue": true
+      }
+    },
+    {
+      "enrichment": true,
+      "fault": "N",
+      "id": "IPC-E-39",
+      "order": [
+        "original"
+      ],
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 2061205039,
+        "soft_queue": true
+      }
+    },
+    {
+      "enrichment": true,
+      "fault": "N",
+      "id": "IPC-E-40",
+      "order": [
+        "original"
+      ],
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 2061205040,
+        "soft_queue": true
+      }
+    },
+    {
+      "enrichment": true,
+      "fault": "N",
+      "id": "IPC-E-41",
+      "order": [
+        "original"
+      ],
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 2061205041,
+        "soft_queue": true
+      }
+    },
+    {
+      "enrichment": true,
+      "fault": "N",
+      "id": "IPC-E-42",
+      "order": [
+        "original"
+      ],
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 2061205042,
+        "soft_queue": true
+      }
+    },
+    {
+      "enrichment": true,
+      "fault": "N",
+      "id": "IPC-E-43",
+      "order": [
+        "original"
+      ],
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 2061205043,
+        "soft_queue": true
+      }
+    },
+    {
+      "enrichment": true,
+      "fault": "N",
+      "id": "IPC-E-44",
+      "order": [
+        "original"
+      ],
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 2061205044,
+        "soft_queue": true
+      }
+    },
+    {
+      "enrichment": true,
+      "fault": "N",
+      "id": "IPC-E-45",
+      "order": [
+        "original"
+      ],
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 2061205045,
+        "soft_queue": true
+      }
+    },
+    {
+      "enrichment": true,
+      "fault": "N",
+      "id": "IPC-E-46",
+      "order": [
+        "original"
+      ],
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 2061205046,
+        "soft_queue": true
+      }
+    },
+    {
+      "enrichment": true,
+      "fault": "N",
+      "id": "IPC-E-47",
+      "order": [
+        "original"
+      ],
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 2061205047,
+        "soft_queue": true
+      }
+    },
+    {
+      "enrichment": true,
+      "fault": "N",
+      "id": "IPC-E-48",
+      "order": [
+        "original"
+      ],
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 2061205048,
+        "soft_queue": true
+      }
+    },
+    {
+      "enrichment": true,
+      "fault": "N",
+      "id": "IPC-E-49",
+      "order": [
+        "original"
+      ],
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 2061205049,
+        "soft_queue": true
+      }
+    },
+    {
+      "enrichment": true,
+      "fault": "N",
+      "id": "IPC-E-50",
+      "order": [
+        "original"
+      ],
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 2061205050,
+        "soft_queue": true
+      }
+    },
+    {
+      "enrichment": true,
+      "fault": "N",
+      "id": "IPC-E-51",
+      "order": [
+        "original"
+      ],
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 2061205051,
+        "soft_queue": true
+      }
+    },
+    {
+      "enrichment": true,
+      "fault": "N",
+      "id": "IPC-E-52",
+      "order": [
+        "original"
+      ],
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 2061205052,
+        "soft_queue": true
+      }
+    },
+    {
+      "enrichment": true,
+      "fault": "N",
+      "id": "IPC-E-53",
+      "order": [
+        "original"
+      ],
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 2061205053,
+        "soft_queue": true
+      }
+    },
+    {
+      "enrichment": true,
+      "fault": "N",
+      "id": "IPC-E-54",
+      "order": [
+        "original"
+      ],
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 2061205054,
+        "soft_queue": true
+      }
+    },
+    {
+      "enrichment": true,
+      "fault": "N",
+      "id": "IPC-E-55",
+      "order": [
+        "original"
+      ],
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 2061205055,
+        "soft_queue": true
+      }
+    },
+    {
+      "enrichment": true,
+      "fault": "N",
+      "id": "IPC-E-56",
+      "order": [
+        "original"
+      ],
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 2061205056,
+        "soft_queue": true
+      }
+    },
+    {
+      "enrichment": true,
+      "fault": "N",
+      "id": "IPC-E-57",
+      "order": [
+        "original"
+      ],
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 2061205057,
+        "soft_queue": true
+      }
+    },
+    {
+      "enrichment": true,
+      "fault": "N",
+      "id": "IPC-E-58",
+      "order": [
+        "original"
+      ],
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 2061205058,
+        "soft_queue": true
+      }
+    },
+    {
+      "enrichment": true,
+      "fault": "N",
+      "id": "IPC-E-59",
+      "order": [
+        "original"
+      ],
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 2061205059,
+        "soft_queue": true
+      }
+    },
+    {
+      "enrichment": true,
+      "fault": "N",
+      "id": "IPC-E-60",
+      "order": [
+        "original"
+      ],
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 2061205060,
+        "soft_queue": true
+      }
+    },
+    {
+      "enrichment": true,
+      "fault": "N",
+      "id": "IPC-E-61",
+      "order": [
+        "original"
+      ],
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 2061205061,
+        "soft_queue": true
+      }
+    },
+    {
+      "enrichment": true,
+      "fault": "N",
+      "id": "IPC-E-62",
+      "order": [
+        "original"
+      ],
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 2061205062,
+        "soft_queue": true
+      }
+    },
+    {
+      "enrichment": true,
+      "fault": "N",
+      "id": "IPC-E-63",
+      "order": [
+        "original"
+      ],
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 2061205063,
+        "soft_queue": true
+      }
+    },
+    {
+      "enrichment": true,
+      "fault": "N",
+      "id": "IPC-E-64",
+      "order": [
+        "original"
+      ],
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 2061205064,
+        "soft_queue": true
+      }
+    },
+    {
+      "enrichment": true,
+      "fault": "N",
+      "id": "IPC-E-65",
+      "order": [
+        "original"
+      ],
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 2061205065,
+        "soft_queue": true
+      }
+    },
+    {
+      "enrichment": true,
+      "fault": "N",
+      "id": "IPC-E-66",
+      "order": [
+        "original"
+      ],
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 2061205066,
+        "soft_queue": true
+      }
+    },
+    {
+      "enrichment": true,
+      "fault": "N",
+      "id": "IPC-E-67",
+      "order": [
+        "original"
+      ],
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 2061205067,
+        "soft_queue": true
+      }
+    },
+    {
+      "enrichment": true,
+      "fault": "N",
+      "id": "IPC-E-68",
+      "order": [
+        "original"
+      ],
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 2061205068,
+        "soft_queue": true
+      }
+    },
+    {
+      "enrichment": true,
+      "fault": "N",
+      "id": "IPC-E-69",
+      "order": [
+        "original"
+      ],
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 2061205069,
+        "soft_queue": true
+      }
+    },
+    {
+      "enrichment": true,
+      "fault": "N",
+      "id": "IPC-E-70",
+      "order": [
+        "original"
+      ],
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 2061205070,
+        "soft_queue": true
+      }
+    },
+    {
+      "enrichment": true,
+      "fault": "N",
+      "id": "IPC-E-71",
+      "order": [
+        "original"
+      ],
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 2061205071,
+        "soft_queue": true
+      }
+    },
+    {
+      "enrichment": true,
+      "fault": "N",
+      "id": "IPC-E-72",
+      "order": [
+        "original"
+      ],
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 2061205072,
+        "soft_queue": true
+      }
+    },
+    {
+      "enrichment": true,
+      "fault": "N",
+      "id": "IPC-E-73",
+      "order": [
+        "original"
+      ],
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 2061205073,
+        "soft_queue": true
+      }
+    },
+    {
+      "enrichment": true,
+      "fault": "N",
+      "id": "IPC-E-74",
+      "order": [
+        "original"
+      ],
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 2061205074,
+        "soft_queue": true
+      }
+    },
+    {
+      "enrichment": true,
+      "fault": "N",
+      "id": "IPC-E-75",
+      "order": [
+        "original"
+      ],
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 2061205075,
+        "soft_queue": true
+      }
+    },
+    {
+      "enrichment": true,
+      "fault": "N",
+      "id": "IPC-E-76",
+      "order": [
+        "original"
+      ],
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 2061205076,
+        "soft_queue": true
+      }
+    },
+    {
+      "enrichment": true,
+      "fault": "N",
+      "id": "IPC-E-77",
+      "order": [
+        "original"
+      ],
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 2061205077,
+        "soft_queue": true
+      }
+    },
+    {
+      "enrichment": true,
+      "fault": "N",
+      "id": "IPC-E-78",
+      "order": [
+        "original"
+      ],
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 2061205078,
+        "soft_queue": true
+      }
+    },
+    {
+      "enrichment": true,
+      "fault": "N",
+      "id": "IPC-E-79",
+      "order": [
+        "original"
+      ],
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 2061205079,
+        "soft_queue": true
+      }
+    }
+  ],
+  "permutation_seed": 2026120306,
+  "pilot_nano": 41465000,
+  "remaining_nano": 7958535000,
+  "throughput_projection_seconds": 12700
+}

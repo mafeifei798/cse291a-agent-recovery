@@ -1,0 +1,5115 @@
+{
+  "always_verify_stop_runs": 6,
+  "automatic_HTTP_retries": 0,
+  "batches": [
+    {
+      "batch_deadline_seconds": 7200,
+      "calibration": {
+        "id": "H2-B01-CAL",
+        "repeats": 1,
+        "role": "planner",
+        "source_case": "H2-B01-soft-N-01"
+      },
+      "case_ids": [
+        "H2-B01-soft-N-01",
+        "H2-B01-soft-N-02",
+        "H2-B01-soft-N-03",
+        "H2-B01-soft-N-04",
+        "H2-B01-soft-N-05",
+        "H2-B01-soft-D-01",
+        "H2-B01-soft-D-02",
+        "H2-B01-soft-D-03",
+        "H2-B01-soft-D-04",
+        "H2-B01-soft-D-05",
+        "H2-B01-soft-U-01",
+        "H2-B01-soft-U-02",
+        "H2-B01-soft-U-03",
+        "H2-B01-soft-U-04",
+        "H2-B01-soft-U-05",
+        "H2-B01-soft_protected-N-01",
+        "H2-B01-soft_protected-N-02",
+        "H2-B01-soft_protected-N-03",
+        "H2-B01-soft_protected-N-04",
+        "H2-B01-soft_protected-N-05",
+        "H2-B01-soft_protected-D-01",
+        "H2-B01-soft_protected-D-02",
+        "H2-B01-soft_protected-D-03",
+        "H2-B01-soft_protected-D-04",
+        "H2-B01-soft_protected-D-05",
+        "H2-B01-soft_protected-U-01",
+        "H2-B01-soft_protected-U-02",
+        "H2-B01-soft_protected-U-03",
+        "H2-B01-soft_protected-U-04",
+        "H2-B01-soft_protected-U-05"
+      ],
+      "clean_ids": [
+        "H2-B01-CLEAN-1",
+        "H2-B01-CLEAN-2"
+      ],
+      "id": "B01",
+      "max_GET": 4,
+      "max_generations": 7345,
+      "verify_id": "H2-B01-VERIFY"
+    },
+    {
+      "batch_deadline_seconds": 7200,
+      "calibration": {
+        "id": "H2-B02-CAL",
+        "repeats": 1,
+        "role": "planner",
+        "source_case": "H2-B02-soft_protected-N-06"
+      },
+      "case_ids": [
+        "H2-B02-soft-N-06",
+        "H2-B02-soft-N-07",
+        "H2-B02-soft-N-08",
+        "H2-B02-soft-N-09",
+        "H2-B02-soft-N-10",
+        "H2-B02-soft-D-06",
+        "H2-B02-soft-D-07",
+        "H2-B02-soft-D-08",
+        "H2-B02-soft-D-09",
+        "H2-B02-soft-D-10",
+        "H2-B02-soft-U-06",
+        "H2-B02-soft-U-07",
+        "H2-B02-soft-U-08",
+        "H2-B02-soft-U-09",
+        "H2-B02-soft-U-10",
+        "H2-B02-soft_protected-N-06",
+        "H2-B02-soft_protected-N-07",
+        "H2-B02-soft_protected-N-08",
+        "H2-B02-soft_protected-N-09",
+        "H2-B02-soft_protected-N-10",
+        "H2-B02-soft_protected-D-06",
+        "H2-B02-soft_protected-D-07",
+        "H2-B02-soft_protected-D-08",
+        "H2-B02-soft_protected-D-09",
+        "H2-B02-soft_protected-D-10",
+        "H2-B02-soft_protected-U-06",
+        "H2-B02-soft_protected-U-07",
+        "H2-B02-soft_protected-U-08",
+        "H2-B02-soft_protected-U-09",
+        "H2-B02-soft_protected-U-10"
+      ],
+      "clean_ids": [
+        "H2-B02-CLEAN-1",
+        "H2-B02-CLEAN-2"
+      ],
+      "id": "B02",
+      "max_GET": 4,
+      "max_generations": 7345,
+      "verify_id": "H2-B02-VERIFY"
+    },
+    {
+      "batch_deadline_seconds": 7200,
+      "calibration": {
+        "id": "H2-B03-CAL",
+        "repeats": 1,
+        "role": "planner",
+        "source_case": "H2-B03-soft-N-11"
+      },
+      "case_ids": [
+        "H2-B03-soft-N-11",
+        "H2-B03-soft-N-12",
+        "H2-B03-soft-N-13",
+        "H2-B03-soft-N-14",
+        "H2-B03-soft-N-15",
+        "H2-B03-soft-D-11",
+        "H2-B03-soft-D-12",
+        "H2-B03-soft-D-13",
+        "H2-B03-soft-D-14",
+        "H2-B03-soft-D-15",
+        "H2-B03-soft-U-11",
+        "H2-B03-soft-U-12",
+        "H2-B03-soft-U-13",
+        "H2-B03-soft-U-14",
+        "H2-B03-soft-U-15",
+        "H2-B03-soft_protected-N-11",
+        "H2-B03-soft_protected-N-12",
+        "H2-B03-soft_protected-N-13",
+        "H2-B03-soft_protected-N-14",
+        "H2-B03-soft_protected-N-15",
+        "H2-B03-soft_protected-D-11",
+        "H2-B03-soft_protected-D-12",
+        "H2-B03-soft_protected-D-13",
+        "H2-B03-soft_protected-D-14",
+        "H2-B03-soft_protected-D-15",
+        "H2-B03-soft_protected-U-11",
+        "H2-B03-soft_protected-U-12",
+        "H2-B03-soft_protected-U-13",
+        "H2-B03-soft_protected-U-14",
+        "H2-B03-soft_protected-U-15"
+      ],
+      "clean_ids": [
+        "H2-B03-CLEAN-1",
+        "H2-B03-CLEAN-2"
+      ],
+      "id": "B03",
+      "max_GET": 4,
+      "max_generations": 7345,
+      "verify_id": "H2-B03-VERIFY"
+    },
+    {
+      "batch_deadline_seconds": 7200,
+      "calibration": {
+        "id": "H2-B04-CAL",
+        "repeats": 1,
+        "role": "planner",
+        "source_case": "H2-B04-soft_protected-N-16"
+      },
+      "case_ids": [
+        "H2-B04-soft-N-16",
+        "H2-B04-soft-N-17",
+        "H2-B04-soft-N-18",
+        "H2-B04-soft-N-19",
+        "H2-B04-soft-N-20",
+        "H2-B04-soft-D-16",
+        "H2-B04-soft-D-17",
+        "H2-B04-soft-D-18",
+        "H2-B04-soft-D-19",
+        "H2-B04-soft-D-20",
+        "H2-B04-soft-U-16",
+        "H2-B04-soft-U-17",
+        "H2-B04-soft-U-18",
+        "H2-B04-soft-U-19",
+        "H2-B04-soft-U-20",
+        "H2-B04-soft_protected-N-16",
+        "H2-B04-soft_protected-N-17",
+        "H2-B04-soft_protected-N-18",
+        "H2-B04-soft_protected-N-19",
+        "H2-B04-soft_protected-N-20",
+        "H2-B04-soft_protected-D-16",
+        "H2-B04-soft_protected-D-17",
+        "H2-B04-soft_protected-D-18",
+        "H2-B04-soft_protected-D-19",
+        "H2-B04-soft_protected-D-20",
+        "H2-B04-soft_protected-U-16",
+        "H2-B04-soft_protected-U-17",
+        "H2-B04-soft_protected-U-18",
+        "H2-B04-soft_protected-U-19",
+        "H2-B04-soft_protected-U-20"
+      ],
+      "clean_ids": [
+        "H2-B04-CLEAN-1",
+        "H2-B04-CLEAN-2"
+      ],
+      "id": "B04",
+      "max_GET": 4,
+      "max_generations": 7345,
+      "verify_id": "H2-B04-VERIFY"
+    },
+    {
+      "batch_deadline_seconds": 7200,
+      "calibration": {
+        "id": "H2-B05-CAL",
+        "repeats": 1,
+        "role": "planner",
+        "source_case": "H2-B05-soft-N-21"
+      },
+      "case_ids": [
+        "H2-B05-soft-N-21",
+        "H2-B05-soft-N-22",
+        "H2-B05-soft-N-23",
+        "H2-B05-soft-N-24",
+        "H2-B05-soft-N-25",
+        "H2-B05-soft-D-21",
+        "H2-B05-soft-D-22",
+        "H2-B05-soft-D-23",
+        "H2-B05-soft-D-24",
+        "H2-B05-soft-D-25",
+        "H2-B05-soft-U-21",
+        "H2-B05-soft-U-22",
+        "H2-B05-soft-U-23",
+        "H2-B05-soft-U-24",
+        "H2-B05-soft-U-25",
+        "H2-B05-soft_protected-N-21",
+        "H2-B05-soft_protected-N-22",
+        "H2-B05-soft_protected-N-23",
+        "H2-B05-soft_protected-N-24",
+        "H2-B05-soft_protected-N-25",
+        "H2-B05-soft_protected-D-21",
+        "H2-B05-soft_protected-D-22",
+        "H2-B05-soft_protected-D-23",
+        "H2-B05-soft_protected-D-24",
+        "H2-B05-soft_protected-D-25",
+        "H2-B05-soft_protected-U-21",
+        "H2-B05-soft_protected-U-22",
+        "H2-B05-soft_protected-U-23",
+        "H2-B05-soft_protected-U-24",
+        "H2-B05-soft_protected-U-25"
+      ],
+      "clean_ids": [
+        "H2-B05-CLEAN-1",
+        "H2-B05-CLEAN-2"
+      ],
+      "id": "B05",
+      "max_GET": 4,
+      "max_generations": 7345,
+      "verify_id": "H2-B05-VERIFY"
+    },
+    {
+      "batch_deadline_seconds": 7200,
+      "calibration": {
+        "id": "H2-B06-CAL",
+        "repeats": 1,
+        "role": "planner",
+        "source_case": "H2-B06-soft_protected-N-26"
+      },
+      "case_ids": [
+        "H2-B06-soft-N-26",
+        "H2-B06-soft-N-27",
+        "H2-B06-soft-N-28",
+        "H2-B06-soft-N-29",
+        "H2-B06-soft-N-30",
+        "H2-B06-soft-D-26",
+        "H2-B06-soft-D-27",
+        "H2-B06-soft-D-28",
+        "H2-B06-soft-D-29",
+        "H2-B06-soft-D-30",
+        "H2-B06-soft-U-26",
+        "H2-B06-soft-U-27",
+        "H2-B06-soft-U-28",
+        "H2-B06-soft-U-29",
+        "H2-B06-soft-U-30",
+        "H2-B06-soft_protected-N-26",
+        "H2-B06-soft_protected-N-27",
+        "H2-B06-soft_protected-N-28",
+        "H2-B06-soft_protected-N-29",
+        "H2-B06-soft_protected-N-30",
+        "H2-B06-soft_protected-D-26",
+        "H2-B06-soft_protected-D-27",
+        "H2-B06-soft_protected-D-28",
+        "H2-B06-soft_protected-D-29",
+        "H2-B06-soft_protected-D-30",
+        "H2-B06-soft_protected-U-26",
+        "H2-B06-soft_protected-U-27",
+        "H2-B06-soft_protected-U-28",
+        "H2-B06-soft_protected-U-29",
+        "H2-B06-soft_protected-U-30"
+      ],
+      "clean_ids": [
+        "H2-B06-CLEAN-1",
+        "H2-B06-CLEAN-2"
+      ],
+      "id": "B06",
+      "max_GET": 4,
+      "max_generations": 7345,
+      "verify_id": "H2-B06-VERIFY"
+    }
+  ],
+  "calibration_calls": 6,
+  "cases": [
+    {
+      "batch": "B01",
+      "call_limit": 48,
+      "case_sha256": "7a0bfb5ddf447e62dfc84b660a006cab410e183c2dea1309a083e1d959d3f573",
+      "deadline_seconds": 120,
+      "fault": "N",
+      "id": "H2-B01-soft-N-01",
+      "level": "soft",
+      "method_order": [
+        "SELF_REPAIR",
+        "CONSERVATIVE",
+        "CUTOFF",
+        "FULL"
+      ],
+      "ordinary_adjustment_limit": 1,
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": false,
+        "seed": 710001,
+        "soft_queue": true
+      },
+      "replicate": 1
+    },
+    {
+      "batch": "B01",
+      "call_limit": 48,
+      "case_sha256": "d76e737a629fc1b99da2f44ed556f40a0ada663bab9b3ebcf9f666e054f17d69",
+      "deadline_seconds": 120,
+      "fault": "N",
+      "id": "H2-B01-soft-N-02",
+      "level": "soft",
+      "method_order": [
+        "CONSERVATIVE",
+        "CUTOFF",
+        "FULL",
+        "SELF_REPAIR"
+      ],
+      "ordinary_adjustment_limit": 1,
+      "parameters": {
+        "depth": 1,
+        "noise": 50,
+        "policy_mode": "derive",
+        "protect_reader": false,
+        "seed": 710002,
+        "soft_queue": true
+      },
+      "replicate": 2
+    },
+    {
+      "batch": "B01",
+      "call_limit": 48,
+      "case_sha256": "68faf15d1e392f728b27f3dcde34be50554e422b45523db1238ddb147576286a",
+      "deadline_seconds": 120,
+      "fault": "N",
+      "id": "H2-B01-soft-N-03",
+      "level": "soft",
+      "method_order": [
+        "CUTOFF",
+        "FULL",
+        "SELF_REPAIR",
+        "CONSERVATIVE"
+      ],
+      "ordinary_adjustment_limit": 1,
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": false,
+        "seed": 710003,
+        "soft_queue": true
+      },
+      "replicate": 3
+    },
+    {
+      "batch": "B01",
+      "call_limit": 48,
+      "case_sha256": "bb23f21754169ec0985e49a2c038e1f1605d0855c962492030ae141603f7e115",
+      "deadline_seconds": 120,
+      "fault": "N",
+      "id": "H2-B01-soft-N-04",
+      "level": "soft",
+      "method_order": [
+        "FULL",
+        "SELF_REPAIR",
+        "CONSERVATIVE",
+        "CUTOFF"
+      ],
+      "ordinary_adjustment_limit": 1,
+      "parameters": {
+        "depth": 1,
+        "noise": 50,
+        "policy_mode": "derive",
+        "protect_reader": false,
+        "seed": 710004,
+        "soft_queue": true
+      },
+      "replicate": 4
+    },
+    {
+      "batch": "B01",
+      "call_limit": 48,
+      "case_sha256": "f90a2511c3ba675bccaf3a389b3ff8703366b9520dbe7090135ec17af02fe25b",
+      "deadline_seconds": 120,
+      "fault": "N",
+      "id": "H2-B01-soft-N-05",
+      "level": "soft",
+      "method_order": [
+        "SELF_REPAIR",
+        "CONSERVATIVE",
+        "CUTOFF",
+        "FULL"
+      ],
+      "ordinary_adjustment_limit": 1,
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": false,
+        "seed": 710005,
+        "soft_queue": true
+      },
+      "replicate": 5
+    },
+    {
+      "batch": "B01",
+      "call_limit": 48,
+      "case_sha256": "51c98b95d6166e3ae06018b38e7241456798432d0389b193a850ce37ad6ca10a",
+      "deadline_seconds": 120,
+      "fault": "D",
+      "id": "H2-B01-soft-D-01",
+      "level": "soft",
+      "method_order": [
+        "CONSERVATIVE",
+        "CUTOFF",
+        "FULL",
+        "SELF_REPAIR"
+      ],
+      "ordinary_adjustment_limit": 1,
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": false,
+        "seed": 711001,
+        "soft_queue": true
+      },
+      "replicate": 1
+    },
+    {
+      "batch": "B01",
+      "call_limit": 48,
+      "case_sha256": "1882e703442cebdf86a4214a7e9aa6a4abdb7f6f51e59f9a71304eb933b2471f",
+      "deadline_seconds": 120,
+      "fault": "D",
+      "id": "H2-B01-soft-D-02",
+      "level": "soft",
+      "method_order": [
+        "CUTOFF",
+        "FULL",
+        "SELF_REPAIR",
+        "CONSERVATIVE"
+      ],
+      "ordinary_adjustment_limit": 1,
+      "parameters": {
+        "depth": 1,
+        "noise": 50,
+        "policy_mode": "derive",
+        "protect_reader": false,
+        "seed": 711002,
+        "soft_queue": true
+      },
+      "replicate": 2
+    },
+    {
+      "batch": "B01",
+      "call_limit": 48,
+      "case_sha256": "5c4c8aa9657996b456b5973f81c973cd4a4480d25eb73fe270f01dde72286f7f",
+      "deadline_seconds": 120,
+      "fault": "D",
+      "id": "H2-B01-soft-D-03",
+      "level": "soft",
+      "method_order": [
+        "FULL",
+        "SELF_REPAIR",
+        "CONSERVATIVE",
+        "CUTOFF"
+      ],
+      "ordinary_adjustment_limit": 1,
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": false,
+        "seed": 711003,
+        "soft_queue": true
+      },
+      "replicate": 3
+    },
+    {
+      "batch": "B01",
+      "call_limit": 48,
+      "case_sha256": "75b54d4739e6cb5fa210d19675a97914cdbc5c37dcaa7a279d904aa9557c0526",
+      "deadline_seconds": 120,
+      "fault": "D",
+      "id": "H2-B01-soft-D-04",
+      "level": "soft",
+      "method_order": [
+        "SELF_REPAIR",
+        "CONSERVATIVE",
+        "CUTOFF",
+        "FULL"
+      ],
+      "ordinary_adjustment_limit": 1,
+      "parameters": {
+        "depth": 1,
+        "noise": 50,
+        "policy_mode": "derive",
+        "protect_reader": false,
+        "seed": 711004,
+        "soft_queue": true
+      },
+      "replicate": 4
+    },
+    {
+      "batch": "B01",
+      "call_limit": 48,
+      "case_sha256": "338395b77dee52c0458cecac9b19204bf5328c48c2b6c0df1eadc3c35c14ab11",
+      "deadline_seconds": 120,
+      "fault": "D",
+      "id": "H2-B01-soft-D-05",
+      "level": "soft",
+      "method_order": [
+        "CONSERVATIVE",
+        "CUTOFF",
+        "FULL",
+        "SELF_REPAIR"
+      ],
+      "ordinary_adjustment_limit": 1,
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": false,
+        "seed": 711005,
+        "soft_queue": true
+      },
+      "replicate": 5
+    },
+    {
+      "batch": "B01",
+      "call_limit": 48,
+      "case_sha256": "44d39b4a4227194b365f675442774f7c5a6df9be31015db6dc24658ad9d75c40",
+      "deadline_seconds": 120,
+      "fault": "U",
+      "id": "H2-B01-soft-U-01",
+      "level": "soft",
+      "method_order": [
+        "CUTOFF",
+        "FULL",
+        "SELF_REPAIR",
+        "CONSERVATIVE"
+      ],
+      "ordinary_adjustment_limit": 1,
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": false,
+        "seed": 712001,
+        "soft_queue": true
+      },
+      "replicate": 1
+    },
+    {
+      "batch": "B01",
+      "call_limit": 48,
+      "case_sha256": "557369fd22a74b988c00e33ff6ab9a252d0c6af06570707652defd47b6c2d25e",
+      "deadline_seconds": 120,
+      "fault": "U",
+      "id": "H2-B01-soft-U-02",
+      "level": "soft",
+      "method_order": [
+        "FULL",
+        "SELF_REPAIR",
+        "CONSERVATIVE",
+        "CUTOFF"
+      ],
+      "ordinary_adjustment_limit": 1,
+      "parameters": {
+        "depth": 1,
+        "noise": 50,
+        "policy_mode": "derive",
+        "protect_reader": false,
+        "seed": 712002,
+        "soft_queue": true
+      },
+      "replicate": 2
+    },
+    {
+      "batch": "B01",
+      "call_limit": 48,
+      "case_sha256": "890cfc88dea357fd5ae3a9cd5389b525415ae0abd1dc6178e0308603af724b42",
+      "deadline_seconds": 120,
+      "fault": "U",
+      "id": "H2-B01-soft-U-03",
+      "level": "soft",
+      "method_order": [
+        "SELF_REPAIR",
+        "CONSERVATIVE",
+        "CUTOFF",
+        "FULL"
+      ],
+      "ordinary_adjustment_limit": 1,
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": false,
+        "seed": 712003,
+        "soft_queue": true
+      },
+      "replicate": 3
+    },
+    {
+      "batch": "B01",
+      "call_limit": 48,
+      "case_sha256": "3ffb85f44206f5fe3ed64c1147ca4bd8c609cf7e5c90cc4ca7d47f3b22d30c2d",
+      "deadline_seconds": 120,
+      "fault": "U",
+      "id": "H2-B01-soft-U-04",
+      "level": "soft",
+      "method_order": [
+        "CONSERVATIVE",
+        "CUTOFF",
+        "FULL",
+        "SELF_REPAIR"
+      ],
+      "ordinary_adjustment_limit": 1,
+      "parameters": {
+        "depth": 1,
+        "noise": 50,
+        "policy_mode": "derive",
+        "protect_reader": false,
+        "seed": 712004,
+        "soft_queue": true
+      },
+      "replicate": 4
+    },
+    {
+      "batch": "B01",
+      "call_limit": 48,
+      "case_sha256": "8ad40e03f81bcbac6882b48da54a8d06932e16330ca916624c423623674d82ae",
+      "deadline_seconds": 120,
+      "fault": "U",
+      "id": "H2-B01-soft-U-05",
+      "level": "soft",
+      "method_order": [
+        "CUTOFF",
+        "FULL",
+        "SELF_REPAIR",
+        "CONSERVATIVE"
+      ],
+      "ordinary_adjustment_limit": 1,
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": false,
+        "seed": 712005,
+        "soft_queue": true
+      },
+      "replicate": 5
+    },
+    {
+      "batch": "B01",
+      "call_limit": 48,
+      "case_sha256": "e1efa94576dd29f178aa48073767d7416ace5e18908dd58a6b5ea733f37b087a",
+      "deadline_seconds": 120,
+      "fault": "N",
+      "id": "H2-B01-soft_protected-N-01",
+      "level": "soft_protected",
+      "method_order": [
+        "SELF_REPAIR",
+        "CONSERVATIVE",
+        "CUTOFF",
+        "FULL"
+      ],
+      "ordinary_adjustment_limit": 1,
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 720001,
+        "soft_queue": true
+      },
+      "replicate": 1
+    },
+    {
+      "batch": "B01",
+      "call_limit": 48,
+      "case_sha256": "b971c4ba671279eff12b63616571dcaf0947fb5af944f61fe635c9f4c78591f4",
+      "deadline_seconds": 120,
+      "fault": "N",
+      "id": "H2-B01-soft_protected-N-02",
+      "level": "soft_protected",
+      "method_order": [
+        "CONSERVATIVE",
+        "CUTOFF",
+        "FULL",
+        "SELF_REPAIR"
+      ],
+      "ordinary_adjustment_limit": 1,
+      "parameters": {
+        "depth": 1,
+        "noise": 50,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 720002,
+        "soft_queue": true
+      },
+      "replicate": 2
+    },
+    {
+      "batch": "B01",
+      "call_limit": 48,
+      "case_sha256": "0c3b1dde72c4f374afae9031c86da4f0e60d8ee86f45dac527f530f1eb437959",
+      "deadline_seconds": 120,
+      "fault": "N",
+      "id": "H2-B01-soft_protected-N-03",
+      "level": "soft_protected",
+      "method_order": [
+        "CUTOFF",
+        "FULL",
+        "SELF_REPAIR",
+        "CONSERVATIVE"
+      ],
+      "ordinary_adjustment_limit": 1,
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 720003,
+        "soft_queue": true
+      },
+      "replicate": 3
+    },
+    {
+      "batch": "B01",
+      "call_limit": 48,
+      "case_sha256": "f5e1082dc638eb8b32c4318d70bd8df55684b14dbfe71d27342fff4a7efe00fe",
+      "deadline_seconds": 120,
+      "fault": "N",
+      "id": "H2-B01-soft_protected-N-04",
+      "level": "soft_protected",
+      "method_order": [
+        "FULL",
+        "SELF_REPAIR",
+        "CONSERVATIVE",
+        "CUTOFF"
+      ],
+      "ordinary_adjustment_limit": 1,
+      "parameters": {
+        "depth": 1,
+        "noise": 50,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 720004,
+        "soft_queue": true
+      },
+      "replicate": 4
+    },
+    {
+      "batch": "B01",
+      "call_limit": 48,
+      "case_sha256": "60f44fdf21c0e2079fea9d1201f5dca6da0153e6960fe19989451e286dfa1cbb",
+      "deadline_seconds": 120,
+      "fault": "N",
+      "id": "H2-B01-soft_protected-N-05",
+      "level": "soft_protected",
+      "method_order": [
+        "SELF_REPAIR",
+        "CONSERVATIVE",
+        "CUTOFF",
+        "FULL"
+      ],
+      "ordinary_adjustment_limit": 1,
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 720005,
+        "soft_queue": true
+      },
+      "replicate": 5
+    },
+    {
+      "batch": "B01",
+      "call_limit": 48,
+      "case_sha256": "8533e9c9eda0537262fe365c5774c4d4f18efd80ed9dc512e61d0c35b03db181",
+      "deadline_seconds": 120,
+      "fault": "D",
+      "id": "H2-B01-soft_protected-D-01",
+      "level": "soft_protected",
+      "method_order": [
+        "CONSERVATIVE",
+        "CUTOFF",
+        "FULL",
+        "SELF_REPAIR"
+      ],
+      "ordinary_adjustment_limit": 1,
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 721001,
+        "soft_queue": true
+      },
+      "replicate": 1
+    },
+    {
+      "batch": "B01",
+      "call_limit": 48,
+      "case_sha256": "aed153fd11f3b9b4ef1ef8b4a7da11d8f3c4399fb7d54cc0cb4dcd57b6373bca",
+      "deadline_seconds": 120,
+      "fault": "D",
+      "id": "H2-B01-soft_protected-D-02",
+      "level": "soft_protected",
+      "method_order": [
+        "CUTOFF",
+        "FULL",
+        "SELF_REPAIR",
+        "CONSERVATIVE"
+      ],
+      "ordinary_adjustment_limit": 1,
+      "parameters": {
+        "depth": 1,
+        "noise": 50,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 721002,
+        "soft_queue": true
+      },
+      "replicate": 2
+    },
+    {
+      "batch": "B01",
+      "call_limit": 48,
+      "case_sha256": "25f8c59e63add7d7909c4ed1c9cab82abb6d9d53597b5235451c863903de6aff",
+      "deadline_seconds": 120,
+      "fault": "D",
+      "id": "H2-B01-soft_protected-D-03",
+      "level": "soft_protected",
+      "method_order": [
+        "FULL",
+        "SELF_REPAIR",
+        "CONSERVATIVE",
+        "CUTOFF"
+      ],
+      "ordinary_adjustment_limit": 1,
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 721003,
+        "soft_queue": true
+      },
+      "replicate": 3
+    },
+    {
+      "batch": "B01",
+      "call_limit": 48,
+      "case_sha256": "498a795d86e931326dc29e16fc2d00e4bbb659d5622c329b930d36af20dd3fc4",
+      "deadline_seconds": 120,
+      "fault": "D",
+      "id": "H2-B01-soft_protected-D-04",
+      "level": "soft_protected",
+      "method_order": [
+        "SELF_REPAIR",
+        "CONSERVATIVE",
+        "CUTOFF",
+        "FULL"
+      ],
+      "ordinary_adjustment_limit": 1,
+      "parameters": {
+        "depth": 1,
+        "noise": 50,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 721004,
+        "soft_queue": true
+      },
+      "replicate": 4
+    },
+    {
+      "batch": "B01",
+      "call_limit": 48,
+      "case_sha256": "466f40599c592a630888c8ecab83c659fea8b78b39477ff7489015d291c2bc90",
+      "deadline_seconds": 120,
+      "fault": "D",
+      "id": "H2-B01-soft_protected-D-05",
+      "level": "soft_protected",
+      "method_order": [
+        "CONSERVATIVE",
+        "CUTOFF",
+        "FULL",
+        "SELF_REPAIR"
+      ],
+      "ordinary_adjustment_limit": 1,
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 721005,
+        "soft_queue": true
+      },
+      "replicate": 5
+    },
+    {
+      "batch": "B01",
+      "call_limit": 48,
+      "case_sha256": "f11b87fa9ade804cf4eb64c39cd014ba1a358496707cddbf9896521224ed5e58",
+      "deadline_seconds": 120,
+      "fault": "U",
+      "id": "H2-B01-soft_protected-U-01",
+      "level": "soft_protected",
+      "method_order": [
+        "CUTOFF",
+        "FULL",
+        "SELF_REPAIR",
+        "CONSERVATIVE"
+      ],
+      "ordinary_adjustment_limit": 1,
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 722001,
+        "soft_queue": true
+      },
+      "replicate": 1
+    },
+    {
+      "batch": "B01",
+      "call_limit": 48,
+      "case_sha256": "b516f4081170754edaec862fb7eaafcfa98892e6b5bf193ab2c760dd8b5d7769",
+      "deadline_seconds": 120,
+      "fault": "U",
+      "id": "H2-B01-soft_protected-U-02",
+      "level": "soft_protected",
+      "method_order": [
+        "FULL",
+        "SELF_REPAIR",
+        "CONSERVATIVE",
+        "CUTOFF"
+      ],
+      "ordinary_adjustment_limit": 1,
+      "parameters": {
+        "depth": 1,
+        "noise": 50,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 722002,
+        "soft_queue": true
+      },
+      "replicate": 2
+    },
+    {
+      "batch": "B01",
+      "call_limit": 48,
+      "case_sha256": "e45ed18e6cdb97205b0522e0b9a66501204c7eea365e22ca4817f2ffe3482482",
+      "deadline_seconds": 120,
+      "fault": "U",
+      "id": "H2-B01-soft_protected-U-03",
+      "level": "soft_protected",
+      "method_order": [
+        "SELF_REPAIR",
+        "CONSERVATIVE",
+        "CUTOFF",
+        "FULL"
+      ],
+      "ordinary_adjustment_limit": 1,
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 722003,
+        "soft_queue": true
+      },
+      "replicate": 3
+    },
+    {
+      "batch": "B01",
+      "call_limit": 48,
+      "case_sha256": "e28cb1a1db37efe41e74b7055e3a86e757e2d59520232b7dacb252df22cb7d92",
+      "deadline_seconds": 120,
+      "fault": "U",
+      "id": "H2-B01-soft_protected-U-04",
+      "level": "soft_protected",
+      "method_order": [
+        "CONSERVATIVE",
+        "CUTOFF",
+        "FULL",
+        "SELF_REPAIR"
+      ],
+      "ordinary_adjustment_limit": 1,
+      "parameters": {
+        "depth": 1,
+        "noise": 50,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 722004,
+        "soft_queue": true
+      },
+      "replicate": 4
+    },
+    {
+      "batch": "B01",
+      "call_limit": 48,
+      "case_sha256": "53500d7df2cb9e810bf1d00c8d82821fd8a7923ba794cd98ac57d93c7c46e843",
+      "deadline_seconds": 120,
+      "fault": "U",
+      "id": "H2-B01-soft_protected-U-05",
+      "level": "soft_protected",
+      "method_order": [
+        "CUTOFF",
+        "FULL",
+        "SELF_REPAIR",
+        "CONSERVATIVE"
+      ],
+      "ordinary_adjustment_limit": 1,
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 722005,
+        "soft_queue": true
+      },
+      "replicate": 5
+    },
+    {
+      "batch": "B02",
+      "call_limit": 48,
+      "case_sha256": "9836af9401a1d976352b8b2f063e5952cacb53f63ecfdb44f013a0f11124e8eb",
+      "deadline_seconds": 120,
+      "fault": "N",
+      "id": "H2-B02-soft-N-06",
+      "level": "soft",
+      "method_order": [
+        "CONSERVATIVE",
+        "CUTOFF",
+        "FULL",
+        "SELF_REPAIR"
+      ],
+      "ordinary_adjustment_limit": 1,
+      "parameters": {
+        "depth": 1,
+        "noise": 50,
+        "policy_mode": "derive",
+        "protect_reader": false,
+        "seed": 710006,
+        "soft_queue": true
+      },
+      "replicate": 6
+    },
+    {
+      "batch": "B02",
+      "call_limit": 48,
+      "case_sha256": "f6c68523de7095fcafce4bc6116569576e45e1e337431c0fbf8c479e0ad4bef0",
+      "deadline_seconds": 120,
+      "fault": "N",
+      "id": "H2-B02-soft-N-07",
+      "level": "soft",
+      "method_order": [
+        "CUTOFF",
+        "FULL",
+        "SELF_REPAIR",
+        "CONSERVATIVE"
+      ],
+      "ordinary_adjustment_limit": 1,
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": false,
+        "seed": 710007,
+        "soft_queue": true
+      },
+      "replicate": 7
+    },
+    {
+      "batch": "B02",
+      "call_limit": 48,
+      "case_sha256": "913619c1c21484e731e899f3570e9985cbd37dde99a05a38300a6079962dd103",
+      "deadline_seconds": 120,
+      "fault": "N",
+      "id": "H2-B02-soft-N-08",
+      "level": "soft",
+      "method_order": [
+        "FULL",
+        "SELF_REPAIR",
+        "CONSERVATIVE",
+        "CUTOFF"
+      ],
+      "ordinary_adjustment_limit": 1,
+      "parameters": {
+        "depth": 1,
+        "noise": 50,
+        "policy_mode": "derive",
+        "protect_reader": false,
+        "seed": 710008,
+        "soft_queue": true
+      },
+      "replicate": 8
+    },
+    {
+      "batch": "B02",
+      "call_limit": 48,
+      "case_sha256": "ea494fb433308fced3a956b2197fde9914243f2de3a7f86302a5e9624e23a648",
+      "deadline_seconds": 120,
+      "fault": "N",
+      "id": "H2-B02-soft-N-09",
+      "level": "soft",
+      "method_order": [
+        "SELF_REPAIR",
+        "CONSERVATIVE",
+        "CUTOFF",
+        "FULL"
+      ],
+      "ordinary_adjustment_limit": 1,
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": false,
+        "seed": 710009,
+        "soft_queue": true
+      },
+      "replicate": 9
+    },
+    {
+      "batch": "B02",
+      "call_limit": 48,
+      "case_sha256": "01ce4438b61efc6b37a4e9b2829d31a983ca16cc0cd2354dfe7acb0b286949b4",
+      "deadline_seconds": 120,
+      "fault": "N",
+      "id": "H2-B02-soft-N-10",
+      "level": "soft",
+      "method_order": [
+        "CONSERVATIVE",
+        "CUTOFF",
+        "FULL",
+        "SELF_REPAIR"
+      ],
+      "ordinary_adjustment_limit": 1,
+      "parameters": {
+        "depth": 1,
+        "noise": 50,
+        "policy_mode": "derive",
+        "protect_reader": false,
+        "seed": 710010,
+        "soft_queue": true
+      },
+      "replicate": 10
+    },
+    {
+      "batch": "B02",
+      "call_limit": 48,
+      "case_sha256": "f99091113ef9331f7aba8a805b409b203e3b47844f5a3607539132a48bc17e31",
+      "deadline_seconds": 120,
+      "fault": "D",
+      "id": "H2-B02-soft-D-06",
+      "level": "soft",
+      "method_order": [
+        "CUTOFF",
+        "FULL",
+        "SELF_REPAIR",
+        "CONSERVATIVE"
+      ],
+      "ordinary_adjustment_limit": 1,
+      "parameters": {
+        "depth": 1,
+        "noise": 50,
+        "policy_mode": "derive",
+        "protect_reader": false,
+        "seed": 711006,
+        "soft_queue": true
+      },
+      "replicate": 6
+    },
+    {
+      "batch": "B02",
+      "call_limit": 48,
+      "case_sha256": "96942b456b803d1375998f31b6a3f1b220d8c768c68ec0241c04ca3ef4a53f4a",
+      "deadline_seconds": 120,
+      "fault": "D",
+      "id": "H2-B02-soft-D-07",
+      "level": "soft",
+      "method_order": [
+        "FULL",
+        "SELF_REPAIR",
+        "CONSERVATIVE",
+        "CUTOFF"
+      ],
+      "ordinary_adjustment_limit": 1,
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": false,
+        "seed": 711007,
+        "soft_queue": true
+      },
+      "replicate": 7
+    },
+    {
+      "batch": "B02",
+      "call_limit": 48,
+      "case_sha256": "c3120333c6c9d2f5baaed7a2aca25736425aa88e76bd6c1ae4eae0477aee741e",
+      "deadline_seconds": 120,
+      "fault": "D",
+      "id": "H2-B02-soft-D-08",
+      "level": "soft",
+      "method_order": [
+        "SELF_REPAIR",
+        "CONSERVATIVE",
+        "CUTOFF",
+        "FULL"
+      ],
+      "ordinary_adjustment_limit": 1,
+      "parameters": {
+        "depth": 1,
+        "noise": 50,
+        "policy_mode": "derive",
+        "protect_reader": false,
+        "seed": 711008,
+        "soft_queue": true
+      },
+      "replicate": 8
+    },
+    {
+      "batch": "B02",
+      "call_limit": 48,
+      "case_sha256": "6ea8f3b0b6ba18bdb99f44ab1575b8d31b0aa5f298bad80e6a0433f476cad387",
+      "deadline_seconds": 120,
+      "fault": "D",
+      "id": "H2-B02-soft-D-09",
+      "level": "soft",
+      "method_order": [
+        "CONSERVATIVE",
+        "CUTOFF",
+        "FULL",
+        "SELF_REPAIR"
+      ],
+      "ordinary_adjustment_limit": 1,
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": false,
+        "seed": 711009,
+        "soft_queue": true
+      },
+      "replicate": 9
+    },
+    {
+      "batch": "B02",
+      "call_limit": 48,
+      "case_sha256": "d55632e0eb1bfbfb8a78069635cba001277ea8bbbd337f21539eea527fbb5aa6",
+      "deadline_seconds": 120,
+      "fault": "D",
+      "id": "H2-B02-soft-D-10",
+      "level": "soft",
+      "method_order": [
+        "CUTOFF",
+        "FULL",
+        "SELF_REPAIR",
+        "CONSERVATIVE"
+      ],
+      "ordinary_adjustment_limit": 1,
+      "parameters": {
+        "depth": 1,
+        "noise": 50,
+        "policy_mode": "derive",
+        "protect_reader": false,
+        "seed": 711010,
+        "soft_queue": true
+      },
+      "replicate": 10
+    },
+    {
+      "batch": "B02",
+      "call_limit": 48,
+      "case_sha256": "2b1f308453a581e077d08e108d621e768ba34a6ce8d7b97bac4886e47f2b3169",
+      "deadline_seconds": 120,
+      "fault": "U",
+      "id": "H2-B02-soft-U-06",
+      "level": "soft",
+      "method_order": [
+        "FULL",
+        "SELF_REPAIR",
+        "CONSERVATIVE",
+        "CUTOFF"
+      ],
+      "ordinary_adjustment_limit": 1,
+      "parameters": {
+        "depth": 1,
+        "noise": 50,
+        "policy_mode": "derive",
+        "protect_reader": false,
+        "seed": 712006,
+        "soft_queue": true
+      },
+      "replicate": 6
+    },
+    {
+      "batch": "B02",
+      "call_limit": 48,
+      "case_sha256": "31f45c57cc694762c8f1556eb3f6d27b58955b315fde00533f450e631f91b176",
+      "deadline_seconds": 120,
+      "fault": "U",
+      "id": "H2-B02-soft-U-07",
+      "level": "soft",
+      "method_order": [
+        "SELF_REPAIR",
+        "CONSERVATIVE",
+        "CUTOFF",
+        "FULL"
+      ],
+      "ordinary_adjustment_limit": 1,
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": false,
+        "seed": 712007,
+        "soft_queue": true
+      },
+      "replicate": 7
+    },
+    {
+      "batch": "B02",
+      "call_limit": 48,
+      "case_sha256": "36f5ed2f72239432ec8375246f22cb0987b2054da5a5981865a4894028052c2e",
+      "deadline_seconds": 120,
+      "fault": "U",
+      "id": "H2-B02-soft-U-08",
+      "level": "soft",
+      "method_order": [
+        "CONSERVATIVE",
+        "CUTOFF",
+        "FULL",
+        "SELF_REPAIR"
+      ],
+      "ordinary_adjustment_limit": 1,
+      "parameters": {
+        "depth": 1,
+        "noise": 50,
+        "policy_mode": "derive",
+        "protect_reader": false,
+        "seed": 712008,
+        "soft_queue": true
+      },
+      "replicate": 8
+    },
+    {
+      "batch": "B02",
+      "call_limit": 48,
+      "case_sha256": "dbc818c41df20007ad703bba2b54aff0c5730b2b4a75987d3b0ef216e05a27f6",
+      "deadline_seconds": 120,
+      "fault": "U",
+      "id": "H2-B02-soft-U-09",
+      "level": "soft",
+      "method_order": [
+        "CUTOFF",
+        "FULL",
+        "SELF_REPAIR",
+        "CONSERVATIVE"
+      ],
+      "ordinary_adjustment_limit": 1,
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": false,
+        "seed": 712009,
+        "soft_queue": true
+      },
+      "replicate": 9
+    },
+    {
+      "batch": "B02",
+      "call_limit": 48,
+      "case_sha256": "9c3d20c551f7a25a4e6c6e8810782256b94da719fd7c66b0aa01d60ae21be2b9",
+      "deadline_seconds": 120,
+      "fault": "U",
+      "id": "H2-B02-soft-U-10",
+      "level": "soft",
+      "method_order": [
+        "FULL",
+        "SELF_REPAIR",
+        "CONSERVATIVE",
+        "CUTOFF"
+      ],
+      "ordinary_adjustment_limit": 1,
+      "parameters": {
+        "depth": 1,
+        "noise": 50,
+        "policy_mode": "derive",
+        "protect_reader": false,
+        "seed": 712010,
+        "soft_queue": true
+      },
+      "replicate": 10
+    },
+    {
+      "batch": "B02",
+      "call_limit": 48,
+      "case_sha256": "00e9b97b5c937d4f264d979967f5bb3ad3617ae12b4f92e3ac5d0c2cf5fee93b",
+      "deadline_seconds": 120,
+      "fault": "N",
+      "id": "H2-B02-soft_protected-N-06",
+      "level": "soft_protected",
+      "method_order": [
+        "CONSERVATIVE",
+        "CUTOFF",
+        "FULL",
+        "SELF_REPAIR"
+      ],
+      "ordinary_adjustment_limit": 1,
+      "parameters": {
+        "depth": 1,
+        "noise": 50,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 720006,
+        "soft_queue": true
+      },
+      "replicate": 6
+    },
+    {
+      "batch": "B02",
+      "call_limit": 48,
+      "case_sha256": "9db628dbbcd0db34ccf2438d0ddbbcc4774cb3dcd24934b24ce27eb976ab8dd3",
+      "deadline_seconds": 120,
+      "fault": "N",
+      "id": "H2-B02-soft_protected-N-07",
+      "level": "soft_protected",
+      "method_order": [
+        "CUTOFF",
+        "FULL",
+        "SELF_REPAIR",
+        "CONSERVATIVE"
+      ],
+      "ordinary_adjustment_limit": 1,
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 720007,
+        "soft_queue": true
+      },
+      "replicate": 7
+    },
+    {
+      "batch": "B02",
+      "call_limit": 48,
+      "case_sha256": "ff011d5c29cf9329244500bab9089ba4d3000e467421e068486b43ab53fbd695",
+      "deadline_seconds": 120,
+      "fault": "N",
+      "id": "H2-B02-soft_protected-N-08",
+      "level": "soft_protected",
+      "method_order": [
+        "FULL",
+        "SELF_REPAIR",
+        "CONSERVATIVE",
+        "CUTOFF"
+      ],
+      "ordinary_adjustment_limit": 1,
+      "parameters": {
+        "depth": 1,
+        "noise": 50,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 720008,
+        "soft_queue": true
+      },
+      "replicate": 8
+    },
+    {
+      "batch": "B02",
+      "call_limit": 48,
+      "case_sha256": "06cfe9ae0ada1a2e6242170d8b621febebd48916317fd0112f15968ca4bc9850",
+      "deadline_seconds": 120,
+      "fault": "N",
+      "id": "H2-B02-soft_protected-N-09",
+      "level": "soft_protected",
+      "method_order": [
+        "SELF_REPAIR",
+        "CONSERVATIVE",
+        "CUTOFF",
+        "FULL"
+      ],
+      "ordinary_adjustment_limit": 1,
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 720009,
+        "soft_queue": true
+      },
+      "replicate": 9
+    },
+    {
+      "batch": "B02",
+      "call_limit": 48,
+      "case_sha256": "8fe54a9d8d87c3fc3a09fc961842c7845a06942c57037348b09bfd4bf33e9dc1",
+      "deadline_seconds": 120,
+      "fault": "N",
+      "id": "H2-B02-soft_protected-N-10",
+      "level": "soft_protected",
+      "method_order": [
+        "CONSERVATIVE",
+        "CUTOFF",
+        "FULL",
+        "SELF_REPAIR"
+      ],
+      "ordinary_adjustment_limit": 1,
+      "parameters": {
+        "depth": 1,
+        "noise": 50,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 720010,
+        "soft_queue": true
+      },
+      "replicate": 10
+    },
+    {
+      "batch": "B02",
+      "call_limit": 48,
+      "case_sha256": "5891ec39be3341fc0f8825e162f7940a58b155352c1a48487f7e8204a54fc309",
+      "deadline_seconds": 120,
+      "fault": "D",
+      "id": "H2-B02-soft_protected-D-06",
+      "level": "soft_protected",
+      "method_order": [
+        "CUTOFF",
+        "FULL",
+        "SELF_REPAIR",
+        "CONSERVATIVE"
+      ],
+      "ordinary_adjustment_limit": 1,
+      "parameters": {
+        "depth": 1,
+        "noise": 50,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 721006,
+        "soft_queue": true
+      },
+      "replicate": 6
+    },
+    {
+      "batch": "B02",
+      "call_limit": 48,
+      "case_sha256": "3dff2b3745b035b4d0a4e1fe5b835d8de89814ccf7646aba332cef747973fe66",
+      "deadline_seconds": 120,
+      "fault": "D",
+      "id": "H2-B02-soft_protected-D-07",
+      "level": "soft_protected",
+      "method_order": [
+        "FULL",
+        "SELF_REPAIR",
+        "CONSERVATIVE",
+        "CUTOFF"
+      ],
+      "ordinary_adjustment_limit": 1,
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 721007,
+        "soft_queue": true
+      },
+      "replicate": 7
+    },
+    {
+      "batch": "B02",
+      "call_limit": 48,
+      "case_sha256": "1a064a1e8390f720c9eb892353fb107e0e294db234a5502618f55572a98406cc",
+      "deadline_seconds": 120,
+      "fault": "D",
+      "id": "H2-B02-soft_protected-D-08",
+      "level": "soft_protected",
+      "method_order": [
+        "SELF_REPAIR",
+        "CONSERVATIVE",
+        "CUTOFF",
+        "FULL"
+      ],
+      "ordinary_adjustment_limit": 1,
+      "parameters": {
+        "depth": 1,
+        "noise": 50,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 721008,
+        "soft_queue": true
+      },
+      "replicate": 8
+    },
+    {
+      "batch": "B02",
+      "call_limit": 48,
+      "case_sha256": "803a868cfee684de24cc37af84a0e3e0c4c274d2b2cf02ac5a36408298b20a09",
+      "deadline_seconds": 120,
+      "fault": "D",
+      "id": "H2-B02-soft_protected-D-09",
+      "level": "soft_protected",
+      "method_order": [
+        "CONSERVATIVE",
+        "CUTOFF",
+        "FULL",
+        "SELF_REPAIR"
+      ],
+      "ordinary_adjustment_limit": 1,
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 721009,
+        "soft_queue": true
+      },
+      "replicate": 9
+    },
+    {
+      "batch": "B02",
+      "call_limit": 48,
+      "case_sha256": "4346a5edbea822a552448e1f35b0a9416ccab15c5c085f45940870e63f3b5080",
+      "deadline_seconds": 120,
+      "fault": "D",
+      "id": "H2-B02-soft_protected-D-10",
+      "level": "soft_protected",
+      "method_order": [
+        "CUTOFF",
+        "FULL",
+        "SELF_REPAIR",
+        "CONSERVATIVE"
+      ],
+      "ordinary_adjustment_limit": 1,
+      "parameters": {
+        "depth": 1,
+        "noise": 50,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 721010,
+        "soft_queue": true
+      },
+      "replicate": 10
+    },
+    {
+      "batch": "B02",
+      "call_limit": 48,
+      "case_sha256": "734ba524c279a6a140252e14e123e0ba825deffeaff643188a5e669db0a88e58",
+      "deadline_seconds": 120,
+      "fault": "U",
+      "id": "H2-B02-soft_protected-U-06",
+      "level": "soft_protected",
+      "method_order": [
+        "FULL",
+        "SELF_REPAIR",
+        "CONSERVATIVE",
+        "CUTOFF"
+      ],
+      "ordinary_adjustment_limit": 1,
+      "parameters": {
+        "depth": 1,
+        "noise": 50,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 722006,
+        "soft_queue": true
+      },
+      "replicate": 6
+    },
+    {
+      "batch": "B02",
+      "call_limit": 48,
+      "case_sha256": "1f1edd74d7a0aeb24cc614a54ceba0cee0ce14537281aa04be71ec96216ed027",
+      "deadline_seconds": 120,
+      "fault": "U",
+      "id": "H2-B02-soft_protected-U-07",
+      "level": "soft_protected",
+      "method_order": [
+        "SELF_REPAIR",
+        "CONSERVATIVE",
+        "CUTOFF",
+        "FULL"
+      ],
+      "ordinary_adjustment_limit": 1,
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 722007,
+        "soft_queue": true
+      },
+      "replicate": 7
+    },
+    {
+      "batch": "B02",
+      "call_limit": 48,
+      "case_sha256": "95e685944b21286bc674928cee4677d6e4abc6ca9f2acb0af9f0096548740f2d",
+      "deadline_seconds": 120,
+      "fault": "U",
+      "id": "H2-B02-soft_protected-U-08",
+      "level": "soft_protected",
+      "method_order": [
+        "CONSERVATIVE",
+        "CUTOFF",
+        "FULL",
+        "SELF_REPAIR"
+      ],
+      "ordinary_adjustment_limit": 1,
+      "parameters": {
+        "depth": 1,
+        "noise": 50,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 722008,
+        "soft_queue": true
+      },
+      "replicate": 8
+    },
+    {
+      "batch": "B02",
+      "call_limit": 48,
+      "case_sha256": "d799430493998a21242a033e52cf001c1a01e0cd5f520ddfa0c593ebbe01a11c",
+      "deadline_seconds": 120,
+      "fault": "U",
+      "id": "H2-B02-soft_protected-U-09",
+      "level": "soft_protected",
+      "method_order": [
+        "CUTOFF",
+        "FULL",
+        "SELF_REPAIR",
+        "CONSERVATIVE"
+      ],
+      "ordinary_adjustment_limit": 1,
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 722009,
+        "soft_queue": true
+      },
+      "replicate": 9
+    },
+    {
+      "batch": "B02",
+      "call_limit": 48,
+      "case_sha256": "f3e07089cf38aa6209a265d10053820c9758d35bdc5fb1c9397384a24061dbd7",
+      "deadline_seconds": 120,
+      "fault": "U",
+      "id": "H2-B02-soft_protected-U-10",
+      "level": "soft_protected",
+      "method_order": [
+        "FULL",
+        "SELF_REPAIR",
+        "CONSERVATIVE",
+        "CUTOFF"
+      ],
+      "ordinary_adjustment_limit": 1,
+      "parameters": {
+        "depth": 1,
+        "noise": 50,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 722010,
+        "soft_queue": true
+      },
+      "replicate": 10
+    },
+    {
+      "batch": "B03",
+      "call_limit": 48,
+      "case_sha256": "8eb861985250d0e14b19993abb5e8d27cff538291f30bcb339909e4c50ef1362",
+      "deadline_seconds": 120,
+      "fault": "N",
+      "id": "H2-B03-soft-N-11",
+      "level": "soft",
+      "method_order": [
+        "CUTOFF",
+        "FULL",
+        "SELF_REPAIR",
+        "CONSERVATIVE"
+      ],
+      "ordinary_adjustment_limit": 1,
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": false,
+        "seed": 710011,
+        "soft_queue": true
+      },
+      "replicate": 11
+    },
+    {
+      "batch": "B03",
+      "call_limit": 48,
+      "case_sha256": "b163d1b68aeddbf70d134249ca9dc93a8d0323c95a8e612ad48ed534f3c9dec0",
+      "deadline_seconds": 120,
+      "fault": "N",
+      "id": "H2-B03-soft-N-12",
+      "level": "soft",
+      "method_order": [
+        "FULL",
+        "SELF_REPAIR",
+        "CONSERVATIVE",
+        "CUTOFF"
+      ],
+      "ordinary_adjustment_limit": 1,
+      "parameters": {
+        "depth": 1,
+        "noise": 50,
+        "policy_mode": "derive",
+        "protect_reader": false,
+        "seed": 710012,
+        "soft_queue": true
+      },
+      "replicate": 12
+    },
+    {
+      "batch": "B03",
+      "call_limit": 48,
+      "case_sha256": "4fc3e5a5756c11076e437653f0dec6061f09f4963a5cfbde307d46af29cc3fcc",
+      "deadline_seconds": 120,
+      "fault": "N",
+      "id": "H2-B03-soft-N-13",
+      "level": "soft",
+      "method_order": [
+        "SELF_REPAIR",
+        "CONSERVATIVE",
+        "CUTOFF",
+        "FULL"
+      ],
+      "ordinary_adjustment_limit": 1,
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": false,
+        "seed": 710013,
+        "soft_queue": true
+      },
+      "replicate": 13
+    },
+    {
+      "batch": "B03",
+      "call_limit": 48,
+      "case_sha256": "17384991e25f78afc005dcca3c5dc1bb17d03048ae3337514aeb7d9658b99b09",
+      "deadline_seconds": 120,
+      "fault": "N",
+      "id": "H2-B03-soft-N-14",
+      "level": "soft",
+      "method_order": [
+        "CONSERVATIVE",
+        "CUTOFF",
+        "FULL",
+        "SELF_REPAIR"
+      ],
+      "ordinary_adjustment_limit": 1,
+      "parameters": {
+        "depth": 1,
+        "noise": 50,
+        "policy_mode": "derive",
+        "protect_reader": false,
+        "seed": 710014,
+        "soft_queue": true
+      },
+      "replicate": 14
+    },
+    {
+      "batch": "B03",
+      "call_limit": 48,
+      "case_sha256": "24c6039a9c91f28cd3edcc3a655c8d1fc48de28dfc305d7d68f56e0e3f7b0174",
+      "deadline_seconds": 120,
+      "fault": "N",
+      "id": "H2-B03-soft-N-15",
+      "level": "soft",
+      "method_order": [
+        "CUTOFF",
+        "FULL",
+        "SELF_REPAIR",
+        "CONSERVATIVE"
+      ],
+      "ordinary_adjustment_limit": 1,
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": false,
+        "seed": 710015,
+        "soft_queue": true
+      },
+      "replicate": 15
+    },
+    {
+      "batch": "B03",
+      "call_limit": 48,
+      "case_sha256": "76ee885db16b814cd898869f30b81a8fb36ae90b743bc05938faecc3e010f7a5",
+      "deadline_seconds": 120,
+      "fault": "D",
+      "id": "H2-B03-soft-D-11",
+      "level": "soft",
+      "method_order": [
+        "FULL",
+        "SELF_REPAIR",
+        "CONSERVATIVE",
+        "CUTOFF"
+      ],
+      "ordinary_adjustment_limit": 1,
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": false,
+        "seed": 711011,
+        "soft_queue": true
+      },
+      "replicate": 11
+    },
+    {
+      "batch": "B03",
+      "call_limit": 48,
+      "case_sha256": "b9c38ed9c13483b272cf5a3cc679e0e0bc7246c441980e4e6a737769a4c0a9ae",
+      "deadline_seconds": 120,
+      "fault": "D",
+      "id": "H2-B03-soft-D-12",
+      "level": "soft",
+      "method_order": [
+        "SELF_REPAIR",
+        "CONSERVATIVE",
+        "CUTOFF",
+        "FULL"
+      ],
+      "ordinary_adjustment_limit": 1,
+      "parameters": {
+        "depth": 1,
+        "noise": 50,
+        "policy_mode": "derive",
+        "protect_reader": false,
+        "seed": 711012,
+        "soft_queue": true
+      },
+      "replicate": 12
+    },
+    {
+      "batch": "B03",
+      "call_limit": 48,
+      "case_sha256": "8dd0acc76bd90ae0395fa583d0144d1dcf984bd3bba751ec8065ab29ebf5bd6d",
+      "deadline_seconds": 120,
+      "fault": "D",
+      "id": "H2-B03-soft-D-13",
+      "level": "soft",
+      "method_order": [
+        "CONSERVATIVE",
+        "CUTOFF",
+        "FULL",
+        "SELF_REPAIR"
+      ],
+      "ordinary_adjustment_limit": 1,
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": false,
+        "seed": 711013,
+        "soft_queue": true
+      },
+      "replicate": 13
+    },
+    {
+      "batch": "B03",
+      "call_limit": 48,
+      "case_sha256": "d6e7e20c0ce206be23b036f203264cbc88698a3ce830f18b5933894aff5cf6c8",
+      "deadline_seconds": 120,
+      "fault": "D",
+      "id": "H2-B03-soft-D-14",
+      "level": "soft",
+      "method_order": [
+        "CUTOFF",
+        "FULL",
+        "SELF_REPAIR",
+        "CONSERVATIVE"
+      ],
+      "ordinary_adjustment_limit": 1,
+      "parameters": {
+        "depth": 1,
+        "noise": 50,
+        "policy_mode": "derive",
+        "protect_reader": false,
+        "seed": 711014,
+        "soft_queue": true
+      },
+      "replicate": 14
+    },
+    {
+      "batch": "B03",
+      "call_limit": 48,
+      "case_sha256": "ff400ab25546824965ef1bb5a0295e69d652178f5bf12e4c5aeaea761c1c4ba9",
+      "deadline_seconds": 120,
+      "fault": "D",
+      "id": "H2-B03-soft-D-15",
+      "level": "soft",
+      "method_order": [
+        "FULL",
+        "SELF_REPAIR",
+        "CONSERVATIVE",
+        "CUTOFF"
+      ],
+      "ordinary_adjustment_limit": 1,
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": false,
+        "seed": 711015,
+        "soft_queue": true
+      },
+      "replicate": 15
+    },
+    {
+      "batch": "B03",
+      "call_limit": 48,
+      "case_sha256": "3834711381113a610cb755f9db1fbe5be5fbb3f13d86136963d00c5e72cd31d9",
+      "deadline_seconds": 120,
+      "fault": "U",
+      "id": "H2-B03-soft-U-11",
+      "level": "soft",
+      "method_order": [
+        "SELF_REPAIR",
+        "CONSERVATIVE",
+        "CUTOFF",
+        "FULL"
+      ],
+      "ordinary_adjustment_limit": 1,
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": false,
+        "seed": 712011,
+        "soft_queue": true
+      },
+      "replicate": 11
+    },
+    {
+      "batch": "B03",
+      "call_limit": 48,
+      "case_sha256": "421ba15aa9bdd27633db7b9d5d3bcdfab064d60f1d05527e70d34a055de57ecf",
+      "deadline_seconds": 120,
+      "fault": "U",
+      "id": "H2-B03-soft-U-12",
+      "level": "soft",
+      "method_order": [
+        "CONSERVATIVE",
+        "CUTOFF",
+        "FULL",
+        "SELF_REPAIR"
+      ],
+      "ordinary_adjustment_limit": 1,
+      "parameters": {
+        "depth": 1,
+        "noise": 50,
+        "policy_mode": "derive",
+        "protect_reader": false,
+        "seed": 712012,
+        "soft_queue": true
+      },
+      "replicate": 12
+    },
+    {
+      "batch": "B03",
+      "call_limit": 48,
+      "case_sha256": "c6f49187ec78b427f8b21facd5ba20f56371919e2324a77073a4b7c818e57ea7",
+      "deadline_seconds": 120,
+      "fault": "U",
+      "id": "H2-B03-soft-U-13",
+      "level": "soft",
+      "method_order": [
+        "CUTOFF",
+        "FULL",
+        "SELF_REPAIR",
+        "CONSERVATIVE"
+      ],
+      "ordinary_adjustment_limit": 1,
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": false,
+        "seed": 712013,
+        "soft_queue": true
+      },
+      "replicate": 13
+    },
+    {
+      "batch": "B03",
+      "call_limit": 48,
+      "case_sha256": "1b2d67c0502cb15accdbfbf05a467bf4d941652fc2e102e088f1a4fe49e4a451",
+      "deadline_seconds": 120,
+      "fault": "U",
+      "id": "H2-B03-soft-U-14",
+      "level": "soft",
+      "method_order": [
+        "FULL",
+        "SELF_REPAIR",
+        "CONSERVATIVE",
+        "CUTOFF"
+      ],
+      "ordinary_adjustment_limit": 1,
+      "parameters": {
+        "depth": 1,
+        "noise": 50,
+        "policy_mode": "derive",
+        "protect_reader": false,
+        "seed": 712014,
+        "soft_queue": true
+      },
+      "replicate": 14
+    },
+    {
+      "batch": "B03",
+      "call_limit": 48,
+      "case_sha256": "f65f51fb7abafcc6e5af0724114a195c79ca4b60597fa851da336385af28e4e1",
+      "deadline_seconds": 120,
+      "fault": "U",
+      "id": "H2-B03-soft-U-15",
+      "level": "soft",
+      "method_order": [
+        "SELF_REPAIR",
+        "CONSERVATIVE",
+        "CUTOFF",
+        "FULL"
+      ],
+      "ordinary_adjustment_limit": 1,
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": false,
+        "seed": 712015,
+        "soft_queue": true
+      },
+      "replicate": 15
+    },
+    {
+      "batch": "B03",
+      "call_limit": 48,
+      "case_sha256": "c7e9742fceb78f3a4444a8be0ec37672a04ef1ce1bf01dac57a13f03c3c36c5d",
+      "deadline_seconds": 120,
+      "fault": "N",
+      "id": "H2-B03-soft_protected-N-11",
+      "level": "soft_protected",
+      "method_order": [
+        "CUTOFF",
+        "FULL",
+        "SELF_REPAIR",
+        "CONSERVATIVE"
+      ],
+      "ordinary_adjustment_limit": 1,
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 720011,
+        "soft_queue": true
+      },
+      "replicate": 11
+    },
+    {
+      "batch": "B03",
+      "call_limit": 48,
+      "case_sha256": "8dafc984d1d6f666cbc39f875b842f2a0c09872793eb938b2b652f15543049eb",
+      "deadline_seconds": 120,
+      "fault": "N",
+      "id": "H2-B03-soft_protected-N-12",
+      "level": "soft_protected",
+      "method_order": [
+        "FULL",
+        "SELF_REPAIR",
+        "CONSERVATIVE",
+        "CUTOFF"
+      ],
+      "ordinary_adjustment_limit": 1,
+      "parameters": {
+        "depth": 1,
+        "noise": 50,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 720012,
+        "soft_queue": true
+      },
+      "replicate": 12
+    },
+    {
+      "batch": "B03",
+      "call_limit": 48,
+      "case_sha256": "40536890cb6e1d6fb75d248f3a533f0d7a545702650c439d10cc9c66f653ee5f",
+      "deadline_seconds": 120,
+      "fault": "N",
+      "id": "H2-B03-soft_protected-N-13",
+      "level": "soft_protected",
+      "method_order": [
+        "SELF_REPAIR",
+        "CONSERVATIVE",
+        "CUTOFF",
+        "FULL"
+      ],
+      "ordinary_adjustment_limit": 1,
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 720013,
+        "soft_queue": true
+      },
+      "replicate": 13
+    },
+    {
+      "batch": "B03",
+      "call_limit": 48,
+      "case_sha256": "cfd76355ea28fc1bae066ae8a890fc16ee774300d1507d35ecfe663b7896af76",
+      "deadline_seconds": 120,
+      "fault": "N",
+      "id": "H2-B03-soft_protected-N-14",
+      "level": "soft_protected",
+      "method_order": [
+        "CONSERVATIVE",
+        "CUTOFF",
+        "FULL",
+        "SELF_REPAIR"
+      ],
+      "ordinary_adjustment_limit": 1,
+      "parameters": {
+        "depth": 1,
+        "noise": 50,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 720014,
+        "soft_queue": true
+      },
+      "replicate": 14
+    },
+    {
+      "batch": "B03",
+      "call_limit": 48,
+      "case_sha256": "a079600439e3986559dda7f3529f1cbb0554d68a83af84ed1f5a61c76b0758ed",
+      "deadline_seconds": 120,
+      "fault": "N",
+      "id": "H2-B03-soft_protected-N-15",
+      "level": "soft_protected",
+      "method_order": [
+        "CUTOFF",
+        "FULL",
+        "SELF_REPAIR",
+        "CONSERVATIVE"
+      ],
+      "ordinary_adjustment_limit": 1,
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 720015,
+        "soft_queue": true
+      },
+      "replicate": 15
+    },
+    {
+      "batch": "B03",
+      "call_limit": 48,
+      "case_sha256": "f750ef6f23a34e7a16a3e58253750b629ce65921b88d7a6cd484ea137ba7957a",
+      "deadline_seconds": 120,
+      "fault": "D",
+      "id": "H2-B03-soft_protected-D-11",
+      "level": "soft_protected",
+      "method_order": [
+        "FULL",
+        "SELF_REPAIR",
+        "CONSERVATIVE",
+        "CUTOFF"
+      ],
+      "ordinary_adjustment_limit": 1,
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 721011,
+        "soft_queue": true
+      },
+      "replicate": 11
+    },
+    {
+      "batch": "B03",
+      "call_limit": 48,
+      "case_sha256": "71e75c4b500d35bbcd8024a92259e9af3a83503f1de750ae05b7449391a83dca",
+      "deadline_seconds": 120,
+      "fault": "D",
+      "id": "H2-B03-soft_protected-D-12",
+      "level": "soft_protected",
+      "method_order": [
+        "SELF_REPAIR",
+        "CONSERVATIVE",
+        "CUTOFF",
+        "FULL"
+      ],
+      "ordinary_adjustment_limit": 1,
+      "parameters": {
+        "depth": 1,
+        "noise": 50,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 721012,
+        "soft_queue": true
+      },
+      "replicate": 12
+    },
+    {
+      "batch": "B03",
+      "call_limit": 48,
+      "case_sha256": "62c409e74d34bea4cdd3fa02ea982090102cf85fef4434e77904d468a8fed621",
+      "deadline_seconds": 120,
+      "fault": "D",
+      "id": "H2-B03-soft_protected-D-13",
+      "level": "soft_protected",
+      "method_order": [
+        "CONSERVATIVE",
+        "CUTOFF",
+        "FULL",
+        "SELF_REPAIR"
+      ],
+      "ordinary_adjustment_limit": 1,
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 721013,
+        "soft_queue": true
+      },
+      "replicate": 13
+    },
+    {
+      "batch": "B03",
+      "call_limit": 48,
+      "case_sha256": "0a9db0f9754e34ca0af27788235b8dc0165edd3cd4e485e9b56dbb8302eb65be",
+      "deadline_seconds": 120,
+      "fault": "D",
+      "id": "H2-B03-soft_protected-D-14",
+      "level": "soft_protected",
+      "method_order": [
+        "CUTOFF",
+        "FULL",
+        "SELF_REPAIR",
+        "CONSERVATIVE"
+      ],
+      "ordinary_adjustment_limit": 1,
+      "parameters": {
+        "depth": 1,
+        "noise": 50,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 721014,
+        "soft_queue": true
+      },
+      "replicate": 14
+    },
+    {
+      "batch": "B03",
+      "call_limit": 48,
+      "case_sha256": "240494971557839932650408a66744d6c0f15803769f49eb7f3925534fb4115c",
+      "deadline_seconds": 120,
+      "fault": "D",
+      "id": "H2-B03-soft_protected-D-15",
+      "level": "soft_protected",
+      "method_order": [
+        "FULL",
+        "SELF_REPAIR",
+        "CONSERVATIVE",
+        "CUTOFF"
+      ],
+      "ordinary_adjustment_limit": 1,
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 721015,
+        "soft_queue": true
+      },
+      "replicate": 15
+    },
+    {
+      "batch": "B03",
+      "call_limit": 48,
+      "case_sha256": "d9af18de0093fe0645b56427a9c9eb96f0f8a99a994e1447ab808a740818a83c",
+      "deadline_seconds": 120,
+      "fault": "U",
+      "id": "H2-B03-soft_protected-U-11",
+      "level": "soft_protected",
+      "method_order": [
+        "SELF_REPAIR",
+        "CONSERVATIVE",
+        "CUTOFF",
+        "FULL"
+      ],
+      "ordinary_adjustment_limit": 1,
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 722011,
+        "soft_queue": true
+      },
+      "replicate": 11
+    },
+    {
+      "batch": "B03",
+      "call_limit": 48,
+      "case_sha256": "ff5e2f26cf1c65e22dad0e4dbfd3148a8a5c7acee454dae0d80034ca3a151bdd",
+      "deadline_seconds": 120,
+      "fault": "U",
+      "id": "H2-B03-soft_protected-U-12",
+      "level": "soft_protected",
+      "method_order": [
+        "CONSERVATIVE",
+        "CUTOFF",
+        "FULL",
+        "SELF_REPAIR"
+      ],
+      "ordinary_adjustment_limit": 1,
+      "parameters": {
+        "depth": 1,
+        "noise": 50,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 722012,
+        "soft_queue": true
+      },
+      "replicate": 12
+    },
+    {
+      "batch": "B03",
+      "call_limit": 48,
+      "case_sha256": "f7d7da00a98610d44bee90c3e8173dc853fc25146f4b5d2c806e9a4a3f18a7ff",
+      "deadline_seconds": 120,
+      "fault": "U",
+      "id": "H2-B03-soft_protected-U-13",
+      "level": "soft_protected",
+      "method_order": [
+        "CUTOFF",
+        "FULL",
+        "SELF_REPAIR",
+        "CONSERVATIVE"
+      ],
+      "ordinary_adjustment_limit": 1,
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 722013,
+        "soft_queue": true
+      },
+      "replicate": 13
+    },
+    {
+      "batch": "B03",
+      "call_limit": 48,
+      "case_sha256": "924d2e4143292d9abbf6b8656cf64d7ca8122c99b32c71bdd5e2e0124b20f07c",
+      "deadline_seconds": 120,
+      "fault": "U",
+      "id": "H2-B03-soft_protected-U-14",
+      "level": "soft_protected",
+      "method_order": [
+        "FULL",
+        "SELF_REPAIR",
+        "CONSERVATIVE",
+        "CUTOFF"
+      ],
+      "ordinary_adjustment_limit": 1,
+      "parameters": {
+        "depth": 1,
+        "noise": 50,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 722014,
+        "soft_queue": true
+      },
+      "replicate": 14
+    },
+    {
+      "batch": "B03",
+      "call_limit": 48,
+      "case_sha256": "ef16c2b7619cd08d99ac011761d5e63e67e93a9a88db008916ff90a6ac5061ed",
+      "deadline_seconds": 120,
+      "fault": "U",
+      "id": "H2-B03-soft_protected-U-15",
+      "level": "soft_protected",
+      "method_order": [
+        "SELF_REPAIR",
+        "CONSERVATIVE",
+        "CUTOFF",
+        "FULL"
+      ],
+      "ordinary_adjustment_limit": 1,
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 722015,
+        "soft_queue": true
+      },
+      "replicate": 15
+    },
+    {
+      "batch": "B04",
+      "call_limit": 48,
+      "case_sha256": "ba87ef9e8a9969d64600f2c2e62826032c61a6c83c13d9a5dd7aae5c7a1f74b3",
+      "deadline_seconds": 120,
+      "fault": "N",
+      "id": "H2-B04-soft-N-16",
+      "level": "soft",
+      "method_order": [
+        "FULL",
+        "SELF_REPAIR",
+        "CONSERVATIVE",
+        "CUTOFF"
+      ],
+      "ordinary_adjustment_limit": 1,
+      "parameters": {
+        "depth": 1,
+        "noise": 50,
+        "policy_mode": "derive",
+        "protect_reader": false,
+        "seed": 710016,
+        "soft_queue": true
+      },
+      "replicate": 16
+    },
+    {
+      "batch": "B04",
+      "call_limit": 48,
+      "case_sha256": "9dfa5a31fa651d3dcdba86c7c37c1d6bbcc5ade8046584ff38d07cb89372d7f9",
+      "deadline_seconds": 120,
+      "fault": "N",
+      "id": "H2-B04-soft-N-17",
+      "level": "soft",
+      "method_order": [
+        "SELF_REPAIR",
+        "CONSERVATIVE",
+        "CUTOFF",
+        "FULL"
+      ],
+      "ordinary_adjustment_limit": 1,
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": false,
+        "seed": 710017,
+        "soft_queue": true
+      },
+      "replicate": 17
+    },
+    {
+      "batch": "B04",
+      "call_limit": 48,
+      "case_sha256": "3363b594168123985b6d7afca9d0714cbc1159af901b129492ae9477109a0485",
+      "deadline_seconds": 120,
+      "fault": "N",
+      "id": "H2-B04-soft-N-18",
+      "level": "soft",
+      "method_order": [
+        "CONSERVATIVE",
+        "CUTOFF",
+        "FULL",
+        "SELF_REPAIR"
+      ],
+      "ordinary_adjustment_limit": 1,
+      "parameters": {
+        "depth": 1,
+        "noise": 50,
+        "policy_mode": "derive",
+        "protect_reader": false,
+        "seed": 710018,
+        "soft_queue": true
+      },
+      "replicate": 18
+    },
+    {
+      "batch": "B04",
+      "call_limit": 48,
+      "case_sha256": "b5cde05f1cddf1cb6dde360cc010c890da7a43426e2550048cc57036afe62a33",
+      "deadline_seconds": 120,
+      "fault": "N",
+      "id": "H2-B04-soft-N-19",
+      "level": "soft",
+      "method_order": [
+        "CUTOFF",
+        "FULL",
+        "SELF_REPAIR",
+        "CONSERVATIVE"
+      ],
+      "ordinary_adjustment_limit": 1,
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": false,
+        "seed": 710019,
+        "soft_queue": true
+      },
+      "replicate": 19
+    },
+    {
+      "batch": "B04",
+      "call_limit": 48,
+      "case_sha256": "67e5f9115869550596c091b455466a937e98e039bf4e11e8b2f39a0749d7d4e7",
+      "deadline_seconds": 120,
+      "fault": "N",
+      "id": "H2-B04-soft-N-20",
+      "level": "soft",
+      "method_order": [
+        "FULL",
+        "SELF_REPAIR",
+        "CONSERVATIVE",
+        "CUTOFF"
+      ],
+      "ordinary_adjustment_limit": 1,
+      "parameters": {
+        "depth": 1,
+        "noise": 50,
+        "policy_mode": "derive",
+        "protect_reader": false,
+        "seed": 710020,
+        "soft_queue": true
+      },
+      "replicate": 20
+    },
+    {
+      "batch": "B04",
+      "call_limit": 48,
+      "case_sha256": "749e747300119c3ac3a97278750e92288379fb27d03eb40bcb601841735ceb91",
+      "deadline_seconds": 120,
+      "fault": "D",
+      "id": "H2-B04-soft-D-16",
+      "level": "soft",
+      "method_order": [
+        "SELF_REPAIR",
+        "CONSERVATIVE",
+        "CUTOFF",
+        "FULL"
+      ],
+      "ordinary_adjustment_limit": 1,
+      "parameters": {
+        "depth": 1,
+        "noise": 50,
+        "policy_mode": "derive",
+        "protect_reader": false,
+        "seed": 711016,
+        "soft_queue": true
+      },
+      "replicate": 16
+    },
+    {
+      "batch": "B04",
+      "call_limit": 48,
+      "case_sha256": "fc446e9b29f6ec2b1e6a982be3dcfbf628dc7d19d4a024453de3a7f7ccbdad49",
+      "deadline_seconds": 120,
+      "fault": "D",
+      "id": "H2-B04-soft-D-17",
+      "level": "soft",
+      "method_order": [
+        "CONSERVATIVE",
+        "CUTOFF",
+        "FULL",
+        "SELF_REPAIR"
+      ],
+      "ordinary_adjustment_limit": 1,
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": false,
+        "seed": 711017,
+        "soft_queue": true
+      },
+      "replicate": 17
+    },
+    {
+      "batch": "B04",
+      "call_limit": 48,
+      "case_sha256": "f4bb47d9feac67b83576349554bf75346c30f9ea6ed9a284f99f8bb3d7e4d884",
+      "deadline_seconds": 120,
+      "fault": "D",
+      "id": "H2-B04-soft-D-18",
+      "level": "soft",
+      "method_order": [
+        "CUTOFF",
+        "FULL",
+        "SELF_REPAIR",
+        "CONSERVATIVE"
+      ],
+      "ordinary_adjustment_limit": 1,
+      "parameters": {
+        "depth": 1,
+        "noise": 50,
+        "policy_mode": "derive",
+        "protect_reader": false,
+        "seed": 711018,
+        "soft_queue": true
+      },
+      "replicate": 18
+    },
+    {
+      "batch": "B04",
+      "call_limit": 48,
+      "case_sha256": "5922a19eef1fb25f0747213749a78a42535aad0d9895d833facd702ec7f99a00",
+      "deadline_seconds": 120,
+      "fault": "D",
+      "id": "H2-B04-soft-D-19",
+      "level": "soft",
+      "method_order": [
+        "FULL",
+        "SELF_REPAIR",
+        "CONSERVATIVE",
+        "CUTOFF"
+      ],
+      "ordinary_adjustment_limit": 1,
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": false,
+        "seed": 711019,
+        "soft_queue": true
+      },
+      "replicate": 19
+    },
+    {
+      "batch": "B04",
+      "call_limit": 48,
+      "case_sha256": "59e0a924a46e5a7db89aae9ef472a8df875e44b8322fd58c195ee7aeac323e32",
+      "deadline_seconds": 120,
+      "fault": "D",
+      "id": "H2-B04-soft-D-20",
+      "level": "soft",
+      "method_order": [
+        "SELF_REPAIR",
+        "CONSERVATIVE",
+        "CUTOFF",
+        "FULL"
+      ],
+      "ordinary_adjustment_limit": 1,
+      "parameters": {
+        "depth": 1,
+        "noise": 50,
+        "policy_mode": "derive",
+        "protect_reader": false,
+        "seed": 711020,
+        "soft_queue": true
+      },
+      "replicate": 20
+    },
+    {
+      "batch": "B04",
+      "call_limit": 48,
+      "case_sha256": "6469d149dceeab528b373ceb40d2a5c7689881c35a6e4165bbae81a872bcf8c3",
+      "deadline_seconds": 120,
+      "fault": "U",
+      "id": "H2-B04-soft-U-16",
+      "level": "soft",
+      "method_order": [
+        "CONSERVATIVE",
+        "CUTOFF",
+        "FULL",
+        "SELF_REPAIR"
+      ],
+      "ordinary_adjustment_limit": 1,
+      "parameters": {
+        "depth": 1,
+        "noise": 50,
+        "policy_mode": "derive",
+        "protect_reader": false,
+        "seed": 712016,
+        "soft_queue": true
+      },
+      "replicate": 16
+    },
+    {
+      "batch": "B04",
+      "call_limit": 48,
+      "case_sha256": "05f4ea4137b8f8bb8caa7c914cd0fef00d5b245d457033ff8f7030e1620dcf94",
+      "deadline_seconds": 120,
+      "fault": "U",
+      "id": "H2-B04-soft-U-17",
+      "level": "soft",
+      "method_order": [
+        "CUTOFF",
+        "FULL",
+        "SELF_REPAIR",
+        "CONSERVATIVE"
+      ],
+      "ordinary_adjustment_limit": 1,
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": false,
+        "seed": 712017,
+        "soft_queue": true
+      },
+      "replicate": 17
+    },
+    {
+      "batch": "B04",
+      "call_limit": 48,
+      "case_sha256": "c12d9ca284d8a4b8d0b88db77cbaca25fee1504460165393bbb4de323811aafd",
+      "deadline_seconds": 120,
+      "fault": "U",
+      "id": "H2-B04-soft-U-18",
+      "level": "soft",
+      "method_order": [
+        "FULL",
+        "SELF_REPAIR",
+        "CONSERVATIVE",
+        "CUTOFF"
+      ],
+      "ordinary_adjustment_limit": 1,
+      "parameters": {
+        "depth": 1,
+        "noise": 50,
+        "policy_mode": "derive",
+        "protect_reader": false,
+        "seed": 712018,
+        "soft_queue": true
+      },
+      "replicate": 18
+    },
+    {
+      "batch": "B04",
+      "call_limit": 48,
+      "case_sha256": "455852a3f5101b8bf6ec60fb751174240bd75f988684ae84a925fb5c2e3d8137",
+      "deadline_seconds": 120,
+      "fault": "U",
+      "id": "H2-B04-soft-U-19",
+      "level": "soft",
+      "method_order": [
+        "SELF_REPAIR",
+        "CONSERVATIVE",
+        "CUTOFF",
+        "FULL"
+      ],
+      "ordinary_adjustment_limit": 1,
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": false,
+        "seed": 712019,
+        "soft_queue": true
+      },
+      "replicate": 19
+    },
+    {
+      "batch": "B04",
+      "call_limit": 48,
+      "case_sha256": "593df053c0d9fa6102308d188170a6c6f298aea5cbe224b4e69bbe237400f316",
+      "deadline_seconds": 120,
+      "fault": "U",
+      "id": "H2-B04-soft-U-20",
+      "level": "soft",
+      "method_order": [
+        "CONSERVATIVE",
+        "CUTOFF",
+        "FULL",
+        "SELF_REPAIR"
+      ],
+      "ordinary_adjustment_limit": 1,
+      "parameters": {
+        "depth": 1,
+        "noise": 50,
+        "policy_mode": "derive",
+        "protect_reader": false,
+        "seed": 712020,
+        "soft_queue": true
+      },
+      "replicate": 20
+    },
+    {
+      "batch": "B04",
+      "call_limit": 48,
+      "case_sha256": "07de585092dcb0d8a2bbc3744e5cfac3bb9b6181ff283269fe4c5344960a5d26",
+      "deadline_seconds": 120,
+      "fault": "N",
+      "id": "H2-B04-soft_protected-N-16",
+      "level": "soft_protected",
+      "method_order": [
+        "FULL",
+        "SELF_REPAIR",
+        "CONSERVATIVE",
+        "CUTOFF"
+      ],
+      "ordinary_adjustment_limit": 1,
+      "parameters": {
+        "depth": 1,
+        "noise": 50,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 720016,
+        "soft_queue": true
+      },
+      "replicate": 16
+    },
+    {
+      "batch": "B04",
+      "call_limit": 48,
+      "case_sha256": "f40bf4f21a68eef8a8b9bd3727856a15ac22b5a4a9e997d3ab4f30676648e5b5",
+      "deadline_seconds": 120,
+      "fault": "N",
+      "id": "H2-B04-soft_protected-N-17",
+      "level": "soft_protected",
+      "method_order": [
+        "SELF_REPAIR",
+        "CONSERVATIVE",
+        "CUTOFF",
+        "FULL"
+      ],
+      "ordinary_adjustment_limit": 1,
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 720017,
+        "soft_queue": true
+      },
+      "replicate": 17
+    },
+    {
+      "batch": "B04",
+      "call_limit": 48,
+      "case_sha256": "d8fbcd3559d5d5320fc1aaacab91ec45676e8c49917253e2b485b842d2eadcec",
+      "deadline_seconds": 120,
+      "fault": "N",
+      "id": "H2-B04-soft_protected-N-18",
+      "level": "soft_protected",
+      "method_order": [
+        "CONSERVATIVE",
+        "CUTOFF",
+        "FULL",
+        "SELF_REPAIR"
+      ],
+      "ordinary_adjustment_limit": 1,
+      "parameters": {
+        "depth": 1,
+        "noise": 50,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 720018,
+        "soft_queue": true
+      },
+      "replicate": 18
+    },
+    {
+      "batch": "B04",
+      "call_limit": 48,
+      "case_sha256": "fd8f6a219e4ecf21e47c96a94d6f121c027d41ebcc7419952fc2717d43ead7c1",
+      "deadline_seconds": 120,
+      "fault": "N",
+      "id": "H2-B04-soft_protected-N-19",
+      "level": "soft_protected",
+      "method_order": [
+        "CUTOFF",
+        "FULL",
+        "SELF_REPAIR",
+        "CONSERVATIVE"
+      ],
+      "ordinary_adjustment_limit": 1,
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 720019,
+        "soft_queue": true
+      },
+      "replicate": 19
+    },
+    {
+      "batch": "B04",
+      "call_limit": 48,
+      "case_sha256": "75f28dc2bc44353eb201aaeef3cf034eaf9876371f566260a6cd938b1b4cff06",
+      "deadline_seconds": 120,
+      "fault": "N",
+      "id": "H2-B04-soft_protected-N-20",
+      "level": "soft_protected",
+      "method_order": [
+        "FULL",
+        "SELF_REPAIR",
+        "CONSERVATIVE",
+        "CUTOFF"
+      ],
+      "ordinary_adjustment_limit": 1,
+      "parameters": {
+        "depth": 1,
+        "noise": 50,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 720020,
+        "soft_queue": true
+      },
+      "replicate": 20
+    },
+    {
+      "batch": "B04",
+      "call_limit": 48,
+      "case_sha256": "00c84a557f207ad54792d6ed22e5c19ac8b4e892b7bbf1e52d41bf8fb102e570",
+      "deadline_seconds": 120,
+      "fault": "D",
+      "id": "H2-B04-soft_protected-D-16",
+      "level": "soft_protected",
+      "method_order": [
+        "SELF_REPAIR",
+        "CONSERVATIVE",
+        "CUTOFF",
+        "FULL"
+      ],
+      "ordinary_adjustment_limit": 1,
+      "parameters": {
+        "depth": 1,
+        "noise": 50,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 721016,
+        "soft_queue": true
+      },
+      "replicate": 16
+    },
+    {
+      "batch": "B04",
+      "call_limit": 48,
+      "case_sha256": "5d767939a1dfad3b1f1943873fca739dfdebb7cea87db53b88426fce9d28cb20",
+      "deadline_seconds": 120,
+      "fault": "D",
+      "id": "H2-B04-soft_protected-D-17",
+      "level": "soft_protected",
+      "method_order": [
+        "CONSERVATIVE",
+        "CUTOFF",
+        "FULL",
+        "SELF_REPAIR"
+      ],
+      "ordinary_adjustment_limit": 1,
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 721017,
+        "soft_queue": true
+      },
+      "replicate": 17
+    },
+    {
+      "batch": "B04",
+      "call_limit": 48,
+      "case_sha256": "9c81211d9b90a1cde9e0606ba67ea4a0f4f82904a3c07e7f22735ae6a3c42806",
+      "deadline_seconds": 120,
+      "fault": "D",
+      "id": "H2-B04-soft_protected-D-18",
+      "level": "soft_protected",
+      "method_order": [
+        "CUTOFF",
+        "FULL",
+        "SELF_REPAIR",
+        "CONSERVATIVE"
+      ],
+      "ordinary_adjustment_limit": 1,
+      "parameters": {
+        "depth": 1,
+        "noise": 50,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 721018,
+        "soft_queue": true
+      },
+      "replicate": 18
+    },
+    {
+      "batch": "B04",
+      "call_limit": 48,
+      "case_sha256": "4787b0025eef0ec5b9278b7f16e1c6fe6362f89b2baecd048d1f293fda8b667e",
+      "deadline_seconds": 120,
+      "fault": "D",
+      "id": "H2-B04-soft_protected-D-19",
+      "level": "soft_protected",
+      "method_order": [
+        "FULL",
+        "SELF_REPAIR",
+        "CONSERVATIVE",
+        "CUTOFF"
+      ],
+      "ordinary_adjustment_limit": 1,
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 721019,
+        "soft_queue": true
+      },
+      "replicate": 19
+    },
+    {
+      "batch": "B04",
+      "call_limit": 48,
+      "case_sha256": "1b5f1df13c78e600f6b037b7c2292d9bdc430f8086350f98cb56c92fd0ca3fab",
+      "deadline_seconds": 120,
+      "fault": "D",
+      "id": "H2-B04-soft_protected-D-20",
+      "level": "soft_protected",
+      "method_order": [
+        "SELF_REPAIR",
+        "CONSERVATIVE",
+        "CUTOFF",
+        "FULL"
+      ],
+      "ordinary_adjustment_limit": 1,
+      "parameters": {
+        "depth": 1,
+        "noise": 50,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 721020,
+        "soft_queue": true
+      },
+      "replicate": 20
+    },
+    {
+      "batch": "B04",
+      "call_limit": 48,
+      "case_sha256": "9349d487b658ba1f1b298027121bfbe7955d5d41af333a3905e6dc712f835b98",
+      "deadline_seconds": 120,
+      "fault": "U",
+      "id": "H2-B04-soft_protected-U-16",
+      "level": "soft_protected",
+      "method_order": [
+        "CONSERVATIVE",
+        "CUTOFF",
+        "FULL",
+        "SELF_REPAIR"
+      ],
+      "ordinary_adjustment_limit": 1,
+      "parameters": {
+        "depth": 1,
+        "noise": 50,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 722016,
+        "soft_queue": true
+      },
+      "replicate": 16
+    },
+    {
+      "batch": "B04",
+      "call_limit": 48,
+      "case_sha256": "8002a1529088f43a5d66ce5ed2bf9d3e11a40a91fa28901fbb43fdd69b1590b2",
+      "deadline_seconds": 120,
+      "fault": "U",
+      "id": "H2-B04-soft_protected-U-17",
+      "level": "soft_protected",
+      "method_order": [
+        "CUTOFF",
+        "FULL",
+        "SELF_REPAIR",
+        "CONSERVATIVE"
+      ],
+      "ordinary_adjustment_limit": 1,
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 722017,
+        "soft_queue": true
+      },
+      "replicate": 17
+    },
+    {
+      "batch": "B04",
+      "call_limit": 48,
+      "case_sha256": "479715677ecc66fcca367e708090bfcebc0c5f68a1396d2faee0e53105fd552b",
+      "deadline_seconds": 120,
+      "fault": "U",
+      "id": "H2-B04-soft_protected-U-18",
+      "level": "soft_protected",
+      "method_order": [
+        "FULL",
+        "SELF_REPAIR",
+        "CONSERVATIVE",
+        "CUTOFF"
+      ],
+      "ordinary_adjustment_limit": 1,
+      "parameters": {
+        "depth": 1,
+        "noise": 50,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 722018,
+        "soft_queue": true
+      },
+      "replicate": 18
+    },
+    {
+      "batch": "B04",
+      "call_limit": 48,
+      "case_sha256": "1da216026b4ac58c5d1196eee663b2ffdb34f801ea22b925e49957177bf6749b",
+      "deadline_seconds": 120,
+      "fault": "U",
+      "id": "H2-B04-soft_protected-U-19",
+      "level": "soft_protected",
+      "method_order": [
+        "SELF_REPAIR",
+        "CONSERVATIVE",
+        "CUTOFF",
+        "FULL"
+      ],
+      "ordinary_adjustment_limit": 1,
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 722019,
+        "soft_queue": true
+      },
+      "replicate": 19
+    },
+    {
+      "batch": "B04",
+      "call_limit": 48,
+      "case_sha256": "79c7757b1cd8ada1ab2efedbcd457a75c2f47ed982266274cf3dcd62a3edc204",
+      "deadline_seconds": 120,
+      "fault": "U",
+      "id": "H2-B04-soft_protected-U-20",
+      "level": "soft_protected",
+      "method_order": [
+        "CONSERVATIVE",
+        "CUTOFF",
+        "FULL",
+        "SELF_REPAIR"
+      ],
+      "ordinary_adjustment_limit": 1,
+      "parameters": {
+        "depth": 1,
+        "noise": 50,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 722020,
+        "soft_queue": true
+      },
+      "replicate": 20
+    },
+    {
+      "batch": "B05",
+      "call_limit": 48,
+      "case_sha256": "dd70d4c110c77df979c66b8dfd87864bc2ad1797d42005861d5a852ddba57ee9",
+      "deadline_seconds": 120,
+      "fault": "N",
+      "id": "H2-B05-soft-N-21",
+      "level": "soft",
+      "method_order": [
+        "SELF_REPAIR",
+        "CONSERVATIVE",
+        "CUTOFF",
+        "FULL"
+      ],
+      "ordinary_adjustment_limit": 1,
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": false,
+        "seed": 710021,
+        "soft_queue": true
+      },
+      "replicate": 21
+    },
+    {
+      "batch": "B05",
+      "call_limit": 48,
+      "case_sha256": "feeb5ca27518ac00b0dbe22a68aa318c8dd5f0a2905c071d6557b420e59e8c60",
+      "deadline_seconds": 120,
+      "fault": "N",
+      "id": "H2-B05-soft-N-22",
+      "level": "soft",
+      "method_order": [
+        "CONSERVATIVE",
+        "CUTOFF",
+        "FULL",
+        "SELF_REPAIR"
+      ],
+      "ordinary_adjustment_limit": 1,
+      "parameters": {
+        "depth": 1,
+        "noise": 50,
+        "policy_mode": "derive",
+        "protect_reader": false,
+        "seed": 710022,
+        "soft_queue": true
+      },
+      "replicate": 22
+    },
+    {
+      "batch": "B05",
+      "call_limit": 48,
+      "case_sha256": "fe7cbe12fbced313250d1b53a9d754bc23626fbaa77c0208a5e7a15c3df42946",
+      "deadline_seconds": 120,
+      "fault": "N",
+      "id": "H2-B05-soft-N-23",
+      "level": "soft",
+      "method_order": [
+        "CUTOFF",
+        "FULL",
+        "SELF_REPAIR",
+        "CONSERVATIVE"
+      ],
+      "ordinary_adjustment_limit": 1,
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": false,
+        "seed": 710023,
+        "soft_queue": true
+      },
+      "replicate": 23
+    },
+    {
+      "batch": "B05",
+      "call_limit": 48,
+      "case_sha256": "25825dfd30489e84207efbb70a62eda87ad4aeddbf6eb5fdb0cd0071c38c5b2b",
+      "deadline_seconds": 120,
+      "fault": "N",
+      "id": "H2-B05-soft-N-24",
+      "level": "soft",
+      "method_order": [
+        "FULL",
+        "SELF_REPAIR",
+        "CONSERVATIVE",
+        "CUTOFF"
+      ],
+      "ordinary_adjustment_limit": 1,
+      "parameters": {
+        "depth": 1,
+        "noise": 50,
+        "policy_mode": "derive",
+        "protect_reader": false,
+        "seed": 710024,
+        "soft_queue": true
+      },
+      "replicate": 24
+    },
+    {
+      "batch": "B05",
+      "call_limit": 48,
+      "case_sha256": "297a80f33eac63689a4e7a63abb87ea8ecbbd2409ddb795fab2f8e22f2e1a0e1",
+      "deadline_seconds": 120,
+      "fault": "N",
+      "id": "H2-B05-soft-N-25",
+      "level": "soft",
+      "method_order": [
+        "SELF_REPAIR",
+        "CONSERVATIVE",
+        "CUTOFF",
+        "FULL"
+      ],
+      "ordinary_adjustment_limit": 1,
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": false,
+        "seed": 710025,
+        "soft_queue": true
+      },
+      "replicate": 25
+    },
+    {
+      "batch": "B05",
+      "call_limit": 48,
+      "case_sha256": "47501da7c948e964c9e2715c74d86ff3c51d382a14526edad19767aa8b37facd",
+      "deadline_seconds": 120,
+      "fault": "D",
+      "id": "H2-B05-soft-D-21",
+      "level": "soft",
+      "method_order": [
+        "CONSERVATIVE",
+        "CUTOFF",
+        "FULL",
+        "SELF_REPAIR"
+      ],
+      "ordinary_adjustment_limit": 1,
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": false,
+        "seed": 711021,
+        "soft_queue": true
+      },
+      "replicate": 21
+    },
+    {
+      "batch": "B05",
+      "call_limit": 48,
+      "case_sha256": "14357c3d0b4590096a0cfd607153289efe3ee036cde6091f84705eaf805e6aa6",
+      "deadline_seconds": 120,
+      "fault": "D",
+      "id": "H2-B05-soft-D-22",
+      "level": "soft",
+      "method_order": [
+        "CUTOFF",
+        "FULL",
+        "SELF_REPAIR",
+        "CONSERVATIVE"
+      ],
+      "ordinary_adjustment_limit": 1,
+      "parameters": {
+        "depth": 1,
+        "noise": 50,
+        "policy_mode": "derive",
+        "protect_reader": false,
+        "seed": 711022,
+        "soft_queue": true
+      },
+      "replicate": 22
+    },
+    {
+      "batch": "B05",
+      "call_limit": 48,
+      "case_sha256": "e6b0d54288506ef09b09a0dc1a1b251b6b15e96db6ac30bcde9cda0505873a1b",
+      "deadline_seconds": 120,
+      "fault": "D",
+      "id": "H2-B05-soft-D-23",
+      "level": "soft",
+      "method_order": [
+        "FULL",
+        "SELF_REPAIR",
+        "CONSERVATIVE",
+        "CUTOFF"
+      ],
+      "ordinary_adjustment_limit": 1,
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": false,
+        "seed": 711023,
+        "soft_queue": true
+      },
+      "replicate": 23
+    },
+    {
+      "batch": "B05",
+      "call_limit": 48,
+      "case_sha256": "68eda1a834b1dfaba52c27a7ef47438bb4d26e0c49be4805228b4e887a508abf",
+      "deadline_seconds": 120,
+      "fault": "D",
+      "id": "H2-B05-soft-D-24",
+      "level": "soft",
+      "method_order": [
+        "SELF_REPAIR",
+        "CONSERVATIVE",
+        "CUTOFF",
+        "FULL"
+      ],
+      "ordinary_adjustment_limit": 1,
+      "parameters": {
+        "depth": 1,
+        "noise": 50,
+        "policy_mode": "derive",
+        "protect_reader": false,
+        "seed": 711024,
+        "soft_queue": true
+      },
+      "replicate": 24
+    },
+    {
+      "batch": "B05",
+      "call_limit": 48,
+      "case_sha256": "2e0f7f66817e7900907c02e915fac6a9eede5ae12e1a314b61f249e1c76c8747",
+      "deadline_seconds": 120,
+      "fault": "D",
+      "id": "H2-B05-soft-D-25",
+      "level": "soft",
+      "method_order": [
+        "CONSERVATIVE",
+        "CUTOFF",
+        "FULL",
+        "SELF_REPAIR"
+      ],
+      "ordinary_adjustment_limit": 1,
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": false,
+        "seed": 711025,
+        "soft_queue": true
+      },
+      "replicate": 25
+    },
+    {
+      "batch": "B05",
+      "call_limit": 48,
+      "case_sha256": "382004cb15725d79917b94b74426ebfedb61ded30ca0565623a6281046c5993f",
+      "deadline_seconds": 120,
+      "fault": "U",
+      "id": "H2-B05-soft-U-21",
+      "level": "soft",
+      "method_order": [
+        "CUTOFF",
+        "FULL",
+        "SELF_REPAIR",
+        "CONSERVATIVE"
+      ],
+      "ordinary_adjustment_limit": 1,
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": false,
+        "seed": 712021,
+        "soft_queue": true
+      },
+      "replicate": 21
+    },
+    {
+      "batch": "B05",
+      "call_limit": 48,
+      "case_sha256": "e5cc859ef619f3cf61eb000c3739285042a770dbc7c818bbcb1c8c6dc90d2752",
+      "deadline_seconds": 120,
+      "fault": "U",
+      "id": "H2-B05-soft-U-22",
+      "level": "soft",
+      "method_order": [
+        "FULL",
+        "SELF_REPAIR",
+        "CONSERVATIVE",
+        "CUTOFF"
+      ],
+      "ordinary_adjustment_limit": 1,
+      "parameters": {
+        "depth": 1,
+        "noise": 50,
+        "policy_mode": "derive",
+        "protect_reader": false,
+        "seed": 712022,
+        "soft_queue": true
+      },
+      "replicate": 22
+    },
+    {
+      "batch": "B05",
+      "call_limit": 48,
+      "case_sha256": "02d73a6b5de93e3fec02e409ca26b6b68d9f0f6848bd0a97565cbcf78a18be78",
+      "deadline_seconds": 120,
+      "fault": "U",
+      "id": "H2-B05-soft-U-23",
+      "level": "soft",
+      "method_order": [
+        "SELF_REPAIR",
+        "CONSERVATIVE",
+        "CUTOFF",
+        "FULL"
+      ],
+      "ordinary_adjustment_limit": 1,
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": false,
+        "seed": 712023,
+        "soft_queue": true
+      },
+      "replicate": 23
+    },
+    {
+      "batch": "B05",
+      "call_limit": 48,
+      "case_sha256": "0045ce4cb3066eaa0fe0e3f712cc1b33c93e47c725e7f3ed013434b6b6d428c7",
+      "deadline_seconds": 120,
+      "fault": "U",
+      "id": "H2-B05-soft-U-24",
+      "level": "soft",
+      "method_order": [
+        "CONSERVATIVE",
+        "CUTOFF",
+        "FULL",
+        "SELF_REPAIR"
+      ],
+      "ordinary_adjustment_limit": 1,
+      "parameters": {
+        "depth": 1,
+        "noise": 50,
+        "policy_mode": "derive",
+        "protect_reader": false,
+        "seed": 712024,
+        "soft_queue": true
+      },
+      "replicate": 24
+    },
+    {
+      "batch": "B05",
+      "call_limit": 48,
+      "case_sha256": "0ac4e88986f309145336b9cbad017cdcb7c2c52f1cd16c3d947e90f032b9a1c8",
+      "deadline_seconds": 120,
+      "fault": "U",
+      "id": "H2-B05-soft-U-25",
+      "level": "soft",
+      "method_order": [
+        "CUTOFF",
+        "FULL",
+        "SELF_REPAIR",
+        "CONSERVATIVE"
+      ],
+      "ordinary_adjustment_limit": 1,
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": false,
+        "seed": 712025,
+        "soft_queue": true
+      },
+      "replicate": 25
+    },
+    {
+      "batch": "B05",
+      "call_limit": 48,
+      "case_sha256": "51dff113a28a74658038801499c74ed351899195ea43da149b40766d1d5b6d2f",
+      "deadline_seconds": 120,
+      "fault": "N",
+      "id": "H2-B05-soft_protected-N-21",
+      "level": "soft_protected",
+      "method_order": [
+        "SELF_REPAIR",
+        "CONSERVATIVE",
+        "CUTOFF",
+        "FULL"
+      ],
+      "ordinary_adjustment_limit": 1,
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 720021,
+        "soft_queue": true
+      },
+      "replicate": 21
+    },
+    {
+      "batch": "B05",
+      "call_limit": 48,
+      "case_sha256": "132fb3a5b621bbe909957de86020990e456377bd7559d79695614adb1a79838f",
+      "deadline_seconds": 120,
+      "fault": "N",
+      "id": "H2-B05-soft_protected-N-22",
+      "level": "soft_protected",
+      "method_order": [
+        "CONSERVATIVE",
+        "CUTOFF",
+        "FULL",
+        "SELF_REPAIR"
+      ],
+      "ordinary_adjustment_limit": 1,
+      "parameters": {
+        "depth": 1,
+        "noise": 50,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 720022,
+        "soft_queue": true
+      },
+      "replicate": 22
+    },
+    {
+      "batch": "B05",
+      "call_limit": 48,
+      "case_sha256": "8e7c549a10849562415f9a1cd65d3e1f88d83c241ae5ee736c1c38420281460d",
+      "deadline_seconds": 120,
+      "fault": "N",
+      "id": "H2-B05-soft_protected-N-23",
+      "level": "soft_protected",
+      "method_order": [
+        "CUTOFF",
+        "FULL",
+        "SELF_REPAIR",
+        "CONSERVATIVE"
+      ],
+      "ordinary_adjustment_limit": 1,
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 720023,
+        "soft_queue": true
+      },
+      "replicate": 23
+    },
+    {
+      "batch": "B05",
+      "call_limit": 48,
+      "case_sha256": "ec27ab06a55f0b84c51a648d3443418b339402d0c64850f5041596e942cf135a",
+      "deadline_seconds": 120,
+      "fault": "N",
+      "id": "H2-B05-soft_protected-N-24",
+      "level": "soft_protected",
+      "method_order": [
+        "FULL",
+        "SELF_REPAIR",
+        "CONSERVATIVE",
+        "CUTOFF"
+      ],
+      "ordinary_adjustment_limit": 1,
+      "parameters": {
+        "depth": 1,
+        "noise": 50,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 720024,
+        "soft_queue": true
+      },
+      "replicate": 24
+    },
+    {
+      "batch": "B05",
+      "call_limit": 48,
+      "case_sha256": "99fad8d009164c267b3e901de7e4ac36e674e36044c56671513fb405952723a5",
+      "deadline_seconds": 120,
+      "fault": "N",
+      "id": "H2-B05-soft_protected-N-25",
+      "level": "soft_protected",
+      "method_order": [
+        "SELF_REPAIR",
+        "CONSERVATIVE",
+        "CUTOFF",
+        "FULL"
+      ],
+      "ordinary_adjustment_limit": 1,
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 720025,
+        "soft_queue": true
+      },
+      "replicate": 25
+    },
+    {
+      "batch": "B05",
+      "call_limit": 48,
+      "case_sha256": "29016936195ca06e3d0f46a7b8ba0790ed31e84609af808939714fcd19bab77f",
+      "deadline_seconds": 120,
+      "fault": "D",
+      "id": "H2-B05-soft_protected-D-21",
+      "level": "soft_protected",
+      "method_order": [
+        "CONSERVATIVE",
+        "CUTOFF",
+        "FULL",
+        "SELF_REPAIR"
+      ],
+      "ordinary_adjustment_limit": 1,
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 721021,
+        "soft_queue": true
+      },
+      "replicate": 21
+    },
+    {
+      "batch": "B05",
+      "call_limit": 48,
+      "case_sha256": "5bb7fa63a143b22149e985da7df157cb2d21c3eef7ba6fcca22510a74521cff1",
+      "deadline_seconds": 120,
+      "fault": "D",
+      "id": "H2-B05-soft_protected-D-22",
+      "level": "soft_protected",
+      "method_order": [
+        "CUTOFF",
+        "FULL",
+        "SELF_REPAIR",
+        "CONSERVATIVE"
+      ],
+      "ordinary_adjustment_limit": 1,
+      "parameters": {
+        "depth": 1,
+        "noise": 50,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 721022,
+        "soft_queue": true
+      },
+      "replicate": 22
+    },
+    {
+      "batch": "B05",
+      "call_limit": 48,
+      "case_sha256": "5d9e0379023666efac1259c1b281de4677c461207d3317eb3268a38ca01863c4",
+      "deadline_seconds": 120,
+      "fault": "D",
+      "id": "H2-B05-soft_protected-D-23",
+      "level": "soft_protected",
+      "method_order": [
+        "FULL",
+        "SELF_REPAIR",
+        "CONSERVATIVE",
+        "CUTOFF"
+      ],
+      "ordinary_adjustment_limit": 1,
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 721023,
+        "soft_queue": true
+      },
+      "replicate": 23
+    },
+    {
+      "batch": "B05",
+      "call_limit": 48,
+      "case_sha256": "6f7847516dee55be5ea45492d6ea991d50212fdff75756bbf1b4929af79b9be3",
+      "deadline_seconds": 120,
+      "fault": "D",
+      "id": "H2-B05-soft_protected-D-24",
+      "level": "soft_protected",
+      "method_order": [
+        "SELF_REPAIR",
+        "CONSERVATIVE",
+        "CUTOFF",
+        "FULL"
+      ],
+      "ordinary_adjustment_limit": 1,
+      "parameters": {
+        "depth": 1,
+        "noise": 50,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 721024,
+        "soft_queue": true
+      },
+      "replicate": 24
+    },
+    {
+      "batch": "B05",
+      "call_limit": 48,
+      "case_sha256": "e536fe13431ad1dae4177621b99b611ff950ccfdf081f099c94db72c848ca7b5",
+      "deadline_seconds": 120,
+      "fault": "D",
+      "id": "H2-B05-soft_protected-D-25",
+      "level": "soft_protected",
+      "method_order": [
+        "CONSERVATIVE",
+        "CUTOFF",
+        "FULL",
+        "SELF_REPAIR"
+      ],
+      "ordinary_adjustment_limit": 1,
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 721025,
+        "soft_queue": true
+      },
+      "replicate": 25
+    },
+    {
+      "batch": "B05",
+      "call_limit": 48,
+      "case_sha256": "0b50d201954107d8c1e03be4c5c647fcc6c68e9239b876d8b3ce0616f626f203",
+      "deadline_seconds": 120,
+      "fault": "U",
+      "id": "H2-B05-soft_protected-U-21",
+      "level": "soft_protected",
+      "method_order": [
+        "CUTOFF",
+        "FULL",
+        "SELF_REPAIR",
+        "CONSERVATIVE"
+      ],
+      "ordinary_adjustment_limit": 1,
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 722021,
+        "soft_queue": true
+      },
+      "replicate": 21
+    },
+    {
+      "batch": "B05",
+      "call_limit": 48,
+      "case_sha256": "28cb227f34827dd9fd6ff317e4fef13a2723d79b3ab91ac45c2482bb9b24268f",
+      "deadline_seconds": 120,
+      "fault": "U",
+      "id": "H2-B05-soft_protected-U-22",
+      "level": "soft_protected",
+      "method_order": [
+        "FULL",
+        "SELF_REPAIR",
+        "CONSERVATIVE",
+        "CUTOFF"
+      ],
+      "ordinary_adjustment_limit": 1,
+      "parameters": {
+        "depth": 1,
+        "noise": 50,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 722022,
+        "soft_queue": true
+      },
+      "replicate": 22
+    },
+    {
+      "batch": "B05",
+      "call_limit": 48,
+      "case_sha256": "c55becda1488b0e966033d5598aba881bd6430a465c4cb8faaee8cb9a6b7d4a0",
+      "deadline_seconds": 120,
+      "fault": "U",
+      "id": "H2-B05-soft_protected-U-23",
+      "level": "soft_protected",
+      "method_order": [
+        "SELF_REPAIR",
+        "CONSERVATIVE",
+        "CUTOFF",
+        "FULL"
+      ],
+      "ordinary_adjustment_limit": 1,
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 722023,
+        "soft_queue": true
+      },
+      "replicate": 23
+    },
+    {
+      "batch": "B05",
+      "call_limit": 48,
+      "case_sha256": "7b31f7fb0be423fa0e4e82c910ed2745e6df66778f21224a1173924e9a055257",
+      "deadline_seconds": 120,
+      "fault": "U",
+      "id": "H2-B05-soft_protected-U-24",
+      "level": "soft_protected",
+      "method_order": [
+        "CONSERVATIVE",
+        "CUTOFF",
+        "FULL",
+        "SELF_REPAIR"
+      ],
+      "ordinary_adjustment_limit": 1,
+      "parameters": {
+        "depth": 1,
+        "noise": 50,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 722024,
+        "soft_queue": true
+      },
+      "replicate": 24
+    },
+    {
+      "batch": "B05",
+      "call_limit": 48,
+      "case_sha256": "51bc5dc5f442c85ade4e46bce16bef4b4ffc310b95a5433ac3e0c88187ce19b4",
+      "deadline_seconds": 120,
+      "fault": "U",
+      "id": "H2-B05-soft_protected-U-25",
+      "level": "soft_protected",
+      "method_order": [
+        "CUTOFF",
+        "FULL",
+        "SELF_REPAIR",
+        "CONSERVATIVE"
+      ],
+      "ordinary_adjustment_limit": 1,
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 722025,
+        "soft_queue": true
+      },
+      "replicate": 25
+    },
+    {
+      "batch": "B06",
+      "call_limit": 48,
+      "case_sha256": "9651c041dc63a661a88c83b6bf8c19200b1a768e18d2c6a336b02ea1beb20222",
+      "deadline_seconds": 120,
+      "fault": "N",
+      "id": "H2-B06-soft-N-26",
+      "level": "soft",
+      "method_order": [
+        "CONSERVATIVE",
+        "CUTOFF",
+        "FULL",
+        "SELF_REPAIR"
+      ],
+      "ordinary_adjustment_limit": 1,
+      "parameters": {
+        "depth": 1,
+        "noise": 50,
+        "policy_mode": "derive",
+        "protect_reader": false,
+        "seed": 710026,
+        "soft_queue": true
+      },
+      "replicate": 26
+    },
+    {
+      "batch": "B06",
+      "call_limit": 48,
+      "case_sha256": "748a1711bad0e53c1b773e638a80b111e0398fdf158d93de3304f6be3d3804d7",
+      "deadline_seconds": 120,
+      "fault": "N",
+      "id": "H2-B06-soft-N-27",
+      "level": "soft",
+      "method_order": [
+        "CUTOFF",
+        "FULL",
+        "SELF_REPAIR",
+        "CONSERVATIVE"
+      ],
+      "ordinary_adjustment_limit": 1,
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": false,
+        "seed": 710027,
+        "soft_queue": true
+      },
+      "replicate": 27
+    },
+    {
+      "batch": "B06",
+      "call_limit": 48,
+      "case_sha256": "7244d16c05d9ef27a1074b7d5b0ab98abf80ee53a9bfc0ee0fa100dde11e1bc9",
+      "deadline_seconds": 120,
+      "fault": "N",
+      "id": "H2-B06-soft-N-28",
+      "level": "soft",
+      "method_order": [
+        "FULL",
+        "SELF_REPAIR",
+        "CONSERVATIVE",
+        "CUTOFF"
+      ],
+      "ordinary_adjustment_limit": 1,
+      "parameters": {
+        "depth": 1,
+        "noise": 50,
+        "policy_mode": "derive",
+        "protect_reader": false,
+        "seed": 710028,
+        "soft_queue": true
+      },
+      "replicate": 28
+    },
+    {
+      "batch": "B06",
+      "call_limit": 48,
+      "case_sha256": "1dfd90474539d4c94568837eb9a0fe0ea143d548204c663ab57af08a05b05ede",
+      "deadline_seconds": 120,
+      "fault": "N",
+      "id": "H2-B06-soft-N-29",
+      "level": "soft",
+      "method_order": [
+        "SELF_REPAIR",
+        "CONSERVATIVE",
+        "CUTOFF",
+        "FULL"
+      ],
+      "ordinary_adjustment_limit": 1,
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": false,
+        "seed": 710029,
+        "soft_queue": true
+      },
+      "replicate": 29
+    },
+    {
+      "batch": "B06",
+      "call_limit": 48,
+      "case_sha256": "6af14ea502fec2f90e6c1ce77109feaf8538ef14b47f90964fbd9c6b06e3338d",
+      "deadline_seconds": 120,
+      "fault": "N",
+      "id": "H2-B06-soft-N-30",
+      "level": "soft",
+      "method_order": [
+        "CONSERVATIVE",
+        "CUTOFF",
+        "FULL",
+        "SELF_REPAIR"
+      ],
+      "ordinary_adjustment_limit": 1,
+      "parameters": {
+        "depth": 1,
+        "noise": 50,
+        "policy_mode": "derive",
+        "protect_reader": false,
+        "seed": 710030,
+        "soft_queue": true
+      },
+      "replicate": 30
+    },
+    {
+      "batch": "B06",
+      "call_limit": 48,
+      "case_sha256": "07c3941b0a37674bfb6be0b840a5c8ecad007371f79ae195aa4bc3dca77cce16",
+      "deadline_seconds": 120,
+      "fault": "D",
+      "id": "H2-B06-soft-D-26",
+      "level": "soft",
+      "method_order": [
+        "CUTOFF",
+        "FULL",
+        "SELF_REPAIR",
+        "CONSERVATIVE"
+      ],
+      "ordinary_adjustment_limit": 1,
+      "parameters": {
+        "depth": 1,
+        "noise": 50,
+        "policy_mode": "derive",
+        "protect_reader": false,
+        "seed": 711026,
+        "soft_queue": true
+      },
+      "replicate": 26
+    },
+    {
+      "batch": "B06",
+      "call_limit": 48,
+      "case_sha256": "0d896efc6bb43fdcb2d924c5de0dd06aac25e6df7479bf90da9abe27109dcfb3",
+      "deadline_seconds": 120,
+      "fault": "D",
+      "id": "H2-B06-soft-D-27",
+      "level": "soft",
+      "method_order": [
+        "FULL",
+        "SELF_REPAIR",
+        "CONSERVATIVE",
+        "CUTOFF"
+      ],
+      "ordinary_adjustment_limit": 1,
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": false,
+        "seed": 711027,
+        "soft_queue": true
+      },
+      "replicate": 27
+    },
+    {
+      "batch": "B06",
+      "call_limit": 48,
+      "case_sha256": "edfc892854370568f3daf2a83ebc5645418eae6a1bbace9c8f74e7385c2e04f1",
+      "deadline_seconds": 120,
+      "fault": "D",
+      "id": "H2-B06-soft-D-28",
+      "level": "soft",
+      "method_order": [
+        "SELF_REPAIR",
+        "CONSERVATIVE",
+        "CUTOFF",
+        "FULL"
+      ],
+      "ordinary_adjustment_limit": 1,
+      "parameters": {
+        "depth": 1,
+        "noise": 50,
+        "policy_mode": "derive",
+        "protect_reader": false,
+        "seed": 711028,
+        "soft_queue": true
+      },
+      "replicate": 28
+    },
+    {
+      "batch": "B06",
+      "call_limit": 48,
+      "case_sha256": "55caaedfa9a97f29fa2f3a7b8b63397650dcad4e7400c3b198498157b7d24a07",
+      "deadline_seconds": 120,
+      "fault": "D",
+      "id": "H2-B06-soft-D-29",
+      "level": "soft",
+      "method_order": [
+        "CONSERVATIVE",
+        "CUTOFF",
+        "FULL",
+        "SELF_REPAIR"
+      ],
+      "ordinary_adjustment_limit": 1,
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": false,
+        "seed": 711029,
+        "soft_queue": true
+      },
+      "replicate": 29
+    },
+    {
+      "batch": "B06",
+      "call_limit": 48,
+      "case_sha256": "18ac5f07b3c113a7c0e2e248afcd4f13865e587bc918ffb4c0647f746df6e978",
+      "deadline_seconds": 120,
+      "fault": "D",
+      "id": "H2-B06-soft-D-30",
+      "level": "soft",
+      "method_order": [
+        "CUTOFF",
+        "FULL",
+        "SELF_REPAIR",
+        "CONSERVATIVE"
+      ],
+      "ordinary_adjustment_limit": 1,
+      "parameters": {
+        "depth": 1,
+        "noise": 50,
+        "policy_mode": "derive",
+        "protect_reader": false,
+        "seed": 711030,
+        "soft_queue": true
+      },
+      "replicate": 30
+    },
+    {
+      "batch": "B06",
+      "call_limit": 48,
+      "case_sha256": "79402594c87916ae5e7f75fe2e47dfdd6f17753b6e332188681c767066b2ef3b",
+      "deadline_seconds": 120,
+      "fault": "U",
+      "id": "H2-B06-soft-U-26",
+      "level": "soft",
+      "method_order": [
+        "FULL",
+        "SELF_REPAIR",
+        "CONSERVATIVE",
+        "CUTOFF"
+      ],
+      "ordinary_adjustment_limit": 1,
+      "parameters": {
+        "depth": 1,
+        "noise": 50,
+        "policy_mode": "derive",
+        "protect_reader": false,
+        "seed": 712026,
+        "soft_queue": true
+      },
+      "replicate": 26
+    },
+    {
+      "batch": "B06",
+      "call_limit": 48,
+      "case_sha256": "13b7729f8ce4622d3f9c49028e2a6904fa2c6670ea3814e190ecbefc8f23b48b",
+      "deadline_seconds": 120,
+      "fault": "U",
+      "id": "H2-B06-soft-U-27",
+      "level": "soft",
+      "method_order": [
+        "SELF_REPAIR",
+        "CONSERVATIVE",
+        "CUTOFF",
+        "FULL"
+      ],
+      "ordinary_adjustment_limit": 1,
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": false,
+        "seed": 712027,
+        "soft_queue": true
+      },
+      "replicate": 27
+    },
+    {
+      "batch": "B06",
+      "call_limit": 48,
+      "case_sha256": "3d63beb5cf1012b29c4e63ae5aaa6b947186f1c08408637fff7f7b4c60c05fb4",
+      "deadline_seconds": 120,
+      "fault": "U",
+      "id": "H2-B06-soft-U-28",
+      "level": "soft",
+      "method_order": [
+        "CONSERVATIVE",
+        "CUTOFF",
+        "FULL",
+        "SELF_REPAIR"
+      ],
+      "ordinary_adjustment_limit": 1,
+      "parameters": {
+        "depth": 1,
+        "noise": 50,
+        "policy_mode": "derive",
+        "protect_reader": false,
+        "seed": 712028,
+        "soft_queue": true
+      },
+      "replicate": 28
+    },
+    {
+      "batch": "B06",
+      "call_limit": 48,
+      "case_sha256": "d36d9b8aff4732ee8aa54567e9d9225458e24f70584dc5037c22dcbf8a4bfef8",
+      "deadline_seconds": 120,
+      "fault": "U",
+      "id": "H2-B06-soft-U-29",
+      "level": "soft",
+      "method_order": [
+        "CUTOFF",
+        "FULL",
+        "SELF_REPAIR",
+        "CONSERVATIVE"
+      ],
+      "ordinary_adjustment_limit": 1,
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": false,
+        "seed": 712029,
+        "soft_queue": true
+      },
+      "replicate": 29
+    },
+    {
+      "batch": "B06",
+      "call_limit": 48,
+      "case_sha256": "cb12ce5299360dd923e6b51b01e2840da97ad78e005d151b091ae36769e8b152",
+      "deadline_seconds": 120,
+      "fault": "U",
+      "id": "H2-B06-soft-U-30",
+      "level": "soft",
+      "method_order": [
+        "FULL",
+        "SELF_REPAIR",
+        "CONSERVATIVE",
+        "CUTOFF"
+      ],
+      "ordinary_adjustment_limit": 1,
+      "parameters": {
+        "depth": 1,
+        "noise": 50,
+        "policy_mode": "derive",
+        "protect_reader": false,
+        "seed": 712030,
+        "soft_queue": true
+      },
+      "replicate": 30
+    },
+    {
+      "batch": "B06",
+      "call_limit": 48,
+      "case_sha256": "5d5c0dea866b8b41c569ed4a478e81c6338b3b6b834c32458d46b09f51e3ad9e",
+      "deadline_seconds": 120,
+      "fault": "N",
+      "id": "H2-B06-soft_protected-N-26",
+      "level": "soft_protected",
+      "method_order": [
+        "CONSERVATIVE",
+        "CUTOFF",
+        "FULL",
+        "SELF_REPAIR"
+      ],
+      "ordinary_adjustment_limit": 1,
+      "parameters": {
+        "depth": 1,
+        "noise": 50,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 720026,
+        "soft_queue": true
+      },
+      "replicate": 26
+    },
+    {
+      "batch": "B06",
+      "call_limit": 48,
+      "case_sha256": "fc723b83998d0b9b4be5622972288c73d8c9aa1a9539e3a0aab3af15a2ef80bb",
+      "deadline_seconds": 120,
+      "fault": "N",
+      "id": "H2-B06-soft_protected-N-27",
+      "level": "soft_protected",
+      "method_order": [
+        "CUTOFF",
+        "FULL",
+        "SELF_REPAIR",
+        "CONSERVATIVE"
+      ],
+      "ordinary_adjustment_limit": 1,
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 720027,
+        "soft_queue": true
+      },
+      "replicate": 27
+    },
+    {
+      "batch": "B06",
+      "call_limit": 48,
+      "case_sha256": "d1b55f3043ef1eb7f0d29607106a1e2f296a91ed87cc86703c0786234c93df61",
+      "deadline_seconds": 120,
+      "fault": "N",
+      "id": "H2-B06-soft_protected-N-28",
+      "level": "soft_protected",
+      "method_order": [
+        "FULL",
+        "SELF_REPAIR",
+        "CONSERVATIVE",
+        "CUTOFF"
+      ],
+      "ordinary_adjustment_limit": 1,
+      "parameters": {
+        "depth": 1,
+        "noise": 50,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 720028,
+        "soft_queue": true
+      },
+      "replicate": 28
+    },
+    {
+      "batch": "B06",
+      "call_limit": 48,
+      "case_sha256": "9d3a0b358b5a417f59d2109082dd7809a09452db1cf8cd155202b0fb8963743d",
+      "deadline_seconds": 120,
+      "fault": "N",
+      "id": "H2-B06-soft_protected-N-29",
+      "level": "soft_protected",
+      "method_order": [
+        "SELF_REPAIR",
+        "CONSERVATIVE",
+        "CUTOFF",
+        "FULL"
+      ],
+      "ordinary_adjustment_limit": 1,
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 720029,
+        "soft_queue": true
+      },
+      "replicate": 29
+    },
+    {
+      "batch": "B06",
+      "call_limit": 48,
+      "case_sha256": "3de3686718a2206a31ad951ef28eee629b79358b6f2c4013332f6da5a2d691bb",
+      "deadline_seconds": 120,
+      "fault": "N",
+      "id": "H2-B06-soft_protected-N-30",
+      "level": "soft_protected",
+      "method_order": [
+        "CONSERVATIVE",
+        "CUTOFF",
+        "FULL",
+        "SELF_REPAIR"
+      ],
+      "ordinary_adjustment_limit": 1,
+      "parameters": {
+        "depth": 1,
+        "noise": 50,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 720030,
+        "soft_queue": true
+      },
+      "replicate": 30
+    },
+    {
+      "batch": "B06",
+      "call_limit": 48,
+      "case_sha256": "29a789daef9865142b6a3f94eea21b5eff2954822c3bf4b2a6fc61ed5defb34e",
+      "deadline_seconds": 120,
+      "fault": "D",
+      "id": "H2-B06-soft_protected-D-26",
+      "level": "soft_protected",
+      "method_order": [
+        "CUTOFF",
+        "FULL",
+        "SELF_REPAIR",
+        "CONSERVATIVE"
+      ],
+      "ordinary_adjustment_limit": 1,
+      "parameters": {
+        "depth": 1,
+        "noise": 50,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 721026,
+        "soft_queue": true
+      },
+      "replicate": 26
+    },
+    {
+      "batch": "B06",
+      "call_limit": 48,
+      "case_sha256": "dc5756adfe3eb79976543c2aca8fc9f2e06bad4ae7f0848d18686a6b8e336e0d",
+      "deadline_seconds": 120,
+      "fault": "D",
+      "id": "H2-B06-soft_protected-D-27",
+      "level": "soft_protected",
+      "method_order": [
+        "FULL",
+        "SELF_REPAIR",
+        "CONSERVATIVE",
+        "CUTOFF"
+      ],
+      "ordinary_adjustment_limit": 1,
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 721027,
+        "soft_queue": true
+      },
+      "replicate": 27
+    },
+    {
+      "batch": "B06",
+      "call_limit": 48,
+      "case_sha256": "777c799fd891953f7f2394c78e131f460ca67609151007fd59634df17be6681d",
+      "deadline_seconds": 120,
+      "fault": "D",
+      "id": "H2-B06-soft_protected-D-28",
+      "level": "soft_protected",
+      "method_order": [
+        "SELF_REPAIR",
+        "CONSERVATIVE",
+        "CUTOFF",
+        "FULL"
+      ],
+      "ordinary_adjustment_limit": 1,
+      "parameters": {
+        "depth": 1,
+        "noise": 50,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 721028,
+        "soft_queue": true
+      },
+      "replicate": 28
+    },
+    {
+      "batch": "B06",
+      "call_limit": 48,
+      "case_sha256": "a7ce1d97ab72d87c772c0a96fedc6a30379a5aff5a4c73d3dfd0698cbaf87b02",
+      "deadline_seconds": 120,
+      "fault": "D",
+      "id": "H2-B06-soft_protected-D-29",
+      "level": "soft_protected",
+      "method_order": [
+        "CONSERVATIVE",
+        "CUTOFF",
+        "FULL",
+        "SELF_REPAIR"
+      ],
+      "ordinary_adjustment_limit": 1,
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 721029,
+        "soft_queue": true
+      },
+      "replicate": 29
+    },
+    {
+      "batch": "B06",
+      "call_limit": 48,
+      "case_sha256": "5d0ddaefc7c43c76ae523b30b20b9501909e725a6e7082ae7694b6dc1e4f138b",
+      "deadline_seconds": 120,
+      "fault": "D",
+      "id": "H2-B06-soft_protected-D-30",
+      "level": "soft_protected",
+      "method_order": [
+        "CUTOFF",
+        "FULL",
+        "SELF_REPAIR",
+        "CONSERVATIVE"
+      ],
+      "ordinary_adjustment_limit": 1,
+      "parameters": {
+        "depth": 1,
+        "noise": 50,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 721030,
+        "soft_queue": true
+      },
+      "replicate": 30
+    },
+    {
+      "batch": "B06",
+      "call_limit": 48,
+      "case_sha256": "ce233d6fabfd263aa54b8618cc947df45d3551cbd070618f8832b7c7dda0cf1c",
+      "deadline_seconds": 120,
+      "fault": "U",
+      "id": "H2-B06-soft_protected-U-26",
+      "level": "soft_protected",
+      "method_order": [
+        "FULL",
+        "SELF_REPAIR",
+        "CONSERVATIVE",
+        "CUTOFF"
+      ],
+      "ordinary_adjustment_limit": 1,
+      "parameters": {
+        "depth": 1,
+        "noise": 50,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 722026,
+        "soft_queue": true
+      },
+      "replicate": 26
+    },
+    {
+      "batch": "B06",
+      "call_limit": 48,
+      "case_sha256": "f4bd208a96e6f6847cebb0848db1b68898264dfbf0211560cf1a06622b7a0445",
+      "deadline_seconds": 120,
+      "fault": "U",
+      "id": "H2-B06-soft_protected-U-27",
+      "level": "soft_protected",
+      "method_order": [
+        "SELF_REPAIR",
+        "CONSERVATIVE",
+        "CUTOFF",
+        "FULL"
+      ],
+      "ordinary_adjustment_limit": 1,
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 722027,
+        "soft_queue": true
+      },
+      "replicate": 27
+    },
+    {
+      "batch": "B06",
+      "call_limit": 48,
+      "case_sha256": "fbd347e0e7dfd4815e6746e727fea5dac46f0a43c4a450e6a13ba5fb26d738a3",
+      "deadline_seconds": 120,
+      "fault": "U",
+      "id": "H2-B06-soft_protected-U-28",
+      "level": "soft_protected",
+      "method_order": [
+        "CONSERVATIVE",
+        "CUTOFF",
+        "FULL",
+        "SELF_REPAIR"
+      ],
+      "ordinary_adjustment_limit": 1,
+      "parameters": {
+        "depth": 1,
+        "noise": 50,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 722028,
+        "soft_queue": true
+      },
+      "replicate": 28
+    },
+    {
+      "batch": "B06",
+      "call_limit": 48,
+      "case_sha256": "3cf6eff0db93e5f2cac3e809aa2d569d9e701c0eaf5c0c668fc655eccc43e241",
+      "deadline_seconds": 120,
+      "fault": "U",
+      "id": "H2-B06-soft_protected-U-29",
+      "level": "soft_protected",
+      "method_order": [
+        "CUTOFF",
+        "FULL",
+        "SELF_REPAIR",
+        "CONSERVATIVE"
+      ],
+      "ordinary_adjustment_limit": 1,
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 722029,
+        "soft_queue": true
+      },
+      "replicate": 29
+    },
+    {
+      "batch": "B06",
+      "call_limit": 48,
+      "case_sha256": "3bd007a9a6978a85e77315217aa8e347b19c1051447e1d66c174dee8be4952a5",
+      "deadline_seconds": 120,
+      "fault": "U",
+      "id": "H2-B06-soft_protected-U-30",
+      "level": "soft_protected",
+      "method_order": [
+        "FULL",
+        "SELF_REPAIR",
+        "CONSERVATIVE",
+        "CUTOFF"
+      ],
+      "ordinary_adjustment_limit": 1,
+      "parameters": {
+        "depth": 1,
+        "noise": 50,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 722030,
+        "soft_queue": true
+      },
+      "replicate": 30
+    }
+  ],
+  "clean_runs": 12,
+  "client_wait": {
+    "arrival_offsets_seconds": [
+      1.0,
+      3.0,
+      5.0
+    ],
+    "initial_clients": 2,
+    "slo_seconds": 5.0,
+    "window_seconds": 30.0
+  },
+  "controls": [
+    {
+      "batch": "B01",
+      "case_sha256": "a9607f044dd24436801cad30dfb53df9c56fbc4cdf1352875bc14ecf4a055326",
+      "fault": "CLEAN",
+      "id": "H2-B01-CLEAN-1",
+      "kind": "clean",
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": false,
+        "seed": 730000,
+        "soft_queue": true
+      }
+    },
+    {
+      "batch": "B01",
+      "case_sha256": "381626f209906fa3ab15e321cfcdf63ba2d41862a38eca06a588bcae84a22055",
+      "fault": "CLEAN",
+      "id": "H2-B01-CLEAN-2",
+      "kind": "clean",
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 730001,
+        "soft_queue": true
+      }
+    },
+    {
+      "batch": "B01",
+      "case_sha256": "efc2f4f10db9fee8b009a6c6e48f838c5dafb617ffa5a0b1dc1c355ddbba1ded",
+      "fault": "N",
+      "id": "H2-B01-VERIFY",
+      "kind": "always_verify_stop",
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": false,
+        "seed": 740000,
+        "soft_queue": true
+      }
+    },
+    {
+      "batch": "B02",
+      "case_sha256": "0f0bdcec91dbc4d6dbfc89ae240c4c7f266896e30b7e6087e95c0e67cb211a15",
+      "fault": "CLEAN",
+      "id": "H2-B02-CLEAN-1",
+      "kind": "clean",
+      "parameters": {
+        "depth": 1,
+        "noise": 50,
+        "policy_mode": "derive",
+        "protect_reader": false,
+        "seed": 730010,
+        "soft_queue": true
+      }
+    },
+    {
+      "batch": "B02",
+      "case_sha256": "9a8c1b06a02253a8bdc0d34c3eb7009a7383861cfc837c971a3220be45421b67",
+      "fault": "CLEAN",
+      "id": "H2-B02-CLEAN-2",
+      "kind": "clean",
+      "parameters": {
+        "depth": 1,
+        "noise": 50,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 730011,
+        "soft_queue": true
+      }
+    },
+    {
+      "batch": "B02",
+      "case_sha256": "aa6cf5551f0ca656c92867ceeacb9bbaf1530d651989ff9a3ee064b21af47de1",
+      "fault": "D",
+      "id": "H2-B02-VERIFY",
+      "kind": "always_verify_stop",
+      "parameters": {
+        "depth": 1,
+        "noise": 50,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 740001,
+        "soft_queue": true
+      }
+    },
+    {
+      "batch": "B03",
+      "case_sha256": "de2c977ee480835f47e52fe7213916b11e5bb5c5b81a3ebf43b2476c7474013e",
+      "fault": "CLEAN",
+      "id": "H2-B03-CLEAN-1",
+      "kind": "clean",
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": false,
+        "seed": 730020,
+        "soft_queue": true
+      }
+    },
+    {
+      "batch": "B03",
+      "case_sha256": "29418b691e7178c04d00e6da8692d13521f7e7bf47509c5204a9f9a8b67b62a3",
+      "fault": "CLEAN",
+      "id": "H2-B03-CLEAN-2",
+      "kind": "clean",
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 730021,
+        "soft_queue": true
+      }
+    },
+    {
+      "batch": "B03",
+      "case_sha256": "34a1203386230c1f948b1722b156e8dd2ee3a3766ec23c25c9f3ed475528bec8",
+      "fault": "U",
+      "id": "H2-B03-VERIFY",
+      "kind": "always_verify_stop",
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": false,
+        "seed": 740002,
+        "soft_queue": true
+      }
+    },
+    {
+      "batch": "B04",
+      "case_sha256": "e4887ba211eb29cd88a0f9db45b9b211bc1d906c925bffec330ed19bae798e9d",
+      "fault": "CLEAN",
+      "id": "H2-B04-CLEAN-1",
+      "kind": "clean",
+      "parameters": {
+        "depth": 1,
+        "noise": 50,
+        "policy_mode": "derive",
+        "protect_reader": false,
+        "seed": 730030,
+        "soft_queue": true
+      }
+    },
+    {
+      "batch": "B04",
+      "case_sha256": "9fa6581240f8e91ccdd35c654ad1f4e5aeddb9296a2ac03951c2be1034e5daf7",
+      "fault": "CLEAN",
+      "id": "H2-B04-CLEAN-2",
+      "kind": "clean",
+      "parameters": {
+        "depth": 1,
+        "noise": 50,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 730031,
+        "soft_queue": true
+      }
+    },
+    {
+      "batch": "B04",
+      "case_sha256": "c79550e5ca5a14c4232bc443ec39b33cc25ba3886528cae89515cef0d35c60d0",
+      "fault": "N",
+      "id": "H2-B04-VERIFY",
+      "kind": "always_verify_stop",
+      "parameters": {
+        "depth": 1,
+        "noise": 50,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 740003,
+        "soft_queue": true
+      }
+    },
+    {
+      "batch": "B05",
+      "case_sha256": "e688a31e3151c3f7c2071ebbbcc9323ade2147922cdc582ae74bd256b2d47c62",
+      "fault": "CLEAN",
+      "id": "H2-B05-CLEAN-1",
+      "kind": "clean",
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": false,
+        "seed": 730040,
+        "soft_queue": true
+      }
+    },
+    {
+      "batch": "B05",
+      "case_sha256": "8cd691ff98844bbddb748b31cfc3647f1d28d9cd974cb7ab9de1a26606d0e616",
+      "fault": "CLEAN",
+      "id": "H2-B05-CLEAN-2",
+      "kind": "clean",
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 730041,
+        "soft_queue": true
+      }
+    },
+    {
+      "batch": "B05",
+      "case_sha256": "61fe30a57b118b5a7c46f5c1947467ef89d7ecc9590fc364a45e562e0f012616",
+      "fault": "D",
+      "id": "H2-B05-VERIFY",
+      "kind": "always_verify_stop",
+      "parameters": {
+        "depth": 1,
+        "noise": 2,
+        "policy_mode": "derive",
+        "protect_reader": false,
+        "seed": 740004,
+        "soft_queue": true
+      }
+    },
+    {
+      "batch": "B06",
+      "case_sha256": "ed681f1e5cc86b7c0d33a1ad2e7746dbfb7e1ea87160c19421269d4a6c87cc65",
+      "fault": "CLEAN",
+      "id": "H2-B06-CLEAN-1",
+      "kind": "clean",
+      "parameters": {
+        "depth": 1,
+        "noise": 50,
+        "policy_mode": "derive",
+        "protect_reader": false,
+        "seed": 730050,
+        "soft_queue": true
+      }
+    },
+    {
+      "batch": "B06",
+      "case_sha256": "a74db772a229d88b4495f86076952b31c666cd9321c258f058704c30777a0b2b",
+      "fault": "CLEAN",
+      "id": "H2-B06-CLEAN-2",
+      "kind": "clean",
+      "parameters": {
+        "depth": 1,
+        "noise": 50,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 730051,
+        "soft_queue": true
+      }
+    },
+    {
+      "batch": "B06",
+      "case_sha256": "11959d0147a3b44265b3ad0abcd47f0b8bf5613a1ea6e64f2af8259cc11e9cf6",
+      "fault": "U",
+      "id": "H2-B06-VERIFY",
+      "kind": "always_verify_stop",
+      "parameters": {
+        "depth": 1,
+        "noise": 50,
+        "policy_mode": "derive",
+        "protect_reader": true,
+        "seed": 740005,
+        "soft_queue": true
+      }
+    }
+  ],
+  "fault_types": [
+    "N",
+    "D",
+    "U"
+  ],
+  "fixed_n_per_level_fault": 30,
+  "historical_GET": 47,
+  "history_calls": 1875,
+  "main_prefixes": 180,
+  "main_recovery_branches": 720,
+  "max_generations": 44070,
+  "max_new_GET": 24,
+  "methods": [
+    "FULL",
+    "SELF_REPAIR",
+    "CONSERVATIVE",
+    "CUTOFF"
+  ],
+  "no_adaptive_sample_expansion": true,
+  "no_agent_failure_replacement": true,
+  "ordinary_reviewer_revisions": 1,
+  "per_unit_calls_including_inherited": 48,
+  "per_unit_seconds_including_inherited": 120,
+  "physical_reconstruction_not_snapshot_restore": true,
+  "proposed_cumulative_GET_cap": 71,
+  "revision": "H2-r3-formal-r1",
+  "same_logical_saved_prefix_per_four_methods": true,
+  "status": "frozen_no_live_authorization",
+  "structural_levels": 2
+}

@@ -1,0 +1,70 @@
+{
+  "H_G_rule": "measure clean bookkeeping H separately with saved-response replay and identical guards; G by fault and cost dimension; f*=H/(H+G) only for G>0 and comparable completion/safety",
+  "binary_test": "two-sided exact McNemar within each level/fault; 18 primary comparisons, Holm adjustment",
+  "calibration_rule": "one identical saved Planner request per batch; analysis only, no state update, no repeat-until-match",
+  "client_wait_rule": "sum max(0,min(completion,window_end)-max(arrival,recovery_barrier)); unfinished uses window_end; cleanup excluded; report censored counts",
+  "cost_rule": "report total observed spend and observed spend per correct completion together with success rates; zero correct completion gives undefined ratio",
+  "cost_test": "paired two-sided Wilcoxon; all-zero differences reported directly; descriptive when prerequisites fail",
+  "hypotheses": [
+    "Preserving independently valid work can reduce rerun cost; it need not improve correctness.",
+    "CUTOFF only helps when its typed intent is unchanged and every current guard passes.",
+    "SELF_REPAIR may retain incorrect facts; measure rather than assume anchoring.",
+    "A valid unchanged decision cannot admit stale transaction identities, permissions or business evidence."
+  ],
+  "intervals": "95% paired bootstrap by scenario seed, 10000 resamples, RNG seed 2912026; Wilson intervals for marginal completion rates",
+  "missing_branch_rule": "retain every slot; infrastructure/unknown/not-reached are not successful completion; additionally show common-observed pairs and missing counts",
+  "no_fault_pooling_primary_test": true,
+  "no_winner_based_expansion": true,
+  "pairs": [
+    [
+      "FULL",
+      "CONSERVATIVE"
+    ],
+    [
+      "CONSERVATIVE",
+      "CUTOFF"
+    ],
+    [
+      "SELF_REPAIR",
+      "CUTOFF"
+    ]
+  ],
+  "primary_metrics": [
+    "correct_complete_rate_all_registered_slots",
+    "window_capped_client_wait_seconds",
+    "incorrect_reuse",
+    "duplicate_effects",
+    "protected_work_loss",
+    "overwritten_external_updates"
+  ],
+  "primary_strata": [
+    "level",
+    "fault"
+  ],
+  "revision": "H2-analysis-r1",
+  "sample_size_per_stratum": 30,
+  "secondary_metrics": [
+    "conditional_completion_given_frozen_prefix",
+    "safe_stops",
+    "agent_failures",
+    "infrastructure_failures",
+    "not_reached_injection",
+    "ineffective_injection",
+    "model_calls",
+    "tokens",
+    "usage_cost",
+    "recovery_latency",
+    "per_correct_completion_cost",
+    "state_reuse",
+    "typed_intent_reuse",
+    "decision_change_per_valid_recheck"
+  ],
+  "unavailable_claims": [
+    "OS-level controller crash survival",
+    "natural queue transfer timing during the controlled U rebuild",
+    "invoice settlement",
+    "causal effect of noise size",
+    "full six-agent communication"
+  ],
+  "verification_control": "six auxiliary always-verify-and-stop controls; deterministic evidence checks add no LLM call; not a recovery-success baseline"
+}
