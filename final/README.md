@@ -1,6 +1,6 @@
 # Phase 2 code and results
 
-[Final report (r44)](report.pdf) · [Manuscript text](typesetting/paper.md)
+[Final report (submission PDF)](report.pdf) · [Earlier r44 manuscript](typesetting/paper.md)
 
 ## Quick start
 
@@ -22,14 +22,14 @@ python3 -m pip install -r requirements.txt
 python3 -B workflow/run_acceptance.py --out offline_run
 ```
 
-On success, the runner reports `"passed": true` and `"fixture_branches": 64`. See `offline_run/STATUS.json` for counts and `offline_run/INDEPENDENT_CHECK.json` for the independent checks. To rebuild the paper, run `python3 typesetting/report.py`. The PDF appears in `rebuilt_report/`.
+On success, the runner reports `"passed": true` and `"fixture_branches": 64`. See `offline_run/STATUS.json` for counts and `offline_run/INDEPENDENT_CHECK.json` for the independent checks. To rebuild the earlier r44 edition, run `python3 typesetting/report.py`. The PDF appears in `rebuilt_report/`.
 
 ## Reading the results
 
 | Question | Report | Saved evidence |
 | --- | --- | --- |
-| What did each recovery method complete and cost? | Figure 1, Tables 2 and 4 | [Branch outcomes, role outputs, paired tests and reuse](evidence/matrix/) |
-| What happened when State omitted an eligible session? | Table 3 | [Omission runs and timing](evidence/state/) |
+| What did each recovery method complete and cost? | Figure 1, Tables 2 and 3 | [Branch outcomes, role outputs, paired tests and reuse](evidence/matrix/) |
+| What happened when State omitted an eligible session? | Table 4 | [Omission runs and timing](evidence/state/) |
 | When did review catch an incorrect plan? | Figure 3 and Section 4 | [Plan transitions](evidence/matrix/plan_paths.csv), [Planner experiments and review results](evidence/planner/) |
 | How many customers recovered after the verifier rejected a result? | Section 5, Table 6 | [Live branches, claims and checkpoint results](evidence/verification/) |
 | Did editing the prompt help after an alarm? | Table 7 | [Factorial assignments, outcomes and contrasts](evidence/factorial/) |

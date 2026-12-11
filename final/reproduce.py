@@ -29,7 +29,7 @@ def formal_matrix():
     assert len(incidents) == 180
     for incident in incidents.values():
         assert Counter(r["method"] for r in incident) == Counter(expected.keys())
-    print("Table 4, formal matrix (720 branches): completions / 180, post-fault calls and USD")
+    print("Table 3, formal matrix (720 branches): completions / 180, post-fault calls and USD")
     for (method,), branch in grouped(records, "method").items():
         completed = sum(r["correct_complete"] == "True" for r in branch)
         calls = sum(int(r["new_model_calls"]) for r in branch)
@@ -49,7 +49,7 @@ def formal_matrix():
 
 def verification():
     omission = grouped(rows("state/arms.csv"), "structure", "method")
-    print("Table 3: omission completions (15 per cell)")
+    print("Table 4: omission completions (15 per cell)")
     for key, branch in sorted(omission.items()):
         assert len(branch) == 15
         print(" ", *key, sum(int(r["completed"]) for r in branch))
